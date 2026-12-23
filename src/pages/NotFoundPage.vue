@@ -1,3 +1,9 @@
+<script setup lang="ts">
+import { usePageTitle } from '@/composables/usePageTitle'
+
+usePageTitle(() => 'Page not found')
+</script>
+
 <template>
   <main class="not-found">
     <div class="glow"></div>

@@ -13,11 +13,15 @@ const props = defineProps<{
     costs: Record<string, number>
   }
   shareStatus: 'idle' | 'copied'
+  /** Set when copying failed, so the link can be copied by hand. */
+  shareUrl: string
 }>()
 
 const emit = defineEmits<{
   add: [card: Card]
   remove: [card: Card]
+  upgrade: [card: Card]
+  new: []
   clear: []
   share: []
   'update:deckName': [value: string]
@@ -82,6 +86,21 @@ const maxCostCount = computed(() => Math.max(...costDistribution.value.map(([, c
             <svg width="12" height="12" viewBox="0 0 14 14" fill="none"><path d="M3 3l8 8M11 3l-8 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
             {{ confirmingClear ? 'Confirm?' : 'Clear' }}
           </button>
+          <button class="action-pill" @click="emit('new')">New deck</button>
+        </div>
+        <label v-if="shareUrl" class="deck-name">
+          <span class="deck-name-label">Couldn't copy. Copy this link yourself:</span>
+          <input
+            class="deck-name-input"
+            type="text"
+            readonly
+            :value="shareUrl"
+            @focus="($event.target as HTMLInputElement).select()"
+          />
+        </label>
+        <div class="deck-saved">
+          {{ deckSize ? 'Changes are saved in this browser.' : 'Your deck is saved as you build.' }}
+          <RouterLink to="/my-decks">My decks</RouterLink>
         </div>
       </div>
     </div>
@@ -123,7 +142,7 @@ const maxCostCount = computed(() => Math.max(...costDistribution.value.map(([, c
     </div>
 
     <!-- ===== EFFECTS ===== -->
-    <div v-if="deckSize" class="side-card">
+    <div v-if="deckSize" class="side-card side-card--effects">
       <h3 class="side-label">Effects</h3>
       <DeckEffects :entries="entries" />
     </div>
@@ -137,13 +156,21 @@ const maxCostCount = computed(() => Math.max(...costDistribution.value.map(([, c
           v-for="entry in entries"
           :key="entry.card.title"
           class="entry"
-          :class="`entry-${entry.card.type.toLowerCase()}`"
+          :class="[`entry-${entry.card.type.toLowerCase()}`, { 'is-upgraded': entry.card.upgraded }]"
         >
           <span class="entry-pip"></span>
           <span class="entry-qty">{{ entry.count }}x</span>
           <span class="entry-name">{{ entry.card.title }}</span>
           <span class="entry-cost">{{ entry.card.energyCost }}<template v-if="entry.card.starCost"> +{{ entry.card.starCost }}&#9733;</template></span>
           <div class="entry-btns">
+            <button
+              v-if="!entry.card.upgraded"
+              @click="emit('upgrade', entry.card)"
+              title="Upgrade one"
+              :aria-label="`Upgrade one ${entry.card.title}`"
+            >
+              &uarr;
+            </button>
             <button @click="emit('add', entry.card)" title="Add one" aria-label="Add one">+</button>
             <button @click="emit('remove', entry.card)" title="Remove one" aria-label="Remove one">&minus;</button>
           </div>
@@ -239,7 +266,6 @@ const maxCostCount = computed(() => Math.max(...costDistribution.value.map(([, c
   color: var(--color-text);
   padding: 0.55rem 0.65rem;
   font-size: var(--text-xs);
-  outline: none;
 }
 
 .deck-name-input:focus {
@@ -570,13 +596,40 @@ const maxCostCount = computed(() => Math.max(...costDistribution.value.map(([, c
     gap: 1rem;
   }
 
-  .side-card--header {
+  .side-card--header,
+  .side-card--effects {
     grid-column: 1 / -1;
   }
 
   .side-card--entries {
     grid-column: 1 / -1;
     max-height: none;
+  }
+}
+
+.entry.is-upgraded .entry-name {
+  color: #8ee88e;
+}
+
+.deck-saved {
+  font-size: 0.72rem;
+  color: var(--color-text-dim);
+}
+
+.deck-saved a {
+  color: var(--color-accent-hover);
+}
+
+@media (hover: none) {
+  .entry-btns {
+    opacity: 1;
+    gap: 6px;
+  }
+
+  .entry-btns button {
+    width: 2.25rem;
+    height: 2.25rem;
+    font-size: 1rem;
   }
 }
 </style>

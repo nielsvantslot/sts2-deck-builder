@@ -1,7 +1,16 @@
 .floatingchat-container-wrap,
+.floatingchat-container-wrap-mobi,
 .floating-chat-kofi-popup-iframe {
   left: auto !important;
   right: 16px !important;
+}
+
+/* On small screens Ko-fi would cover the builder's cards and deck, so hide it there. */
+@media (max-width: 960px) {
+  .has-deck-bar .floatingchat-container-wrap,
+  .has-deck-bar .floatingchat-container-wrap-mobi {
+    display: none !important;
+  }
 }
 
 :root {
@@ -18,7 +27,7 @@
   /* Text */
   --color-text: #eae8f0;
   --color-text-muted: #9490a8;
-  --color-text-dim: #5d5878;
+  --color-text-dim: #878299;
 
   /* Accent — electric violet */
   --color-accent: #8b5cf6;
@@ -241,5 +250,30 @@ a {
   to {
     opacity: 1;
     transform: translateX(0);
+  }
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
   }
 }

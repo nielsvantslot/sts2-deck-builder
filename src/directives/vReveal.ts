@@ -2,6 +2,7 @@ import type { Directive } from 'vue'
 
 export const vReveal: Directive<HTMLElement, number | undefined> = {
   mounted(el, binding) {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
     const delay = binding.value ?? 0
     el.style.opacity = '0'
     el.style.transform = 'translateY(32px)'

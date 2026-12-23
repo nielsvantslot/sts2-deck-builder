@@ -15,7 +15,6 @@ const position = ref({ left: '0px', top: '0px' })
 const card = computed(() => active.value?.card ?? null)
 const effects = computed(() => (card.value ? getEffects(card.value) : []))
 const created = computed(() => (card.value ? getCreatedCards(card.value) : []))
-const hasContent = computed(() => effects.value.length > 0 || created.value.length > 0)
 
 watch(active, async (now) => {
   if (!now) return
@@ -62,7 +61,11 @@ onUnmounted(() => {
 </script>
 
 <template>
-  <div v-if="card && hasContent" ref="el" class="tip" role="tooltip" :style="position">
+  <div v-if="card" ref="el" class="tip" role="tooltip" :style="position">
+    <div class="tip-row tip-row--rules">
+      <strong class="tip-title">{{ card.title }}</strong>
+      <span class="tip-text">{{ card.description }}</span>
+    </div>
     <div v-for="e in effects" :key="e.name" class="tip-row">
       <strong class="tip-name">{{ e.name }}</strong>
       <span class="tip-text">{{ e.description }}</span>
@@ -103,6 +106,14 @@ onUnmounted(() => {
   gap: 0.1rem;
   font-size: 0.8rem;
   line-height: 1.4;
+}
+
+.tip-row--rules {
+  font-size: 0.9rem;
+}
+
+.tip-title {
+  color: #fff;
 }
 
 .tip-row--card {

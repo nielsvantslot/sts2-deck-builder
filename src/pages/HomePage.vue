@@ -1,32 +1,21 @@
 <script setup lang="ts">
+import { usePageTitle } from '@/composables/usePageTitle'
 import { CHARACTERS } from '@/lib/constants'
-import { onMounted, ref } from 'vue'
-import { useRouter } from 'vue-router'
 
-const router = useRouter()
-const ready = ref(false)
-
-onMounted(() => {
-  requestAnimationFrame(() => {
-    ready.value = true
-  })
-})
-
-function selectChar(charId: string) {
-  router.push(`/characters/${charId}`)
-}
+usePageTitle(() => '')
 </script>
 
 <template>
-  <div class="home" :class="{ ready }">
+  <div class="home">
+    <h1 class="visually-hidden">Slay the Spire 2 deck builder: choose a character</h1>
     <!-- ===== FULL-SCREEN ACCORDION ===== -->
     <div class="roster">
-      <div
+      <RouterLink
         v-for="(char, idx) in CHARACTERS"
         :key="char.id"
         class="roster-col"
         :style="{ '--c': char.color, '--idx': idx, '--img-h': char.imageHeight, '--img-pos': char.imagePosition }"
-        @click="selectChar(char.id)"
+        :to="`/characters/${char.id}`"
       >
         <img :src="`/images/characters/${char.id}.webp`" :alt="char.name" class="roster-img" />
         <div class="roster-scrim"></div>
@@ -56,7 +45,7 @@ function selectChar(charId: string) {
           <span class="roster-hint">View decks &#8594;</span>
         </div>
         <div class="roster-bar"></div>
-      </div>
+      </RouterLink>
     </div>
   </div>
 </template>
@@ -86,7 +75,8 @@ function selectChar(charId: string) {
   flex: 1;
   min-width: 0;
   overflow: hidden;
-  cursor: pointer;
+  color: inherit;
+  text-decoration: none;
   transition: flex 0.7s cubic-bezier(0.16, 1, 0.3, 1);
   clip-path: polygon(
     var(--slant) 0,
@@ -96,12 +86,12 @@ function selectChar(charId: string) {
   );
   margin-left: calc(-1 * var(--slant));
 
-  /* Hidden before ready */
+  /* Hidden until its entrance animation */
   opacity: 0;
   transform: translateY(60px) scale(0.97);
 }
 
-.home.ready .roster-col {
+.home .roster-col {
   animation: col-enter 0.8s cubic-bezier(0.16, 1, 0.3, 1) var(--delay) forwards;
 }
 
@@ -128,7 +118,7 @@ function selectChar(charId: string) {
   filter: brightness(0.15) saturate(0.5);
 }
 
-.home.ready .roster-img {
+.home .roster-img {
   animation: img-reveal 1.2s ease var(--delay) forwards;
 }
 
@@ -157,7 +147,7 @@ function selectChar(charId: string) {
   pointer-events: none;
 }
 
-.home.ready .roster-glow {
+.home .roster-glow {
   animation: glow-pulse 1.6s ease calc(var(--delay) + 400ms) forwards;
 }
 
@@ -191,7 +181,7 @@ function selectChar(charId: string) {
   gap: 1rem;
 }
 
-.home.ready .roster-info {
+.home .roster-info {
   animation: info-enter 0.6s ease calc(var(--delay) + 500ms) forwards;
 }
 
@@ -221,7 +211,7 @@ function selectChar(charId: string) {
   transition: opacity 0.4s, transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.home.ready .roster-bar {
+.home .roster-bar {
   animation: bar-flash 0.8s cubic-bezier(0.16, 1, 0.3, 1) calc(var(--delay) + 200ms) forwards;
 }
 
@@ -259,19 +249,31 @@ function selectChar(charId: string) {
   );
 }
 
-.roster-col:hover {
+.roster-col:hover,
+.roster-col:focus-visible {
   flex: 2.5;
 }
 
 /* ===== CHARACTER IMAGE (hover only — base handled by animation) ===== */
-.roster-col:hover .roster-img {
+.roster-col:hover .roster-img,
+.roster-col:focus-visible .roster-img {
   transform: scale(1.05);
   filter: brightness(0.8) saturate(1.15);
 }
 
 /* ===== COLOR GLOW (hover only — base handled by animation) ===== */
-.roster-col:hover .roster-glow {
+.roster-col:hover .roster-glow,
+.roster-col:focus-visible .roster-glow {
   opacity: 0.3;
+}
+
+/* The slanted edges cut off a normal outline, so draw it inside. */
+.roster-col:focus-visible {
+  outline: none;
+}
+
+.roster-col:focus-visible .roster-scrim {
+  box-shadow: inset 0 0 0 4px #fff;
 }
 
 /* ===== SCRIM ===== */
@@ -307,7 +309,8 @@ function selectChar(charId: string) {
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(255, 255, 255, 0.03);
 }
 
-.roster-col:hover .roster-detail {
+.roster-col:hover .roster-detail,
+.roster-col:focus-visible .roster-detail {
   opacity: 1;
   transform: translateY(0);
 }
@@ -350,7 +353,7 @@ function selectChar(charId: string) {
   font-weight: 600;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.35);
+  color: rgba(255, 255, 255, 0.75);
 }
 
 .stat-divider {
@@ -362,7 +365,7 @@ function selectChar(charId: string) {
 .stat-sublabel {
   font-size: 0.6rem;
   line-height: 1.3;
-  color: rgba(255, 255, 255, 0.3);
+  color: rgba(255, 255, 255, 0.75);
 }
 
 .roster-stat--relic .stat-label {
@@ -388,7 +391,8 @@ function selectChar(charId: string) {
               letter-spacing 0.4s ease;
 }
 
-.roster-col:hover .roster-name {
+.roster-col:hover .roster-name,
+.roster-col:focus-visible .roster-name {
   color: #fff;
   font-size: var(--text-3xl);
   letter-spacing: -0.01em;
@@ -406,8 +410,9 @@ function selectChar(charId: string) {
   transition: color 0.4s ease 0.15s;
 }
 
-.roster-col:hover .roster-desc {
-  color: rgba(255, 255, 255, 0.45);
+.roster-col:hover .roster-desc,
+.roster-col:focus-visible .roster-desc {
+  color: rgba(255, 255, 255, 0.8);
 }
 
 .roster-hint {
@@ -419,13 +424,15 @@ function selectChar(charId: string) {
   transition: color 0.4s ease 0.25s, letter-spacing 0.4s ease 0.25s;
 }
 
-.roster-col:hover .roster-hint {
+.roster-col:hover .roster-hint,
+.roster-col:focus-visible .roster-hint {
   color: var(--c);
   letter-spacing: 0.1em;
 }
 
 /* ===== BOTTOM ACCENT BAR (hover only — base handled by animation) ===== */
-.roster-col:hover .roster-bar {
+.roster-col:hover .roster-bar,
+.roster-col:focus-visible .roster-bar {
   opacity: 1;
   transform: scaleX(1);
 }
@@ -468,7 +475,8 @@ function selectChar(charId: string) {
     );
   }
 
-  .roster-col:hover {
+  .roster-col:hover,
+.roster-col:focus-visible {
     flex: 4 !important;
   }
 
@@ -480,7 +488,8 @@ function selectChar(charId: string) {
     font-size: var(--text-base);
   }
 
-  .roster-col:hover .roster-name {
+  .roster-col:hover .roster-name,
+.roster-col:focus-visible .roster-name {
     font-size: var(--text-xl);
   }
 }

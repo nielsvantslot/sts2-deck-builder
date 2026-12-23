@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import CardImage from '@/components/CardImage.vue'
 import CharacterIcon from '@/components/CharacterIcon.vue'
+import { usePageTitle } from '@/composables/usePageTitle'
 import allCards from '@/data/cards.json'
 import { FEATURED_DECKS } from '@/data/decks'
 import { CHARACTER_MAP } from '@/lib/constants'
@@ -11,6 +12,8 @@ import { computed } from 'vue'
 const props = defineProps<{ characterId: string }>()
 
 const char = computed(() => CHARACTER_MAP[props.characterId] ?? null)
+
+usePageTitle(() => (char.value ? `${char.value.name} decks` : ''))
 
 const decks = computed(() => FEATURED_DECKS.filter((d) => d.characterId === props.characterId))
 

@@ -1,6 +1,16 @@
 {
-  "routes": [
-    { "handle": "filesystem" },
-    { "src": "/(.*)", "dest": "/index.html" }
-  ]
+  "images": {
+    "sizes": [384],
+    "qualities": [75],
+    "formats": ["image/webp"],
+    "minimumCacheTTL": 2678400,
+    "remotePatterns": [
+      {
+        "protocol": "https",
+        "hostname": "sts2json.untapped.gg",
+        "pathname": "^/art/card_portraits/.*$"
+      }
+    ]
+  },
+  "rewrites": [{ "source": "/((?!api/|_vercel/).*)", "destination": "/index.html" }]
 }

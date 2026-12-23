@@ -3,14 +3,21 @@ import { createRouter, createWebHistory } from 'vue-router'
 
 export const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
-  scrollBehavior() {
-    return { top: 0 }
+  scrollBehavior(to, from, savedPosition) {
+    // The builder updates its query while you edit. Don't lose your place for that.
+    if (to.path === from.path) return false
+    return savedPosition ?? { top: 0 }
   },
   routes: [
     {
       path: '/',
       name: 'home',
       component: () => import('@/pages/HomePage.vue'),
+    },
+    {
+      path: '/my-decks',
+      name: 'my-decks',
+      component: () => import('@/pages/MyDecksPage.vue'),
     },
     {
       path: '/decks/:deckId',

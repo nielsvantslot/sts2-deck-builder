@@ -1,0 +1,68 @@
+name: Update card data
+
+on:
+  schedule:
+    - cron: '17 6 * * 1' # Mondays, 06:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency: update-cards
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BRANCH: update-card-data
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm fetch-data
+
+      - name: Check for changes
+        id: diff
+        run: |
+          if git diff --quiet -- src/data; then
+            echo "No card changes."
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      # Fails if a guide uses a removed card. The pull request is still useful then, so carry on.
+      - name: Test
+        id: test
+        if: steps.diff.outputs.changed
+        continue-on-error: true
+        run: pnpm test
+
+      - name: Open or update the pull request
+        if: steps.diff.outputs.changed
+        env:
+          TESTS: ${{ steps.test.outcome }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git switch -C "$BRANCH"
+          git add src/data
+          git commit -m 'chore: update card data'
+          git push --force origin "$BRANCH"
+          {
+            echo "New card data from Spire Codex. Tests: **$TESTS**."
+            echo
+            echo 'Tests only check that the cards in guides still exist. If costs or numbers changed, check the text of the guides in `src/data/decks/` too.'
+          } > body.md
+          if [ -n "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
+            gh pr edit "$BRANCH" --body-file body.md
+          else
+            gh pr create --head "$BRANCH" --title 'Update card data' --body-file body.md
+          fi

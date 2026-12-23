@@ -1,7 +1,8 @@
 <script setup lang="ts">
 import { useCardTooltip } from '@/composables/useCardTooltip'
+import { originalArtUrl, smallArtUrl } from '@/lib/card-art'
 import type { Card } from '@/lib/types'
-import { computed } from 'vue'
+import { computed, ref, watch } from 'vue'
 
 const props = defineProps<{
   card: Card
@@ -20,21 +21,24 @@ function onLeave(e: PointerEvent) {
 
 const characterSlug = computed(() => props.card.character.toLowerCase())
 
-const SHARED_CARD_NAMES = new Set(['defend', 'strike'])
-
-const cardSlug = computed(() => {
-  const base = props.card.title
-    .toLowerCase()
-    .replace(/['\u2019]/g, '')
-    .replace(/[\s-]+/g, '_')
-    .replace(/[^a-z0-9_]/g, '')
-  return SHARED_CARD_NAMES.has(base) ? `${base}_${characterSlug.value}` : base
+// Try the small version first, then the original, then show the card without art.
+const artSources = computed(() => {
+  const original = originalArtUrl(props.card)
+  return import.meta.env.PROD ? [smallArtUrl(props.card), original] : [original]
 })
+const failedSources = ref(0)
+watch(artSources, () => {
+  failedSources.value = 0
+})
+const artUrl = computed(() => artSources.value[failedSources.value])
 
-const portraitUrl = computed(
-  () =>
-    `https://sts2json.untapped.gg/art/card_portraits/${characterSlug.value}/${cardSlug.value}.png`,
-)
+// Most rules are short, so use the spare room to make them easier to read.
+const textSize = computed(() => {
+  const { length } = props.card.description
+  if (length <= 45) return 19
+  if (length <= 85) return 16
+  return 14
+})
 
 const typeSlug = computed(() => props.card.type.toLowerCase() as 'attack' | 'skill' | 'power')
 
@@ -54,12 +58,15 @@ const raritySlug = computed(() => {
     @pointerleave="onLeave"
   >
     <div class="texture-container">
+      <!-- loading must come before src, or the browser fetches every image right away -->
       <img
-        :src="portraitUrl"
+        v-if="artUrl"
+        :key="artUrl"
+        loading="lazy"
+        :src="artUrl"
         :alt="card.title"
         class="texture"
-        loading="lazy"
-        @error="($event.target as HTMLImageElement).classList.add('texture-error')"
+        @error="failedSources++"
       />
     </div>
 
@@ -106,7 +113,7 @@ const raritySlug = computed(() => {
         x="200"
         y="40"
         text-anchor="middle"
-        fill="var(--sts-card-fg)"
+        :fill="card.upgraded ? '#8ee88e' : 'var(--sts-card-fg)'"
         stroke="var(--stroke-color)"
         stroke-width="8"
         paint-order="stroke"
@@ -180,7 +187,7 @@ const raritySlug = computed(() => {
 
     <svg class="card-text" viewBox="0 0 165 115" xmlns="http://www.w3.org/2000/svg">
       <foreignObject x="0" y="0" width="165" height="115">
-        <div class="text-container" xmlns="http://www.w3.org/1999/xhtml">
+        <div class="text-container" :style="{ fontSize: `${textSize}px` }" xmlns="http://www.w3.org/1999/xhtml">
           <span>{{ card.description }}</span>
         </div>
       </foreignObject>
@@ -219,10 +226,6 @@ const raritySlug = computed(() => {
   left: 50%;
   transform: translate(-50%, -50%);
   pointer-events: none;
-}
-
-.texture.texture-error {
-  display: none;
 }
 
 /* Overlay layers — all absolutely positioned, full size */
@@ -281,9 +284,8 @@ const raritySlug = computed(() => {
 
 .text-container {
   font-family: Kreon, sans-serif;
-  font-size: 12px;
   font-weight: 300;
-  line-height: 13px;
+  line-height: 1.08;
   color: var(--sts-card-fg);
   text-shadow: 1px 1px rgba(0, 0, 0, 0.5);
   display: flex;

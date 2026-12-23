@@ -2,9 +2,11 @@
 import CardImage from '@/components/CardImage.vue'
 import CharacterIcon from '@/components/CharacterIcon.vue'
 import DeckEffects from '@/components/DeckEffects.vue'
+import { usePageTitle } from '@/composables/usePageTitle'
 import allCards from '@/data/cards.json'
 import { FEATURED_DECKS, resolveDeckCards, resolveStarterCards } from '@/data/decks'
 import { CHARACTER_MAP } from '@/lib/constants'
+import { encodeDeck } from '@/lib/deck-code'
 import type { Card } from '@/lib/types'
 import { computed } from 'vue'
 
@@ -64,6 +66,20 @@ const costDistribution = computed(() => {
   })
 })
 
+const builderLink = computed(() => ({
+  name: 'deck-builder',
+  params: { character: deck.value?.characterId },
+  query: {
+    d: encodeDeck(
+      allDeckCards.value.map(({ card, count }) => ({ title: card.title, count })),
+      deck.value?.name,
+    ),
+    edit: '1',
+  },
+}))
+
+usePageTitle(() => (deck.value ? `${deck.value.name}, ${deck.value.character} guide` : ''))
+
 const maxCostCount = computed(() => Math.max(...costDistribution.value.map(([, c]) => c), 1))
 </script>
 
@@ -83,6 +99,7 @@ const maxCostCount = computed(() => Math.max(...costDistribution.value.map(([, c
           <span>{{ deck.character }}</span>
         </div>
         <h1 class="hero-title">{{ deck.name }}</h1>
+        <RouterLink :to="builderLink" class="builder-btn">Open in builder</RouterLink>
 
         <div class="hero-chips">
           <div class="chip"><span class="chip-val">{{ totalCards }}</span><span class="chip-key">Cards</span></div>
@@ -914,5 +931,21 @@ const maxCostCount = computed(() => Math.max(...costDistribution.value.map(([, c
   .chip {
     padding: 0.3rem 0.7rem;
   }
+}
+
+.builder-btn {
+  width: fit-content;
+  margin-bottom: 0.75rem;
+  padding: 0.6rem 1.2rem;
+  border-radius: var(--radius-pill);
+  background: #7044d6;
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.builder-btn:hover {
+  background: #7d52e0;
 }
 </style>

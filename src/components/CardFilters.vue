@@ -6,6 +6,7 @@ const type = defineModel<string>('type', { default: '' })
 const rarity = defineModel<string>('rarity', { default: '' })
 const cost = defineModel<string>('cost', { default: '' })
 const effect = defineModel<string>('effect', { default: '' })
+const upgraded = defineModel<boolean>('upgraded', { default: false })
 const sort = defineModel<SortField>('sort', { default: 'name' })
 
 defineProps<{
@@ -65,6 +66,10 @@ const rarities = ['Starter', 'Common', 'Uncommon', 'Rare', 'Ancient']
         <option value="type">Type</option>
         <option value="rarity">Rarity</option>
       </select>
+      <label class="f-toggle">
+        <input v-model="upgraded" type="checkbox" />
+        Upgraded cards
+      </label>
     </div>
   </div>
 </template>
@@ -132,7 +137,6 @@ const rarities = ['Starter', 'Common', 'Uncommon', 'Rare', 'Ancient']
 }
 
 .search-input:focus {
-  outline: none;
   border-color: var(--color-accent);
   box-shadow: 0 0 0 3px var(--color-accent-soft);
   background: rgba(0, 0, 0, 0.35);
@@ -186,8 +190,20 @@ const rarities = ['Starter', 'Common', 'Uncommon', 'Rare', 'Ancient']
 }
 
 .f-select:focus {
-  outline: none;
   border-color: var(--color-accent);
   box-shadow: 0 0 0 3px var(--color-accent-soft);
+}
+
+.f-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0 0.5rem;
+  font-size: var(--text-xs);
+  cursor: pointer;
+}
+
+.f-toggle input {
+  accent-color: var(--color-accent);
 }
 </style>

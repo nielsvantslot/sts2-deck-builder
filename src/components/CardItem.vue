@@ -18,8 +18,15 @@ const cardRef = ref<HTMLElement | null>(null)
 const tooltip = useCardTooltip()
 const tiltStyle = ref('')
 
-function onFocus() {
-  if (cardRef.value) tooltip.show(props.card, cardRef.value)
+function onFocus(e: FocusEvent) {
+  // Only for keyboard focus: tapping or clicking a button shouldn't open it.
+  if (cardRef.value && (e.target as HTMLElement).matches(':focus-visible'))
+    tooltip.show(props.card, cardRef.value)
+}
+
+function onBlur() {
+  // Leave a tooltip alone if a tap or hover opened it.
+  if (tooltip.active.value?.anchor === cardRef.value) tooltip.hide()
 }
 
 function onPointerMove(e: PointerEvent) {
@@ -45,7 +52,7 @@ function onPointerLeave() {
     @pointermove="onPointerMove"
     @pointerleave="onPointerLeave"
     @focusin="onFocus"
-    @focusout="tooltip.hide"
+    @focusout="onBlur"
   >
     <div class="card-visual">
       <CardImage :card="card" />
@@ -116,6 +123,22 @@ function onPointerLeave() {
   transform: translateX(-50%) translateY(0);
 }
 
+/* No hover on touch screens: keep the buttons in view, below the card so they don't cover it. */
+@media (hover: none) {
+  .card-actions {
+    position: static;
+    justify-content: center;
+    transform: none;
+    opacity: 1;
+    padding: 0.35rem 0 0.5rem;
+  }
+
+  .card-visual:hover .card-actions,
+  .card-visual:focus-within .card-actions {
+    transform: none;
+  }
+}
+
 .btn-add,
 .btn-remove {
   border: 1px solid rgba(255, 255, 255, 0.15);
@@ -154,5 +177,13 @@ function onPointerLeave() {
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9);
   min-width: 1.5rem;
   text-align: center;
+}
+
+@media (hover: none) {
+  .btn-add,
+  .btn-remove {
+    width: 2.75rem;
+    height: 2.75rem;
+  }
 }
 </style>

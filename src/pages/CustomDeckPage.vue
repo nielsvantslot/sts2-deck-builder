@@ -2,6 +2,7 @@
 import CardImage from '@/components/CardImage.vue'
 import CharacterIcon from '@/components/CharacterIcon.vue'
 import DeckEffects from '@/components/DeckEffects.vue'
+import { usePageTitle } from '@/composables/usePageTitle'
 import { compareCost, resolveEntries } from '@/lib/card-lookup'
 import { CHARACTER_MAP } from '@/lib/constants'
 import { decodeDeck } from '@/lib/deck-code'
@@ -28,6 +29,8 @@ const heroTitle = computed(() => {
   if (deckName.value) return deckName.value
   return `Custom ${charInfo.value?.name ?? 'character'} deck`
 })
+
+usePageTitle(() => heroTitle.value)
 
 const resolved = computed(() => resolveEntries(decodedDeck.value?.entries ?? [], props.character))
 const resolvedCards = computed(() => resolved.value.cards)

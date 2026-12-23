@@ -5,11 +5,12 @@ import CharacterIcon from '@/components/CharacterIcon.vue'
 import DeckPanel from '@/components/DeckPanel.vue'
 import { useCards } from '@/composables/useCards'
 import { useDeck } from '@/composables/useDeck'
+import { usePageTitle } from '@/composables/usePageTitle'
 import { resolveEntries } from '@/lib/card-lookup'
 import { CHARACTER_MAP } from '@/lib/constants'
-import { decodeDeck, encodeDeck } from '@/lib/deck-code'
-import { loadDraft, saveDraft } from '@/lib/deck-storage'
-import { ref, watch } from 'vue'
+import { type DeckCodeEntry, decodeDeck, encodeDeck } from '@/lib/deck-code'
+import { deleteDeck, getDeck, listDecks, newDeckId, saveDeck } from '@/lib/saved-decks'
+import { nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 
 const props = defineProps<{ character: string }>()
@@ -24,6 +25,7 @@ const {
   costFilter,
   effectFilter,
   sortBy,
+  showUpgraded,
   characterCards,
   filteredCards,
   availableCosts,
@@ -36,6 +38,7 @@ const {
   stats,
   addCard,
   removeCard,
+  upgradeOne,
   clearDeck,
   getCount,
   loadDeck,
@@ -43,47 +46,136 @@ const {
 } = useDeck()
 
 const shareStatus = ref<'idle' | 'copied'>('idle')
+const shareUrl = ref('')
 const deckName = ref('')
 
-// A deck in the URL wins over the locally saved draft.
-const linkedDeck = typeof route.query.d === 'string' ? decodeDeck(route.query.d) : null
-const initialDeck = linkedDeck ?? loadDraft(props.character)
-if (initialDeck) {
-  deckName.value = initialDeck.name ?? ''
-  loadDeck(resolveEntries(initialDeck.entries, props.character).cards)
+usePageTitle(() => `${deckName.value.trim() || charInfo?.name} deck builder`)
+
+// The saved deck being edited. Null until a new or shared deck gets its first change.
+let deckId: string | null = null
+let savedCode = ''
+const currentCode = () => encodeDeck(exportDeck(), deckName.value)
+
+/** Pick the deck for this URL: a shared one, a saved one, a new one, or else the latest. */
+function openFromUrl() {
+  const { d, deck: id, new: isNew } = route.query
+  const shared = typeof d === 'string' ? decodeDeck(d) : null
+  let source: { entries: DeckCodeEntry[]; name?: string } | null = shared
+  deckId = null
+  if (!shared && isNew === undefined) {
+    const saved =
+      typeof id === 'string'
+        ? getDeck(id)
+        : listDecks().find((deck) => deck.characterId === props.character)
+    if (saved?.characterId === props.character) {
+      deckId = saved.id
+      source = saved
+    }
+  }
+  deckName.value = source?.name ?? ''
+  loadDeck(resolveEntries(source?.entries ?? [], props.character).cards)
+  savedCode = currentCode()
 }
+openFromUrl()
 
 watch([deckEntries, deckName], () => {
-  saveDraft(props.character, exportDeck(), deckName.value)
-  // Once edited, drop the linked deck from the URL so a refresh restores the draft instead.
-  if (route.query.d)
-    router.replace({ name: 'deck-builder', params: { character: props.character } })
+  shareUrl.value = ''
+  const code = currentCode()
+  if (code === savedCode) return
+  savedCode = code
+  if (!code) {
+    if (deckId) deleteDeck(deckId)
+    return
+  }
+  // A shared deck becomes a new saved deck, so it never replaces one of your own.
+  deckId ??= newDeckId()
+  saveDeck({
+    id: deckId,
+    characterId: props.character,
+    name: deckName.value.trim(),
+    entries: exportDeck(),
+  })
+  if (route.query.deck !== deckId) router.replace({ query: { deck: deckId } })
 })
 
+// Same page, different deck: the browser's back button, or "New deck".
+watch(
+  () => route.query,
+  (query) => {
+    if (route.name !== 'deck-builder' || (deckId && query.deck === deckId)) return
+    openFromUrl()
+  },
+)
+
+function startNewDeck() {
+  router.push({ query: { new: '1' } })
+}
+
 async function shareDeck() {
-  const n = deckName.value.trim()
-  const code = encodeDeck(exportDeck(), n)
+  const code = currentCode()
   if (!code) return
-  const url = new URL(
-    window.location.origin +
-      router.resolve({
-        name: 'custom-deck',
-        params: { character: props.character },
-        query: { d: code }, // no more n param
-      }).href,
-  )
-  await navigator.clipboard.writeText(url.toString())
+  const { href } = router.resolve({
+    name: 'custom-deck',
+    params: { character: props.character },
+    query: { d: code },
+  })
+  const url = window.location.origin + href
+  try {
+    await navigator.clipboard.writeText(url)
+  } catch {
+    shareUrl.value = url
+    return
+  }
   shareStatus.value = 'copied'
   setTimeout(() => {
     shareStatus.value = 'idle'
   }, 2000)
 }
+
+// On small screens the deck opens as a sheet over the cards.
+const sheetOpen = ref(false)
+const openButton = ref<HTMLButtonElement | null>(null)
+const closeButton = ref<HTMLButtonElement | null>(null)
+const wideScreen = window.matchMedia('(min-width: 961px)')
+
+async function openSheet() {
+  sheetOpen.value = true
+  await nextTick()
+  closeButton.value?.focus()
+}
+
+async function closeSheet() {
+  if (!sheetOpen.value) return
+  sheetOpen.value = false
+  await nextTick()
+  openButton.value?.focus()
+}
+
+function onKeydown(e: KeyboardEvent) {
+  if (e.key === 'Escape') closeSheet()
+}
+
+watch(sheetOpen, (open) => {
+  document.body.style.overflow = open ? 'hidden' : ''
+})
+
+onMounted(() => {
+  document.body.classList.add('has-deck-bar')
+  window.addEventListener('keydown', onKeydown)
+  wideScreen.addEventListener('change', closeSheet)
+})
+onUnmounted(() => {
+  document.body.classList.remove('has-deck-bar')
+  document.body.style.overflow = ''
+  window.removeEventListener('keydown', onKeydown)
+  wideScreen.removeEventListener('change', closeSheet)
+})
 </script>
 
 <template>
   <div class="page" :style="{ '--c': charInfo?.color }">
     <!-- ===== HERO ===== -->
-    <header class="hero">
+    <header class="hero" :inert="sheetOpen">
       <div class="hero-glow"></div>
       <div class="hero-inner">
         <RouterLink :to="`/characters/${character}`" class="back-link">
@@ -106,13 +198,14 @@ async function shareDeck() {
 
     <!-- ===== CONTENT ===== -->
     <div class="content">
-      <main class="main">
+      <main class="main" :inert="sheetOpen">
         <CardFilters
           v-model:search="searchQuery"
           v-model:type="typeFilter"
           v-model:rarity="rarityFilter"
           v-model:cost="costFilter"
           v-model:sort="sortBy"
+          v-model:upgraded="showUpgraded"
           v-model:effect="effectFilter"
           :effects="effectOptions"
           :costs="availableCosts"
@@ -126,18 +219,40 @@ async function shareDeck() {
         />
       </main>
 
-      <DeckPanel
-        :entries="deckEntries"
-        :deck-size="deckSize"
-        :deck-name="deckName"
-        :stats="stats"
-        :share-status="shareStatus"
-        @update:deckName="deckName = $event"
-        @add="addCard"
-        @remove="removeCard"
-        @clear="clearDeck"
-        @share="shareDeck"
-      />
+      <div v-if="sheetOpen" class="backdrop" @click="closeSheet"></div>
+      <div
+        class="deck-sheet"
+        :class="{ open: sheetOpen }"
+        :role="sheetOpen ? 'dialog' : undefined"
+        :aria-modal="sheetOpen || undefined"
+        :aria-label="sheetOpen ? 'Your deck' : undefined"
+      >
+        <button ref="closeButton" type="button" class="sheet-close" @click="closeSheet">
+          Back to cards
+        </button>
+        <DeckPanel
+          :entries="deckEntries"
+          :deck-size="deckSize"
+          :deck-name="deckName"
+          :stats="stats"
+          :share-status="shareStatus"
+          :share-url="shareUrl"
+          @update:deckName="deckName = $event"
+          @add="addCard"
+          @remove="removeCard"
+          @upgrade="upgradeOne"
+          @clear="clearDeck"
+          @new="startNewDeck"
+          @share="shareDeck"
+        />
+      </div>
+    </div>
+
+    <div class="deck-bar" :inert="sheetOpen">
+      <span aria-live="polite">{{ deckSize }} {{ deckSize === 1 ? 'card' : 'cards' }}</span>
+      <button ref="openButton" type="button" class="deck-bar-btn" @click="openSheet">
+        View deck
+      </button>
     </div>
   </div>
 </template>
@@ -314,6 +429,78 @@ async function shareDeck() {
 @media (max-width: 640px) {
   .hero-title {
     font-size: var(--text-2xl);
+  }
+}
+
+/* ===== DECK SHEET (small screens) ===== */
+.deck-sheet {
+  display: contents;
+}
+
+.sheet-close,
+.deck-bar {
+  display: none;
+}
+
+@media (max-width: 960px) {
+  .page {
+    padding-bottom: 5rem;
+  }
+
+  .deck-bar {
+    position: fixed;
+    inset: auto 0 0;
+    z-index: 110;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.6rem 1rem calc(0.6rem + env(safe-area-inset-bottom));
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(14, 12, 20, 0.97);
+    font-weight: 600;
+  }
+
+  .deck-bar-btn,
+  .sheet-close {
+    min-height: 2.75rem;
+    padding: 0 1.2rem;
+    border: 0;
+    border-radius: var(--radius-pill);
+    background: #7044d6;
+    color: #fff;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .deck-sheet {
+    display: none;
+  }
+
+  .deck-sheet.open {
+    position: fixed;
+    inset: 8vh 0 0;
+    z-index: 150;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem 1rem calc(1rem + env(safe-area-inset-bottom));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    border-radius: 20px 20px 0 0;
+    background: var(--color-surface-solid);
+  }
+
+  .sheet-close {
+    display: block;
+    flex-shrink: 0;
+  }
+
+  .backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 140;
+    background: rgba(0, 0, 0, 0.7);
   }
 }
 </style>

@@ -2,8 +2,9 @@
 
 Browse cards, build decks, and share them for Slay the Spire 2. Vue 3 and Vite, hosted on Vercel.
 
-- **Deck builder** for each of the five characters, with search, filters, and a mana curve. Your deck is saved in the browser.
+- **Deck builder** for each of the five characters, with search, filters, and a mana curve. Decks are saved in the browser and listed under My decks.
 - **Card effects** explained on hover or tap, including created cards like Shiv, with a filter and a per-deck summary.
+- **Upgraded cards**, per copy, in decks and share links.
 - **Share links** that hold the whole deck in the URL, so there is no database.
 - **Featured decks**: 15 written guides with pickups, removals, and combos.
 
@@ -32,13 +33,19 @@ This replaces `cards.json` and `created-cards.json` in `src/data/` with the curr
 
 `relics.json` and `potions.json` are not used yet. They came from [cjodo/sts2](https://github.com/cjodo/sts2) in March 2026 and are not refreshed by the script.
 
+A GitHub Actions workflow (`.github/workflows/update-cards.yml`) does this every Monday and opens a pull request if anything changed. It needs *Settings > Actions > General > Allow GitHub Actions to create and approve pull requests*.
+
+## Card art
+
+Art comes from Untapped.gg. In production, Vercel resizes it to small WebP files and caches them (`images` in `vercel.json`, `src/lib/card-art.ts`). If that fails, the browser loads the original instead. Locally it always loads the originals.
+
 ## Card effects
 
 `src/lib/effects.ts` lists every effect with its explanation and the wording that identifies it in the rules text. When the game adds a new effect, add it there.
 
 ## How sharing works
 
-A deck is stored as card titles and counts, compressed into the `d` query parameter (`src/lib/deck-code.ts`). Chat and social bots that open a `/share/` link are sent to `api/share.js`, which returns the preview title and image.
+A deck is stored as card titles and counts (a title ending in `+` is an upgraded card), compressed into the `d` query parameter (`src/lib/deck-code.ts`). Chat and social bots that open a `/share/` link are sent to `api/share.js`, which returns the preview title and image.
 
 ## Credits
 

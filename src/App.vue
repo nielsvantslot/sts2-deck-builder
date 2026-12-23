@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import CardTooltip from '@/components/CardTooltip.vue'
 import { Analytics } from '@vercel/analytics/vue'
-import { onMounted, onUnmounted, ref, watch } from 'vue'
+import { onMounted, onUnmounted, ref } from 'vue'
 import { RouterView, useRoute } from 'vue-router'
 
 const route = useRoute()
@@ -13,19 +13,6 @@ function onScroll() {
 
 onMounted(() => window.addEventListener('scroll', onScroll, { passive: true }))
 onUnmounted(() => window.removeEventListener('scroll', onScroll))
-
-watch(
-  () => route.name,
-  (name) => {
-    const titles: Record<string, string> = {
-      home: 'STS2 Deck Builder',
-      'deck-builder': 'STS2 Deck Builder',
-      'featured-deck': 'STS2 Deck Builder',
-    }
-    document.title = titles[name as string] ?? 'STS2 Deck Builder'
-  },
-  { immediate: true },
-)
 </script>
 
 <template>
@@ -37,10 +24,12 @@ watch(
       </RouterLink>
       <div class="nav-divider"></div>
       <RouterLink to="/" class="nav-link" :class="{ active: route.name === 'home' }">Home</RouterLink>
+      <RouterLink to="/my-decks" class="nav-link" :class="{ active: route.name === 'my-decks' }">My decks</RouterLink>
     </nav>
   </header>
   <main id="main-content">
-    <RouterView />
+    <!-- Rebuild the page when the path changes, but not when only the query does. -->
+    <RouterView :key="route.path" />
   </main>
   <CardTooltip />
   <Analytics />
@@ -122,6 +111,7 @@ watch(
   align-items: center;
   padding: 0.3rem 0.85rem;
   font-size: 0.78rem;
+  white-space: nowrap;
   font-weight: 500;
   color: var(--color-text-dim);
   text-decoration: none;
