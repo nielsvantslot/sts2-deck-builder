@@ -1,7 +1,11 @@
 <script setup lang="ts">
 import DeckEffects from '@/components/DeckEffects.vue'
 import DeckRelics from '@/components/DeckRelics.vue'
+import EntryPlan from '@/components/EntryPlan.vue'
+import StartRunButton from '@/components/StartRunButton.vue'
 import type { DeckEntry } from '@/composables/useDeck'
+import type { EncodedDeck } from '@/lib/deck-code'
+import { MAX_NOTE, PRIORITIES, PRIORITY_LABELS, type Plan, priorityOf } from '@/lib/plan'
 import type { Card, Relic } from '@/lib/types'
 import { computed, ref } from 'vue'
 
@@ -20,7 +24,14 @@ const props = defineProps<{
   /** Set when copying failed, so the link can be copied by hand. */
   shareUrl: string
   saveFailed: boolean
+  character: string
+  /** Cards that can be named as a replacement. */
+  cardTitles: string[]
+  /** The deck as a target for a run. */
+  target: EncodedDeck
 }>()
+
+const plan = defineModel<Plan>('plan', { required: true })
 
 const emit = defineEmits<{
   add: [card: Card]
@@ -48,6 +59,13 @@ function confirmClear() {
     }, 2000)
   }
 }
+
+const groups = computed(() =>
+  PRIORITIES.map((priority) => ({
+    priority,
+    entries: props.entries.filter((e) => priorityOf(plan.value, e.card.title) === priority),
+  })).filter((g) => g.entries.length),
+)
 
 const costDistribution = computed(() => {
   // 0-5 always show; the few cards above that share a "6+" column.
@@ -94,6 +112,9 @@ const maxCostCount = computed(() => Math.max(...costDistribution.value.map(([, c
           </button>
           <button class="action-pill" @click="emit('new')">New deck</button>
         </div>
+        <div v-if="!blank" class="deck-run">
+          <StartRunButton :character="character" :target="target" />
+        </div>
         <label v-if="shareUrl" class="deck-name">
           <span class="deck-name-label">Couldn't copy. Copy this link yourself:</span>
           <input
@@ -118,7 +139,7 @@ const maxCostCount = computed(() => Math.max(...costDistribution.value.map(([, c
     <!-- ===== RELICS ===== -->
     <div class="side-card side-card--relics">
       <h3 class="side-label">Relics</h3>
-      <DeckRelics :relics="relics" @remove="emit('removeRelic', $event)" />
+      <DeckRelics v-model:plan="plan" :relics="relics" @remove="emit('removeRelic', $event)" />
     </div>
 
     <!-- ===== COMPOSITION ===== -->
@@ -168,9 +189,10 @@ const maxCostCount = computed(() => Math.max(...costDistribution.value.map(([, c
       <h3 v-if="deckSize" class="side-label">Cards</h3>
 
       <div v-if="deckSize" class="entry-list">
+        <template v-for="group in groups" :key="group.priority">
+        <h4 class="entry-group">{{ PRIORITY_LABELS[group.priority] }}</h4>
+        <template v-for="entry in group.entries" :key="entry.card.title">
         <div
-          v-for="entry in entries"
-          :key="entry.card.title"
           class="entry"
           :class="[`entry-${entry.card.type.toLowerCase()}`, { 'is-upgraded': entry.card.upgraded }]"
         >
@@ -191,6 +213,19 @@ const maxCostCount = computed(() => Math.max(...costDistribution.value.map(([, c
             <button @click="emit('remove', entry.card)" title="Remove one" aria-label="Remove one">&minus;</button>
           </div>
         </div>
+        <EntryPlan v-model="plan" :title="entry.card.title" :card-titles="cardTitles" />
+        </template>
+        </template>
+        <label class="deck-note">
+          Note
+          <textarea
+            :value="plan.note"
+            :maxlength="MAX_NOTE"
+            rows="3"
+            placeholder="How do you play this deck?"
+            @input="plan = { ...plan, note: ($event.target as HTMLTextAreaElement).value }"
+          ></textarea>
+        </label>
       </div>
 
       <!-- Empty state -->
@@ -647,6 +682,44 @@ const maxCostCount = computed(() => Math.max(...costDistribution.value.map(([, c
     width: 2.25rem;
     height: 2.25rem;
     font-size: 1rem;
+  }
+}
+
+.deck-run {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.entry-group {
+  margin: 0.6rem 0 0.2rem;
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.deck-note {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  margin-top: 0.75rem;
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.deck-note textarea {
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: rgba(0, 0, 0, 0.25);
+  color: var(--color-text);
+  font: inherit;
+  resize: vertical;
+}
+
+@media (hover: none) {
+  .deck-note textarea {
+    font-size: 16px;
   }
 }
 </style>

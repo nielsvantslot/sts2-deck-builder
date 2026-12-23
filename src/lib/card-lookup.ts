@@ -23,6 +23,13 @@ export function findCard(title: string, characterId: string): Card | undefined {
   return card && title.endsWith('+') ? upgradeCard(card) : card
 }
 
+/** Every card this character can be offered: their own and colorless. */
+export function cardsFor(characterId: string): Card[] {
+  return [...cardsByKey.values()].filter((c) =>
+    [characterId, 'colorless'].includes(c.character.toLowerCase()),
+  )
+}
+
 /** Resolve deck entries to cards, listing titles that no longer exist. */
 export function resolveEntries(entries: DeckCodeEntry[], characterId: string) {
   const cards: { card: Card; count: number }[] = []

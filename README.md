@@ -6,6 +6,8 @@ Browse cards, build decks, and share them for Slay the Spire 2. Vue 3 and Vite, 
 - **Card effects** explained on hover or tap, including created cards like Shiv, with a filter and a per-deck summary.
 - **Upgraded cards**, per copy, in decks and share links.
 - **Relics** in every deck, starting with the character's own, with search and explanations.
+- **Build plans**: mark cards as core, good or optional, name replacements and add a note.
+- **Run helper**: log what you pick up during a run and see what your build still needs.
 - **Share links** that hold the whole deck in the URL, so there is no database.
 - **Featured decks**: 15 written guides with pickups, relics, removals, and combos.
 
@@ -48,7 +50,7 @@ Relic icons are small WebP files, loaded straight from Spire Codex.
 
 ## How sharing works
 
-A deck is stored as card titles and counts (a title ending in `+` is an upgraded card), plus the deck's name and relics, compressed into the `d` query parameter (`src/lib/deck-code.ts`). Chat and social bots that open a `/share/` link are sent to `api/share.js`, which returns the preview title and image.
+A deck is stored as card titles and counts (a title ending in `+` is an upgraded card), plus the deck's name, relics and build plan (`src/lib/plan.ts`), compressed into the `d` query parameter (`src/lib/deck-code.ts`). Chat and social bots that open a `/share/` link are sent to `api/share.js`, which returns the preview title and image.
 
 ## Credits
 

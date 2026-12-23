@@ -8,9 +8,10 @@ import { useCards } from '@/composables/useCards'
 import { useDeck } from '@/composables/useDeck'
 import { usePageTitle } from '@/composables/usePageTitle'
 import { useRelics } from '@/composables/useRelics'
-import { resolveEntries } from '@/lib/card-lookup'
+import { cardsFor, resolveEntries } from '@/lib/card-lookup'
 import { CHARACTER_MAP } from '@/lib/constants'
 import { type EncodedDeck, decodeDeck, encodeDeck } from '@/lib/deck-code'
+import { emptyPlan } from '@/lib/plan'
 import { deleteDeck, getDeck, listDecks, newDeckId, saveDeck } from '@/lib/saved-decks'
 import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
@@ -67,6 +68,14 @@ const shareStatus = ref<'idle' | 'copied'>('idle')
 const shareUrl = ref('')
 const saveFailed = ref(false)
 const deckName = ref('')
+const plan = ref(emptyPlan())
+const cardTitles = cardsFor(props.character).map((c) => c.title)
+const target = computed<EncodedDeck>(() => ({
+  entries: deckEntries.value.map(({ card, count }) => ({ title: card.title, count })),
+  name: deckName.value.trim(),
+  relics: deckRelics.value.map((r) => r.name),
+  plan: plan.value,
+}))
 
 usePageTitle(() => `${deckName.value.trim() || charInfo?.name} deck builder`)
 
@@ -74,7 +83,7 @@ usePageTitle(() => `${deckName.value.trim() || charInfo?.name} deck builder`)
 let deckId: string | null = null
 let savedCode = ''
 const currentCode = () =>
-  isBlank.value ? '' : encodeDeck(exportDeck(), deckName.value, exportRelics())
+  isBlank.value ? '' : encodeDeck(exportDeck(), deckName.value, exportRelics(), plan.value)
 
 /** Pick the deck for this URL: a shared one, a saved one, a new one, or else the latest. */
 function openFromUrl() {
@@ -95,11 +104,12 @@ function openFromUrl() {
   deckName.value = source?.name ?? ''
   loadDeck(resolveEntries(source?.entries ?? [], props.character).cards)
   loadRelics(source?.relics)
+  plan.value = source?.plan ?? emptyPlan()
   savedCode = currentCode()
 }
 openFromUrl()
 
-watch([deckEntries, deckName, deckRelics], () => {
+watch([deckEntries, deckName, deckRelics, plan], () => {
   shareUrl.value = ''
   const code = currentCode()
   if (code === savedCode) return
@@ -116,6 +126,7 @@ watch([deckEntries, deckName, deckRelics], () => {
     name: deckName.value.trim(),
     entries: exportDeck(),
     relics: exportRelics(),
+    plan: plan.value,
   })
   // Keep a shared link in the address bar if there's no saved copy to point to.
   if (saveFailed.value) return
@@ -134,6 +145,7 @@ watch(
 function clearAll() {
   clearDeck()
   loadRelics()
+  plan.value = emptyPlan()
 }
 
 function startNewDeck() {
@@ -276,6 +288,10 @@ onUnmounted(() => {
           Back to {{ view }}
         </button>
         <DeckPanel
+          v-model:plan="plan"
+          :character="character"
+          :card-titles="cardTitles"
+          :target="target"
           :entries="deckEntries"
           :deck-size="deckSize"
           :relics="deckRelics"

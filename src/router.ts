@@ -20,6 +20,17 @@ export const router = createRouter({
       component: () => import('@/pages/MyDecksPage.vue'),
     },
     {
+      path: '/runs',
+      name: 'runs',
+      component: () => import('@/pages/RunsPage.vue'),
+    },
+    {
+      path: '/runs/:runId',
+      name: 'run',
+      component: () => import('@/pages/RunPage.vue'),
+      props: true,
+    },
+    {
       path: '/decks/:deckId',
       name: 'featured-deck',
       component: () => import('@/pages/FeaturedDeckPage.vue'),

@@ -3,10 +3,12 @@ import CardImage from '@/components/CardImage.vue'
 import CharacterIcon from '@/components/CharacterIcon.vue'
 import DeckEffects from '@/components/DeckEffects.vue'
 import RelicTile from '@/components/RelicTile.vue'
+import StartRunButton from '@/components/StartRunButton.vue'
 import { usePageTitle } from '@/composables/usePageTitle'
 import { compareCost, resolveEntries } from '@/lib/card-lookup'
 import { CHARACTER_MAP } from '@/lib/constants'
 import { decodeDeck } from '@/lib/deck-code'
+import { PRIORITY_LABELS, baseTitle, emptyPlan, priorityOf } from '@/lib/plan'
 import { resolveRelics } from '@/lib/relics'
 import { computed } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
@@ -40,6 +42,28 @@ const resolvedRelics = computed(() =>
   resolveRelics(decodedDeck.value?.relics ?? [], props.character),
 )
 const missing = computed(() => [...resolved.value.missing, ...resolvedRelics.value.missing])
+
+// Only what the maker marked: cards left at "Good" without replacements say nothing extra.
+const plan = computed(() => decodedDeck.value?.plan ?? emptyPlan())
+const marked = computed(() => {
+  const names = [
+    ...resolvedCards.value.map((e) => baseTitle(e.card.title)),
+    ...resolvedRelics.value.relics.map((r) => r.name),
+  ]
+  const items = [...new Set(names)].map((name) => ({
+    name,
+    priority: priorityOf(plan.value, name),
+    or: plan.value.alternatives[name] ?? [],
+  }))
+  return (['core', 'good', 'optional'] as const)
+    .map((priority) => ({
+      priority,
+      items: items.filter(
+        (i) => i.priority === priority && (priority !== 'good' || i.or.length > 0),
+      ),
+    }))
+    .filter((g) => g.items.length)
+})
 
 const groupedByType = computed(() => {
   const groups = [
@@ -100,9 +124,12 @@ function goEdit() {
             <span>{{ charInfo?.name }}</span>
           </div>
 
-          <button class="edit-btn" type="button" @click="goEdit">
-            Edit deck
-          </button>
+          <div class="hero-actions">
+            <StartRunButton v-if="decodedDeck" :character="character" :target="decodedDeck" />
+            <button class="edit-btn" type="button" @click="goEdit">
+              Edit deck
+            </button>
+          </div>
         </div>
 
         <h1 class="hero-title">{{ heroTitle }}</h1>
@@ -115,6 +142,14 @@ function goEdit() {
         <p v-if="missing.length" class="cs-hint">
           Not available to this character, so left out: {{ missing.join(', ') }}.
         </p>
+        <section v-if="marked.length || plan.note" class="card-section">
+          <div class="cs-head"><h2 class="cs-title">Plan</h2></div>
+          <p v-if="plan.note" class="plan-note">{{ plan.note }}</p>
+          <p v-for="group in marked" :key="group.priority" class="plan-line">
+            <strong>{{ PRIORITY_LABELS[group.priority] }}:</strong>
+            <template v-for="(item, i) in group.items" :key="item.name">{{ i ? ', ' : ' ' }}{{ item.name }}<template v-if="item.or.length"> (or {{ item.or.join(' or ') }})</template></template>
+          </p>
+        </section>
         <section v-if="resolvedRelics.relics.length" class="card-section">
           <div class="cs-head">
             <h2 class="cs-title">Relics</h2>
@@ -749,6 +784,24 @@ function goEdit() {
 .relic-grid > li,
 .relic-grid :deep(.relic) {
   height: 100%;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.plan-note,
+.plan-line {
+  margin: 0;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.plan-note {
+  white-space: pre-line;
 }
 </style>
 

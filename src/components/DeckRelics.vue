@@ -1,9 +1,12 @@
 <script setup lang="ts">
+import PriorityButton from '@/components/PriorityButton.vue'
 import RelicIcon from '@/components/RelicIcon.vue'
 import { useCardTooltip } from '@/composables/useCardTooltip'
+import { type Plan, priorityOf, setPriority } from '@/lib/plan'
 import type { Relic } from '@/lib/types'
 
 defineProps<{ relics: Relic[] }>()
+const plan = defineModel<Plan>('plan', { required: true })
 const emit = defineEmits<{ remove: [relic: Relic] }>()
 
 const tooltip = useCardTooltip()
@@ -34,6 +37,12 @@ function remove(relic: Relic) {
         <RelicIcon :relic="relic" />
         {{ relic.name }}
       </span>
+      <PriorityButton
+        class="chip-priority"
+        :name="relic.name"
+        :priority="priorityOf(plan, relic.name)"
+        @change="plan = setPriority(plan, relic.name, $event)"
+      />
       <button
         type="button"
         class="chip-remove"
@@ -71,6 +80,10 @@ function remove(relic: Relic) {
   align-items: center;
   gap: 0.35rem;
   padding: 0.2rem 0 0.2rem 0.4rem;
+}
+
+.chip-priority {
+  margin-left: 0.4rem;
 }
 
 .chip-remove {

@@ -3,11 +3,13 @@ import CardImage from '@/components/CardImage.vue'
 import CharacterIcon from '@/components/CharacterIcon.vue'
 import DeckEffects from '@/components/DeckEffects.vue'
 import RelicTile from '@/components/RelicTile.vue'
+import StartRunButton from '@/components/StartRunButton.vue'
 import { usePageTitle } from '@/composables/usePageTitle'
 import allCards from '@/data/cards.json'
 import { FEATURED_DECKS, resolveDeckCards, resolveStarterCards } from '@/data/decks'
 import { CHARACTER_MAP } from '@/lib/constants'
 import { encodeDeck } from '@/lib/deck-code'
+import { guidePlan, guideTarget } from '@/lib/guides'
 import { resolveRelics } from '@/lib/relics'
 import type { Card } from '@/lib/types'
 import { computed } from 'vue'
@@ -83,6 +85,8 @@ const builderLink = computed(() => ({
     d: encodeDeck(
       allDeckCards.value.map(({ card, count }) => ({ title: card.title, count })),
       deck.value?.name,
+      undefined,
+      deck.value && guidePlan(deck.value),
     ),
     edit: '1',
   },
@@ -109,7 +113,10 @@ const maxCostCount = computed(() => Math.max(...costDistribution.value.map(([, c
           <span>{{ deck.character }}</span>
         </div>
         <h1 class="hero-title">{{ deck.name }}</h1>
-        <RouterLink :to="builderLink" class="builder-btn">Open in builder</RouterLink>
+        <div class="hero-actions">
+          <RouterLink :to="builderLink" class="builder-btn">Open in builder</RouterLink>
+          <StartRunButton :character="deck.characterId" :target="guideTarget(deck)" />
+        </div>
 
         <div class="hero-chips">
           <div class="chip"><span class="chip-val">{{ totalCards }}</span><span class="chip-key">Cards</span></div>
@@ -956,9 +963,15 @@ const maxCostCount = computed(() => Math.max(...costDistribution.value.map(([, c
   }
 }
 
-.builder-btn {
-  width: fit-content;
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
   margin-bottom: 0.75rem;
+}
+
+.builder-btn {
   padding: 0.6rem 1.2rem;
   border-radius: var(--radius-pill);
   background: #7044d6;

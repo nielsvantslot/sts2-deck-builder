@@ -25,6 +25,7 @@ onUnmounted(() => window.removeEventListener('scroll', onScroll))
       <div class="nav-divider"></div>
       <RouterLink to="/" class="nav-link" :class="{ active: route.name === 'home' }">Home</RouterLink>
       <RouterLink to="/my-decks" class="nav-link" :class="{ active: route.name === 'my-decks' }">My decks</RouterLink>
+      <RouterLink to="/runs" class="nav-link" :class="{ active: route.name === 'runs' || route.name === 'run' }">Runs</RouterLink>
     </nav>
   </header>
   <main id="main-content">
@@ -127,6 +128,12 @@ onUnmounted(() => window.removeEventListener('scroll', onScroll))
 .nav-link.active {
   color: var(--color-accent);
   background: var(--color-accent-soft);
+}
+
+@media (max-width: 400px) {
+  .nav-link {
+    padding: 0.3rem 0.6rem;
+  }
 }
 
 #main-content {
