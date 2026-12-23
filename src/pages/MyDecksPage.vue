@@ -56,7 +56,7 @@ function remove(deck: SavedDeck) {
           }"
         >
           <strong>{{ title(deck) }}</strong>
-          <span>{{ size(deck) }} {{ size(deck) === 1 ? 'card' : 'cards' }}, changed {{ date(deck) }}</span>
+          <span>{{ size(deck) }} {{ size(deck) === 1 ? 'card' : 'cards' }}<template v-if="deck.relics">, {{ deck.relics.length }} {{ deck.relics.length === 1 ? 'relic' : 'relics' }}</template>, changed {{ date(deck) }}</span>
         </RouterLink>
         <button type="button" class="btn" :aria-label="`Duplicate ${title(deck)}`" @click="duplicate(deck)">
           Duplicate

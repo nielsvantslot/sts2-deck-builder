@@ -2,11 +2,13 @@
 import CardImage from '@/components/CardImage.vue'
 import CharacterIcon from '@/components/CharacterIcon.vue'
 import DeckEffects from '@/components/DeckEffects.vue'
+import RelicTile from '@/components/RelicTile.vue'
 import { usePageTitle } from '@/composables/usePageTitle'
 import allCards from '@/data/cards.json'
 import { FEATURED_DECKS, resolveDeckCards, resolveStarterCards } from '@/data/decks'
 import { CHARACTER_MAP } from '@/lib/constants'
 import { encodeDeck } from '@/lib/deck-code'
+import { resolveRelics } from '@/lib/relics'
 import type { Card } from '@/lib/types'
 import { computed } from 'vue'
 
@@ -36,6 +38,14 @@ const pickupGroups = computed(() => {
     if (group) group.cards.push(entry)
   }
   return groups.filter((g) => g.cards.length > 0)
+})
+
+const relicPicks = computed(() => {
+  const guide = deck.value
+  if (!guide) return []
+  return guide.relics.flatMap(({ name, reason }) =>
+    resolveRelics([name], guide.characterId).relics.map((relic) => ({ relic, reason })),
+  )
 })
 
 const removals = computed(() => deck.value?.removals ?? [])
@@ -158,6 +168,19 @@ const maxCostCount = computed(() => Math.max(...costDistribution.value.map(([, c
               </div>
             </div>
           </div>
+        </section>
+
+        <!-- RELICS -->
+        <section class="card-section" v-reveal>
+          <div class="cs-head">
+            <h2 class="cs-title">Relics to Look For</h2>
+          </div>
+          <p class="cs-hint">Take these if you find them. The deck works without them.</p>
+          <ul class="relic-grid">
+            <li v-for="{ relic, reason } in relicPicks" :key="relic.name">
+              <RelicTile :relic="relic" :reason="reason" />
+            </li>
+          </ul>
         </section>
 
         <!-- KEY COMBOS -->
@@ -947,5 +970,17 @@ const maxCostCount = computed(() => Math.max(...costDistribution.value.map(([, c
 
 .builder-btn:hover {
   background: #7d52e0;
+}
+
+.relic-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+  gap: 0.75rem;
+  list-style: none;
+}
+
+.relic-grid > li,
+.relic-grid :deep(.relic) {
+  height: 100%;
 }
 </style>

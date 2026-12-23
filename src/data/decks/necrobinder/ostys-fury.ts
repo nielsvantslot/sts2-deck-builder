@@ -32,6 +32,17 @@ export const ostysFury: FeaturedDeck = {
       reason: 'Osty attacks are far more efficient. Remove 1 if you have spare gold.',
     },
   ],
+  relics: [
+    {
+      name: 'Bone Flute',
+      reason: 'Osty attacks many times a turn, and each attack gives 2 Block.',
+    },
+    {
+      name: 'Ornamental Fan',
+      reason: 'Poke and Rattle are cheap Attacks, so playing 3 in a turn for 4 Block is easy.',
+    },
+    { name: 'Nunchaku', reason: 'Every 10 Attacks give 1 Energy, which helps pay for Squeeze.' },
+  ],
   combos: [
     {
       name: 'Calcify + Rattle Chain',

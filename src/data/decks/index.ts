@@ -9,6 +9,8 @@ export interface FeaturedDeck {
   strategy: string
   pickups: { title: string; count: number; priority?: 'core' | 'high' | 'situational' }[]
   removals?: { title: string; reason: string }[]
+  /** Relics worth taking, and why. */
+  relics: { name: string; reason: string }[]
   combos: { name: string; description: string }[]
 }
 

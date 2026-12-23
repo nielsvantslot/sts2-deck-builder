@@ -31,6 +31,19 @@ export const spectralTide: FeaturedDeck = {
       reason: 'Ethereal attacks like Defile deal more damage. Remove 1 if you have spare gold.',
     },
   ],
+  relics: [
+    {
+      name: 'Ghost Seed',
+      reason:
+        "Strikes and Defends become Ethereal, so they count for Spirit of Ash, Pagestorm and Banshee's Cry.",
+    },
+    { name: 'Big Hat', reason: 'Starts each combat with 2 extra Ethereal cards in your Hand.' },
+    {
+      name: 'Joss Paper',
+      reason:
+        'Ethereal cards you leave in your Hand Exhaust, and every fifth Exhaust draws a card.',
+    },
+  ],
   combos: [
     {
       name: 'Spirit of Ash Fortress',

@@ -45,7 +45,7 @@ export const CHARACTERS: Character[] = [
     color: 'var(--color-regent)',
     hp: 75,
     description: 'Heir to the Throne of Stars. Wields cosmic powers but his minions do the work.',
-    relic: { name: 'Divine Right', description: 'At the start of combat, gain 3 Stars.' },
+    relic: { name: 'Divine Right', description: 'At the start of each combat, gain 3 Stars.' },
     imageHeight: '125%',
     imagePosition: '50% -180px',
   },

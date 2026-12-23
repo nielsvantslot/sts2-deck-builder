@@ -32,6 +32,21 @@ export const lightningStorm: FeaturedDeck = {
       reason: 'Powers and Lightning do the damage. Remove 1 if you have spare gold.',
     },
   ],
+  relics: [
+    {
+      name: 'Mummified Hand',
+      reason: 'Every Power you play makes a random card in your Hand free that turn.',
+    },
+    {
+      name: 'Game Piece',
+      reason: 'Every Power also draws a card, so you find the next one sooner.',
+    },
+    {
+      name: 'Metronome',
+      reason:
+        'Storm and Voltaic Channel a lot of Orbs. The seventh deals 30 damage to ALL enemies.',
+    },
+  ],
   combos: [
     {
       name: 'Storm + Power Spam',

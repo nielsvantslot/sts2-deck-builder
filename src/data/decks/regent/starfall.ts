@@ -30,6 +30,21 @@ export const starfall: FeaturedDeck = {
         'The deck wins fast through damage — Patter handles Block better. Consider removing 1 if the opportunity arises.',
     },
   ],
+  relics: [
+    {
+      name: 'Lunar Pastry',
+      reason: 'One more Star each turn gets you to the 7 for Seven Stars sooner.',
+    },
+    {
+      name: 'Vajra',
+      reason: '1 Strength from the start adds 7 damage per enemy to every Seven Stars.',
+    },
+    {
+      name: 'Mini Regent',
+      reason:
+        'Spend a Star early in the turn, on Cloak of Stars for example, and Seven Stars gets the Strength.',
+    },
+  ],
   combos: [
     {
       name: 'Genesis + Seven Stars',

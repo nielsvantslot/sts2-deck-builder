@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { encodeDeck, decodeDeck, type DeckCodeEntry } from '../src/lib/deck-code'
+import { type DeckCodeEntry, decodeDeck, encodeDeck } from '../src/lib/deck-code'
 
 describe('deck-code', () => {
   const sampleDeck: DeckCodeEntry[] = [
@@ -66,5 +66,17 @@ describe('deck-code', () => {
     // Even a 50-card deck should produce a reasonably short URL
     expect(encoded.length).toBeLessThan(500)
     expect(decodeDeck(encoded)).toEqual({ entries: big, name: 'Big Deck' })
+  })
+
+  it('keeps relics, including an empty list', () => {
+    const entries = [{ title: 'Bash', count: 1 }]
+    expect(decodeDeck(encodeDeck(entries, 'A', ['Vajra']))).toMatchObject({
+      entries,
+      name: 'A',
+      relics: ['Vajra'],
+    })
+    expect(decodeDeck(encodeDeck(entries, '', []))?.relics).toEqual([])
+    expect(decodeDeck(encodeDeck(entries, 'A'))?.relics).toBeUndefined()
+    expect(decodeDeck(encodeDeck([], '', ['Vajra']))?.relics).toEqual(['Vajra'])
   })
 })

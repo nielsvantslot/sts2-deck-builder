@@ -32,7 +32,7 @@ export const EFFECTS: Effect[] = [
     'Buffs and resources',
     'Energy',
     'Pays for cards. You normally get 3 each turn.',
-    /\bgains? \d+ Energy\b|\bDouble your Energy\b/i,
+    /\bgains? \d+ (?:additional )?Energy\b|\bDouble your Energy\b/i,
   ),
   effect(
     'Buffs and resources',

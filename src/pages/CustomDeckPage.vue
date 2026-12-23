@@ -2,10 +2,12 @@
 import CardImage from '@/components/CardImage.vue'
 import CharacterIcon from '@/components/CharacterIcon.vue'
 import DeckEffects from '@/components/DeckEffects.vue'
+import RelicTile from '@/components/RelicTile.vue'
 import { usePageTitle } from '@/composables/usePageTitle'
 import { compareCost, resolveEntries } from '@/lib/card-lookup'
 import { CHARACTER_MAP } from '@/lib/constants'
 import { decodeDeck } from '@/lib/deck-code'
+import { resolveRelics } from '@/lib/relics'
 import { computed } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 
@@ -34,7 +36,10 @@ usePageTitle(() => heroTitle.value)
 
 const resolved = computed(() => resolveEntries(decodedDeck.value?.entries ?? [], props.character))
 const resolvedCards = computed(() => resolved.value.cards)
-const missingCards = computed(() => resolved.value.missing)
+const resolvedRelics = computed(() =>
+  resolveRelics(decodedDeck.value?.relics ?? [], props.character),
+)
+const missing = computed(() => [...resolved.value.missing, ...resolvedRelics.value.missing])
 
 const groupedByType = computed(() => {
   const groups = [
@@ -80,7 +85,7 @@ function goEdit() {
 </script>
 
 <template>
-  <div class="page" v-if="resolvedCards.length" :style="{ '--c': charInfo?.color }">
+  <div class="page" v-if="resolvedCards.length || resolvedRelics.relics.length" :style="{ '--c': charInfo?.color }">
     <header class="hero">
       <div class="hero-glow"></div>
       <div class="hero-inner">
@@ -107,16 +112,24 @@ function goEdit() {
 
     <div class="content">
       <main class="main">
-        <section class="card-section" v-reveal>
+        <p v-if="missing.length" class="cs-hint">
+          Not available to this character, so left out: {{ missing.join(', ') }}.
+        </p>
+        <section v-if="resolvedRelics.relics.length" class="card-section">
+          <div class="cs-head">
+            <h2 class="cs-title">Relics</h2>
+            <span class="cs-count">{{ resolvedRelics.relics.length }}</span>
+          </div>
+          <ul class="relic-grid">
+            <li v-for="relic in resolvedRelics.relics" :key="relic.name"><RelicTile :relic="relic" /></li>
+          </ul>
+        </section>
+        <section v-if="totalCards" class="card-section" v-reveal>
           <div class="cs-head">
             <h2 class="cs-title">Cards</h2>
-            <span class="cs-count">{{ totalCards }} cards</span>
+            <span class="cs-count">{{ totalCards }} {{ totalCards === 1 ? 'card' : 'cards' }}</span>
           </div>
           <p class="cs-hint">Use Edit deck to open this list in the builder.</p>
-          <p v-if="missingCards.length" class="cs-hint">
-            No longer in the game, so left out: {{ missingCards.join(', ') }}.
-          </p>
-
           <div v-for="group in groupedByType" :key="group.key" class="prio-group">
             <div class="prio-bar" :class="`prio-${group.key.toLowerCase()}`">
               <span class="prio-dot"></span>
@@ -139,7 +152,7 @@ function goEdit() {
         </section>
       </main>
 
-      <aside class="sidebar">
+      <aside v-if="totalCards" class="sidebar">
         <div class="side-card" v-reveal>
           <h3 class="side-label">Mana Curve</h3>
           <div class="curve">
@@ -724,6 +737,18 @@ function goEdit() {
   .gc-body {
     padding: 1.5rem;
   }
+}
+
+.relic-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+  gap: 0.75rem;
+  list-style: none;
+}
+
+.relic-grid > li,
+.relic-grid :deep(.relic) {
+  height: 100%;
 }
 </style>
 

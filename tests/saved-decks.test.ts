@@ -6,6 +6,7 @@ const deck = (id: string, characterId = 'ironclad') => ({
   characterId,
   name: `Deck ${id}`,
   entries: [{ title: 'Bash+', count: 1 }],
+  relics: ['Vajra'],
 })
 
 describe('saved decks', () => {

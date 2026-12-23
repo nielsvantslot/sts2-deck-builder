@@ -1,12 +1,16 @@
 <script setup lang="ts">
 import DeckEffects from '@/components/DeckEffects.vue'
+import DeckRelics from '@/components/DeckRelics.vue'
 import type { DeckEntry } from '@/composables/useDeck'
-import type { Card } from '@/lib/types'
+import type { Card, Relic } from '@/lib/types'
 import { computed, ref } from 'vue'
 
 const props = defineProps<{
   entries: DeckEntry[]
   deckSize: number
+  relics: Relic[]
+  /** Nothing chosen yet, so nothing to save, share or clear. */
+  blank: boolean
   deckName: string
   stats: {
     types: Record<string, number>
@@ -22,6 +26,7 @@ const emit = defineEmits<{
   add: [card: Card]
   remove: [card: Card]
   upgrade: [card: Card]
+  removeRelic: [relic: Relic]
   new: []
   clear: []
   share: []
@@ -64,7 +69,7 @@ const maxCostCount = computed(() => Math.max(...costDistribution.value.map(([, c
       <div class="deck-header">
         <div class="deck-title-row">
           <h2 class="deck-title">Your Deck</h2>
-          <span class="deck-count">{{ deckSize }}</span>
+          <span class="deck-count">{{ deckSize }} {{ deckSize === 1 ? 'card' : 'cards' }}, {{ relics.length }} {{ relics.length === 1 ? 'relic' : 'relics' }}</span>
         </div>
         <label class="deck-name">
           <span class="deck-name-label">Deck name</span>
@@ -77,7 +82,7 @@ const maxCostCount = computed(() => Math.max(...costDistribution.value.map(([, c
             @input="emit('update:deckName', ($event.target as HTMLInputElement).value)"
           />
         </label>
-        <div v-if="deckSize" class="deck-actions">
+        <div v-if="!blank" class="deck-actions">
           <button class="action-pill action-pill--share" :class="{ copied: shareStatus === 'copied' }" @click="emit('share')">
             <svg v-if="shareStatus === 'idle'" width="12" height="12" viewBox="0 0 16 16" fill="none"><path d="M6 10l4-4M13 3a2 2 0 1 1-4 0 2 2 0 0 1 4 0ZM7 8a2 2 0 1 1-4 0 2 2 0 0 1 4 0ZM13 13a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
             <svg v-else width="12" height="12" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.5 3.5L13 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -103,11 +108,17 @@ const maxCostCount = computed(() => Math.max(...costDistribution.value.map(([, c
           <template v-if="saveFailed">
             This browser blocks saving. Use Share to keep your deck.
           </template>
-          <template v-else-if="deckSize">Changes are saved in this browser.</template>
+          <template v-else-if="!blank">Changes are saved in this browser.</template>
           <template v-else>Your deck is saved as you build.</template>
-          <RouterLink to="/my-decks">My decks</RouterLink>
+          {{ ' ' }}<RouterLink to="/my-decks">My decks</RouterLink>
         </div>
       </div>
+    </div>
+
+    <!-- ===== RELICS ===== -->
+    <div class="side-card side-card--relics">
+      <h3 class="side-label">Relics</h3>
+      <DeckRelics :relics="relics" @remove="emit('removeRelic', $event)" />
     </div>
 
     <!-- ===== COMPOSITION ===== -->
@@ -602,6 +613,7 @@ const maxCostCount = computed(() => Math.max(...costDistribution.value.map(([, c
   }
 
   .side-card--header,
+  .side-card--relics,
   .side-card--effects {
     grid-column: 1 / -1;
   }

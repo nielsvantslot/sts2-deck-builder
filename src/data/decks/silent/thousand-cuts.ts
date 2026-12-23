@@ -37,6 +37,19 @@ export const thousandCuts: FeaturedDeck = {
         'Lower priority — Cloak and Dagger replaces the Block role. Consider removing 1 if the opportunity arises.',
     },
   ],
+  relics: [
+    { name: 'Ninja Scroll', reason: 'Three free Shivs at the start of every combat.' },
+    {
+      name: 'Shuriken',
+      reason:
+        'Shivs are Attacks, so three in a turn give 1 Strength, which makes the later ones hit harder.',
+    },
+    {
+      name: 'Helical Dart',
+      reason:
+        'Each Shiv gives 1 Dexterity for the turn. Play them before Backflip or Cloak and Dagger.',
+    },
+  ],
   combos: [
     {
       name: 'Fan of Knives + Shiv Generators',

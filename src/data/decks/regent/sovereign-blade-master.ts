@@ -32,6 +32,20 @@ export const sovereignBladeMaster: FeaturedDeck = {
       reason: 'Sovereign Blade replaces all your damage needs. Remove 1 if you have spare gold.',
     },
   ],
+  relics: [
+    {
+      name: 'Fencing Manual',
+      reason: 'Forges 10 at the start of combat and puts Sovereign Blade in your Hand.',
+    },
+    {
+      name: 'Lunar Pastry',
+      reason: 'A Star every turn helps you reach the 4 you need for The Smith.',
+    },
+    {
+      name: 'Pen Nib',
+      reason: 'Every 10th Attack deals double damage. Try to make that one Sovereign Blade.',
+    },
+  ],
   combos: [
     {
       name: 'The Smith + Furnace Forge Rush',

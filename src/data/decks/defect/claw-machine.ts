@@ -33,6 +33,20 @@ export const clawMachine: FeaturedDeck = {
         'The deck is all-in on 0-cost offense. Consider removing 1 if you need room for more Claws.',
     },
   ],
+  relics: [
+    {
+      name: 'Power Cell',
+      reason: 'Puts two of your 0-cost cards into your Hand at the start of each combat.',
+    },
+    {
+      name: 'Shuriken',
+      reason: 'Three 0-cost Attacks in a turn is easy here, and each time gives 1 Strength.',
+    },
+    {
+      name: 'Nunchaku',
+      reason: 'Every 10 Attacks give 1 Energy, which helps pay for All for One.',
+    },
+  ],
   combos: [
     {
       name: 'Claw Stacking',

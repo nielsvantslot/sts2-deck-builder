@@ -34,6 +34,17 @@ export const shadowDancer: FeaturedDeck = {
         'Predator and Pounce hit much harder under Tracking. Remove 1 if you have spare gold.',
     },
   ],
+  relics: [
+    {
+      name: 'Tough Bandages',
+      reason: 'Discarding is how you play your Sly cards. Now each discard also gives 3 Block.',
+    },
+    { name: 'Tingsha', reason: 'Each discard also deals 3 damage, on top of the free Sly card.' },
+    {
+      name: 'Paper Krane',
+      reason: 'You keep enemies Weak anyway. This lowers their damage by 40% instead of 25%.',
+    },
+  ],
   combos: [
     {
       name: 'Tracking + Permanent Weak',

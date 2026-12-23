@@ -35,6 +35,21 @@ export const corruptionEngine: FeaturedDeck = {
       reason: 'Feel No Pain and Second Wind generate far more Block. Consider removing 1 later on.',
     },
   ],
+  relics: [
+    {
+      name: "Charon's Ashes",
+      reason: 'With Corruption out, every Skill you play also deals 3 damage to ALL enemies.',
+    },
+    {
+      name: 'Joss Paper',
+      reason:
+        'Corruption, Second Wind and Fiend Fire Exhaust a lot of cards, so the extra draws come quickly.',
+    },
+    {
+      name: 'Burning Sticks',
+      reason: 'Play Offering as your first Skill that Exhausts and you get a second one.',
+    },
+  ],
   combos: [
     {
       name: 'The Engine: Corruption + Dark Embrace + Feel No Pain',

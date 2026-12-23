@@ -30,6 +30,15 @@ export const celestialEmperor: FeaturedDeck = {
       reason: 'Black Hole and Heavenly Drill handle damage. Remove 1 if you have spare gold.',
     },
   ],
+  relics: [
+    { name: 'Lunar Pastry', reason: 'The Star you gain each turn also triggers Black Hole.' },
+    {
+      name: 'Mini Regent',
+      reason:
+        'You spend Stars almost every turn, and the Strength counts on every hit of Heavenly Drill.',
+    },
+    { name: 'Galactic Dust', reason: 'Pays you back 10 Block for every 10 Stars you spend.' },
+  ],
   combos: [
     {
       name: 'The Sealed Throne + Black Hole',

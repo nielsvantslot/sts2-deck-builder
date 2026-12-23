@@ -30,6 +30,17 @@ export const absoluteZero: FeaturedDeck = {
       reason: 'Frost Orbs and Hailstorm handle damage passively. Remove 1 if you have spare gold.',
     },
   ],
+  relics: [
+    {
+      name: 'Data Disk',
+      reason: '1 Focus from the first turn means every Frost Orb gives 1 more Block.',
+    },
+    {
+      name: 'Gold-Plated Cables',
+      reason: 'Your rightmost Orb triggers once more, like a free Loop.',
+    },
+    { name: 'Runic Capacitor', reason: 'Three more Orb Slots hold three more Frost Orbs.' },
+  ],
   combos: [
     {
       name: 'Focus + Frost Wall',

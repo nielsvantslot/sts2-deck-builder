@@ -33,6 +33,22 @@ export const toxicTempest: FeaturedDeck = {
       reason: 'Poison does the killing — Strikes waste energy. Remove 1–2 if you have spare gold.',
     },
   ],
+  relics: [
+    {
+      name: 'Snecko Skull',
+      reason:
+        'Noxious Fumes and Corrosive Wave apply Poison many times, and this adds 1 each time.',
+    },
+    {
+      name: 'Twisted Funnel',
+      reason: 'Every enemy starts with 4 Poison, so Accelerant pays off right away.',
+    },
+    {
+      name: 'Unsettling Lamp',
+      reason:
+        'Doubles your first debuff card each combat. Open with Deadly Poison for 10 Poison instead of 5.',
+    },
+  ],
   combos: [
     {
       name: 'Burst + Corrosive Wave',

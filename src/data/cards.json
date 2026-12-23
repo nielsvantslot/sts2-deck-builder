@@ -2762,13 +2762,13 @@
   },
   {
     "title": "Borrowed Time",
-    "description": "Gain 4 Energy. Cards cost an additional 1 Energy this turn.",
+    "description": "Gain 4 Energy. Cards cost 1 additional Energy this turn.",
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "1",
     "rarity": "Uncommon",
     "upgrade": {
-      "description": "Gain 6 Energy. Cards cost an additional 1 Energy this turn."
+      "description": "Gain 6 Energy. Cards cost 1 additional Energy this turn."
     }
   },
   {

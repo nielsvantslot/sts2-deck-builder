@@ -47,13 +47,21 @@ function unit(icon: Icon, amount: string): string {
 export function plainText(description: string): string {
   return (
     description
+      // Colour tags can sit between a number and its icon.
+      .replace(/\[\/?[a-z]+\]/g, '')
       // Here the star icon means Stars in general, not an amount of one.
       .replace(/\bspend or gain \[star:1\]/g, 'spend or gain Stars')
       .replace(/\byou spend \[star:1\]/g, 'you spend Stars')
       .replace(/\ba \[star:1\] cost/g, 'a Star cost')
+      // Relics put the amount after "additional": "an additional [energy:2]".
+      .replace(
+        /\ban additional \[(energy|star):(\d+)\]/g,
+        (_, icon: Icon, n: string) => `${n} additional ${unit(icon, n)}`,
+      )
+      .replace(/\bunspent \[(energy|star):1\]/g, (_, icon: Icon) => `unspent ${unit(icon, 'X')}`)
       // An icon after a number is just the unit: "0[energy:1]", "9 [star:1]", "1 less [energy:1]".
-      .replace(/\b(\d+|X)( less)? ?\[(energy|star):1\]/g, (_, n: string, less, icon: Icon) =>
-        less ? `${n}${less} ${unit(icon, '1')}` : `${n} ${unit(icon, n)}`,
+      .replace(/\b(\d+|X)( less| more)? ?\[(energy|star):1\]/g, (_, n: string, word, icon: Icon) =>
+        word ? `${n}${word} ${unit(icon, '1')}` : `${n} ${unit(icon, n)}`,
       )
       .replace(
         /\b(each|every|per) \[(energy|star):1\]/gi,
@@ -61,7 +69,6 @@ export function plainText(description: string): string {
       )
       // On its own, the icon carries the amount.
       .replace(/\[(energy|star):(\d+)\]/g, (_, icon: Icon, n: string) => `${n} ${unit(icon, n)}`)
-      .replace(/\[\/?[a-z]+\]/g, '')
       .replace(/\s+/g, ' ')
       .trim()
   )

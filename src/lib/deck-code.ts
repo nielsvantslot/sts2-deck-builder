@@ -8,19 +8,21 @@ export interface DeckCodeEntry {
 export interface EncodedDeck {
   entries: DeckCodeEntry[]
   name?: string
+  /** Relic names. Missing in codes made before relics existed. */
+  relics?: string[]
 }
 
 /**
  * Encode a deck into a compact URL-safe string.
- * Named decks: { entries: [[title, count], ...], name } → JSON → lz-string compressed.
- * Unnamed decks: [[title, count], ...] → JSON → lz-string compressed.
+ * With a name or relics: { entries: [[title, count], ...], name?, relics? }.
+ * Otherwise just [[title, count], ...]. Either way: JSON → lz-string compressed.
  */
-export function encodeDeck(entries: DeckCodeEntry[], name?: string): string {
-  if (entries.length === 0) return ''
+export function encodeDeck(entries: DeckCodeEntry[], name?: string, relics?: string[]): string {
+  if (entries.length === 0 && !relics?.length) return ''
   const compact = entries.map(({ title, count }) => [title, count])
-  const trimmed = name?.trim()
+  const trimmed = name?.trim() || undefined
   return compressToEncodedURIComponent(
-    JSON.stringify(trimmed ? { entries: compact, name: trimmed } : compact),
+    JSON.stringify(trimmed || relics ? { entries: compact, name: trimmed, relics } : compact),
   )
 }
 
@@ -51,7 +53,11 @@ export function decodeDeck(code: string): EncodedDeck | null {
       if (!Array.isArray(parsed.entries)) return null
       const entries = parseEntries(parsed.entries)
       const name = 'name' in parsed && typeof parsed.name === 'string' ? parsed.name : undefined
-      return entries && { entries, name }
+      const relics =
+        'relics' in parsed && Array.isArray(parsed.relics)
+          ? parsed.relics.filter((r): r is string => typeof r === 'string')
+          : undefined
+      return entries && { entries, name, relics }
     }
     return null
   } catch {

@@ -3,14 +3,16 @@ import CardFilters from '@/components/CardFilters.vue'
 import CardList from '@/components/CardList.vue'
 import CharacterIcon from '@/components/CharacterIcon.vue'
 import DeckPanel from '@/components/DeckPanel.vue'
+import RelicPicker from '@/components/RelicPicker.vue'
 import { useCards } from '@/composables/useCards'
 import { useDeck } from '@/composables/useDeck'
 import { usePageTitle } from '@/composables/usePageTitle'
+import { useRelics } from '@/composables/useRelics'
 import { resolveEntries } from '@/lib/card-lookup'
 import { CHARACTER_MAP } from '@/lib/constants'
-import { type DeckCodeEntry, decodeDeck, encodeDeck } from '@/lib/deck-code'
+import { type EncodedDeck, decodeDeck, encodeDeck } from '@/lib/deck-code'
 import { deleteDeck, getDeck, listDecks, newDeckId, saveDeck } from '@/lib/saved-decks'
-import { nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
+import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 
 const props = defineProps<{ character: string }>()
@@ -45,6 +47,22 @@ const {
   exportDeck,
 } = useDeck()
 
+const {
+  relicSearch,
+  relicRarity,
+  deckRelics,
+  filteredRelics,
+  onlyStartingRelic,
+  hasRelic,
+  toggleRelic,
+  loadRelics,
+  exportRelics,
+  clearRelicFilters,
+} = useRelics(props.character)
+
+const view = ref<'cards' | 'relics'>('cards')
+const isBlank = computed(() => deckSize.value === 0 && onlyStartingRelic.value)
+
 const shareStatus = ref<'idle' | 'copied'>('idle')
 const shareUrl = ref('')
 const saveFailed = ref(false)
@@ -55,13 +73,14 @@ usePageTitle(() => `${deckName.value.trim() || charInfo?.name} deck builder`)
 // The saved deck being edited. Null until a new or shared deck gets its first change.
 let deckId: string | null = null
 let savedCode = ''
-const currentCode = () => encodeDeck(exportDeck(), deckName.value)
+const currentCode = () =>
+  isBlank.value ? '' : encodeDeck(exportDeck(), deckName.value, exportRelics())
 
 /** Pick the deck for this URL: a shared one, a saved one, a new one, or else the latest. */
 function openFromUrl() {
   const { d, deck: id, new: isNew } = route.query
   const shared = typeof d === 'string' ? decodeDeck(d) : null
-  let source: { entries: DeckCodeEntry[]; name?: string } | null = shared
+  let source: EncodedDeck | null = shared
   deckId = null
   if (!shared && isNew === undefined) {
     const saved =
@@ -75,11 +94,12 @@ function openFromUrl() {
   }
   deckName.value = source?.name ?? ''
   loadDeck(resolveEntries(source?.entries ?? [], props.character).cards)
+  loadRelics(source?.relics)
   savedCode = currentCode()
 }
 openFromUrl()
 
-watch([deckEntries, deckName], () => {
+watch([deckEntries, deckName, deckRelics], () => {
   shareUrl.value = ''
   const code = currentCode()
   if (code === savedCode) return
@@ -95,6 +115,7 @@ watch([deckEntries, deckName], () => {
     characterId: props.character,
     name: deckName.value.trim(),
     entries: exportDeck(),
+    relics: exportRelics(),
   })
   // Keep a shared link in the address bar if there's no saved copy to point to.
   if (saveFailed.value) return
@@ -109,6 +130,11 @@ watch(
     openFromUrl()
   },
 )
+
+function clearAll() {
+  clearDeck()
+  loadRelics()
+}
 
 function startNewDeck() {
   router.push({ query: { new: '1' } })
@@ -195,6 +221,7 @@ onUnmounted(() => {
         <div class="hero-chips">
           <div class="chip"><span class="chip-val">{{ characterCards.length }}</span><span class="chip-key">Available</span></div>
           <div class="chip"><span class="chip-val">{{ deckSize }}</span><span class="chip-key">In Deck</span></div>
+          <div class="chip"><span class="chip-val">{{ deckRelics.length }}</span><span class="chip-key">{{ deckRelics.length === 1 ? 'Relic' : 'Relics' }}</span></div>
         </div>
       </div>
     </header>
@@ -202,6 +229,20 @@ onUnmounted(() => {
     <!-- ===== CONTENT ===== -->
     <div class="content">
       <main class="main" :inert="sheetOpen">
+        <div class="view-switch" role="group" aria-label="What to add">
+          <button type="button" :aria-pressed="view === 'cards'" @click="view = 'cards'">Cards</button>
+          <button type="button" :aria-pressed="view === 'relics'" @click="view = 'relics'">Relics</button>
+        </div>
+        <RelicPicker
+          v-if="view === 'relics'"
+          v-model:search="relicSearch"
+          v-model:rarity="relicRarity"
+          :relics="filteredRelics"
+          :has-relic="hasRelic"
+          @toggle="toggleRelic"
+          @clear="clearRelicFilters"
+        />
+        <template v-else>
         <CardFilters
           v-model:search="searchQuery"
           v-model:type="typeFilter"
@@ -220,6 +261,7 @@ onUnmounted(() => {
           @add="addCard"
           @remove="removeCard"
         />
+        </template>
       </main>
 
       <div v-if="sheetOpen" class="backdrop" @click="closeSheet"></div>
@@ -231,11 +273,13 @@ onUnmounted(() => {
         :aria-label="sheetOpen ? 'Your deck' : undefined"
       >
         <button ref="closeButton" type="button" class="sheet-close" @click="closeSheet">
-          Back to cards
+          Back to {{ view }}
         </button>
         <DeckPanel
           :entries="deckEntries"
           :deck-size="deckSize"
+          :relics="deckRelics"
+          :blank="isBlank"
           :deck-name="deckName"
           :stats="stats"
           :share-status="shareStatus"
@@ -245,7 +289,8 @@ onUnmounted(() => {
           @add="addCard"
           @remove="removeCard"
           @upgrade="upgradeOne"
-          @clear="clearDeck"
+          @remove-relic="toggleRelic"
+          @clear="clearAll"
           @new="startNewDeck"
           @share="shareDeck"
         />
@@ -253,7 +298,7 @@ onUnmounted(() => {
     </div>
 
     <div class="deck-bar" :inert="sheetOpen">
-      <span aria-live="polite">{{ deckSize }} {{ deckSize === 1 ? 'card' : 'cards' }}</span>
+      <span aria-live="polite">{{ deckSize }} {{ deckSize === 1 ? 'card' : 'cards' }}, {{ deckRelics.length }} {{ deckRelics.length === 1 ? 'relic' : 'relics' }}</span>
       <button ref="openButton" type="button" class="deck-bar-btn" @click="openSheet">
         View deck
       </button>
@@ -434,6 +479,33 @@ onUnmounted(() => {
   .hero-title {
     font-size: var(--text-2xl);
   }
+}
+
+/* ===== CARDS / RELICS SWITCH ===== */
+.view-switch {
+  display: flex;
+  gap: 0.25rem;
+  width: fit-content;
+  padding: 0.25rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-pill);
+}
+
+.view-switch button {
+  min-height: 2.5rem;
+  padding: 0 1.4rem;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--color-text-muted);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.view-switch button[aria-pressed='true'] {
+  background: #7044d6;
+  color: #fff;
 }
 
 /* ===== DECK SHEET (small screens) ===== */

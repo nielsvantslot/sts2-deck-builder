@@ -30,6 +30,21 @@ export const ironFortress: FeaturedDeck = {
       reason: 'Body Slam is your damage — Strikes waste energy. Remove 1–2 if you have spare gold.',
     },
   ],
+  relics: [
+    {
+      name: 'Sturdy Clamp',
+      reason: 'Lets you keep up to 10 Block between turns until you find Barricade.',
+    },
+    {
+      name: 'Vambrace',
+      reason:
+        'Doubles the first Block card of each combat. If that is Impervious, 30 Block becomes 60.',
+    },
+    {
+      name: 'Horn Cleat',
+      reason: '14 free Block on turn 2 covers part of the turn you spend on Barricade.',
+    },
+  ],
   combos: [
     {
       name: 'Barricade + Body Slam',

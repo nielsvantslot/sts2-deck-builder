@@ -12,9 +12,9 @@ const route = useRoute()
 const el = ref<HTMLElement | null>(null)
 const position = ref({ left: '0px', top: '0px' })
 
-const card = computed(() => active.value?.card ?? null)
-const effects = computed(() => (card.value ? getEffects(card.value) : []))
-const created = computed(() => (card.value ? getCreatedCards(card.value) : []))
+const item = computed(() => active.value?.item ?? null)
+const effects = computed(() => (item.value ? getEffects(item.value) : []))
+const created = computed(() => (item.value ? getCreatedCards(item.value) : []))
 
 watch(active, async (now) => {
   if (!now) return
@@ -61,10 +61,10 @@ onUnmounted(() => {
 </script>
 
 <template>
-  <div v-if="card" ref="el" class="tip" role="tooltip" :style="position">
+  <div v-if="item" ref="el" class="tip" role="tooltip" :style="position">
     <div class="tip-row tip-row--rules">
-      <strong class="tip-title">{{ card.title }}</strong>
-      <span class="tip-text">{{ card.description }}</span>
+      <strong class="tip-title">{{ item.title }}</strong>
+      <span class="tip-text">{{ item.description }}</span>
     </div>
     <div v-for="e in effects" :key="e.name" class="tip-row">
       <strong class="tip-name">{{ e.name }}</strong>

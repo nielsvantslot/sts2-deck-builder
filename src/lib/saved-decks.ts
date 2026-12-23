@@ -5,6 +5,8 @@ export interface SavedDeck {
   characterId: string
   name: string
   entries: DeckCodeEntry[]
+  /** Relic names. Missing in decks saved before relics existed. */
+  relics?: string[]
   updatedAt: number
 }
 
@@ -25,7 +27,8 @@ function parse(id: string, value: string | null): SavedDeck | null {
     const { characterId, code, updatedAt } = JSON.parse(value ?? 'null')
     const deck = decodeDeck(code)
     if (!deck || typeof characterId !== 'string' || typeof updatedAt !== 'number') return null
-    return { id, characterId, name: deck.name ?? '', entries: deck.entries, updatedAt }
+    const { name = '', entries, relics } = deck
+    return { id, characterId, name, entries, relics, updatedAt }
   }, null)
 }
 
@@ -53,8 +56,8 @@ export function listDecks(): SavedDeck[] {
 
 /** Returns false if the browser refused to store it. */
 export function saveDeck(deck: Omit<SavedDeck, 'updatedAt'>): boolean {
-  const { id, characterId, entries, name } = deck
-  const value = { characterId, code: encodeDeck(entries, name), updatedAt: Date.now() }
+  const { id, characterId, entries, name, relics } = deck
+  const value = { characterId, code: encodeDeck(entries, name, relics), updatedAt: Date.now() }
   return attempt(() => {
     localStorage.setItem(PREFIX + id, JSON.stringify(value))
     return true

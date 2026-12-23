@@ -26,11 +26,16 @@ export interface CreatedCard {
   energyCost?: string
 }
 
+export type RelicRarity = 'Starter' | 'Common' | 'Uncommon' | 'Rare' | 'Shop' | 'Ancient' | 'Event'
+
 export interface Relic {
   name: string
   description: string
-  rarity: string
-  character?: string
+  rarity: RelicRarity
+  /** Character id, or "shared" for relics anyone can find. */
+  character: string
+  /** File name of the icon, without extension. */
+  icon: string
 }
 
 export interface Potion {
@@ -44,4 +49,5 @@ export interface DataMeta {
   lastFetched: string
   sourceUrl: string
   cardCount: number
+  relicCount: number
 }

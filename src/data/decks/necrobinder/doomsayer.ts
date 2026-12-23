@@ -30,6 +30,22 @@ export const doomsayer: FeaturedDeck = {
       reason: 'Once Reaper Form is active, Strikes are redundant. Remove 1 if you have spare gold.',
     },
   ],
+  relics: [
+    {
+      name: 'Undying Sigil',
+      reason:
+        'Enemies with as much Doom as HP deal half damage, right when they would hit you one last time.',
+    },
+    {
+      name: 'Unsettling Lamp',
+      reason:
+        'Doubles your first debuff card each combat. With Scourge, that is 26 Doom instead of 13.',
+    },
+    {
+      name: 'Book Repair Knife',
+      reason: 'You finish enemies with Doom anyway, and now that heals 3 HP each time.',
+    },
+  ],
   combos: [
     {
       name: 'No Escape Spiral',

@@ -33,6 +33,23 @@ export const demonsWrath: FeaturedDeck = {
         'The deck is offense-focused — Shrug It Off handles defense better. Remove 1 if you have spare gold.',
     },
   ],
+  relics: [
+    {
+      name: 'Ruined Helmet',
+      reason:
+        'Doubles your first Strength each combat: 4 from Inflame, or 6 from the first turn of Demon Form.',
+    },
+    {
+      name: 'Paper Phrog',
+      reason:
+        'Bash and Tremble already keep enemies Vulnerable. This raises the bonus damage from 50% to 75%.',
+    },
+    {
+      name: 'Shuriken',
+      reason:
+        'Your Attacks are cheap, so 3 in one turn is realistic, and the Strength stays all combat.',
+    },
+  ],
   combos: [
     {
       name: 'Demon Form + Time',
