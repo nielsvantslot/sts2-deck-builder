@@ -15,6 +15,7 @@ const props = defineProps<{
   shareStatus: 'idle' | 'copied'
   /** Set when copying failed, so the link can be copied by hand. */
   shareUrl: string
+  saveFailed: boolean
 }>()
 
 const emit = defineEmits<{
@@ -99,7 +100,11 @@ const maxCostCount = computed(() => Math.max(...costDistribution.value.map(([, c
           />
         </label>
         <div class="deck-saved">
-          {{ deckSize ? 'Changes are saved in this browser.' : 'Your deck is saved as you build.' }}
+          <template v-if="saveFailed">
+            This browser blocks saving. Use Share to keep your deck.
+          </template>
+          <template v-else-if="deckSize">Changes are saved in this browser.</template>
+          <template v-else>Your deck is saved as you build.</template>
           <RouterLink to="/my-decks">My decks</RouterLink>
         </div>
       </div>

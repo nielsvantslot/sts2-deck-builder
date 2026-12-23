@@ -480,6 +480,12 @@ usePageTitle(() => '')
     flex: 4 !important;
   }
 
+  /* The columns become wide, short rows: show the upper part of the art in each. */
+  .roster-img {
+    height: 100%;
+    object-position: 50% 25%;
+  }
+
   .roster-info {
     padding: 1.25rem 1.5rem;
   }

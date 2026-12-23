@@ -47,6 +47,7 @@ const {
 
 const shareStatus = ref<'idle' | 'copied'>('idle')
 const shareUrl = ref('')
+const saveFailed = ref(false)
 const deckName = ref('')
 
 usePageTitle(() => `${deckName.value.trim() || charInfo?.name} deck builder`)
@@ -89,12 +90,14 @@ watch([deckEntries, deckName], () => {
   }
   // A shared deck becomes a new saved deck, so it never replaces one of your own.
   deckId ??= newDeckId()
-  saveDeck({
+  saveFailed.value = !saveDeck({
     id: deckId,
     characterId: props.character,
     name: deckName.value.trim(),
     entries: exportDeck(),
   })
+  // Keep a shared link in the address bar if there's no saved copy to point to.
+  if (saveFailed.value) return
   if (route.query.deck !== deckId) router.replace({ query: { deck: deckId } })
 })
 
@@ -237,6 +240,7 @@ onUnmounted(() => {
           :stats="stats"
           :share-status="shareStatus"
           :share-url="shareUrl"
+          :save-failed="saveFailed"
           @update:deckName="deckName = $event"
           @add="addCard"
           @remove="removeCard"

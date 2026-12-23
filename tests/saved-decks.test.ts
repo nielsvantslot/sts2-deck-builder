@@ -33,7 +33,7 @@ describe('saved decks', () => {
     vi.setSystemTime(1000)
     saveDeck(deck('a'))
     vi.setSystemTime(2000)
-    saveDeck(deck('b', 'silent'))
+    expect(saveDeck(deck('b', 'silent'))).toBe(true)
     expect(listDecks().map((d) => d.id)).toEqual(['b', 'a'])
     expect(getDeck('a')).toEqual({ ...deck('a'), updatedAt: 1000 })
     deleteDeck('a')
@@ -54,7 +54,7 @@ describe('saved decks', () => {
         throw new Error('blocked')
       },
     })
-    expect(() => saveDeck(deck('a'))).not.toThrow()
+    expect(saveDeck(deck('a'))).toBe(false)
     expect(() => deleteDeck('a')).not.toThrow()
     expect(getDeck('a')).toBeNull()
     expect(listDecks()).toEqual([])

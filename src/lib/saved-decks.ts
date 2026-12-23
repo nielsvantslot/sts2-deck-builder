@@ -51,10 +51,14 @@ export function listDecks(): SavedDeck[] {
   }, [])
 }
 
-export function saveDeck(deck: Omit<SavedDeck, 'updatedAt'>): void {
+/** Returns false if the browser refused to store it. */
+export function saveDeck(deck: Omit<SavedDeck, 'updatedAt'>): boolean {
   const { id, characterId, entries, name } = deck
   const value = { characterId, code: encodeDeck(entries, name), updatedAt: Date.now() }
-  attempt(() => localStorage.setItem(PREFIX + id, JSON.stringify(value)), undefined)
+  return attempt(() => {
+    localStorage.setItem(PREFIX + id, JSON.stringify(value))
+    return true
+  }, false)
 }
 
 export function deleteDeck(id: string): void {

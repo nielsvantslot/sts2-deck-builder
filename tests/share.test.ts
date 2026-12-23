@@ -31,6 +31,11 @@ describe('share preview', () => {
     expect(meta(html, 'twitter:card')).toBe('summary_large_image')
   })
 
+  it('reads codes with upgraded cards', () => {
+    const d = encodeDeck([{ title: 'Bash+', count: 2 }], 'Upgraded')
+    expect(meta(render({ character: 'ironclad', d }), 'og:title')).toBe('Upgraded')
+  })
+
   it('falls back to the character for unnamed decks', () => {
     const html = render({ character: 'ironclad', d: encodeDeck(entries) })
     expect(meta(html, 'og:title')).toBe('Custom Ironclad deck')
