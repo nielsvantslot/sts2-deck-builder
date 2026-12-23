@@ -18,6 +18,9 @@ const raw: RawCard = {
   rarity: 'Basic',
   color: 'ironclad',
   keywords: null,
+  vars: null,
+  upgrade: { damage: '+2', vulnerable: '+1' },
+  upgrade_description: 'Deal 10 damage.\nApply 3 [gold]Vulnerable[/gold].',
 }
 
 describe('plainText', () => {
@@ -61,7 +64,34 @@ describe('normalizeCard', () => {
       type: 'Attack',
       energyCost: '2',
       rarity: 'Starter',
+      upgrade: { description: 'Deal 10 damage. Apply 3 Vulnerable.' },
     })
+  })
+
+  it('handles upgrades that only change cost or keywords', () => {
+    const upgrade = (fields: Partial<RawCard>) =>
+      normalizeCard({ ...raw, upgrade_description: null, ...fields })?.upgrade
+    expect(upgrade({ upgrade: { cost: 1 } })).toEqual({ energyCost: '1' })
+    expect(upgrade({ upgrade: { remove_exhaust: 1 }, keywords: ['Exhaust'] })).toEqual({
+      description: 'Deal 8 damage. Apply 2 Vulnerable.',
+    })
+    expect(upgrade({ upgrade: { add_innate: 1 } })).toEqual({
+      description: 'Innate. Deal 8 damage. Apply 2 Vulnerable.',
+    })
+    expect(() => upgrade({ upgrade: { add_mystery: 1 } })).toThrow('Mystery')
+    expect(() => upgrade({ upgrade: {} })).toThrow('changes nothing')
+  })
+
+  it('raises base damage the source forgot to update', () => {
+    const card = normalizeCard({
+      ...raw,
+      vars: { CalculatedDamage: 8 },
+      upgrade: { calculationbase: '+1', extradamage: '+2' },
+      upgrade_description: 'Deal 8 damage.\nDeals 6 additional damage for each card drawn.',
+    })
+    expect(card?.upgrade.description).toBe(
+      'Deal 9 damage. Deals 6 additional damage for each card drawn.',
+    )
   })
 
   it('maps X costs', () => {

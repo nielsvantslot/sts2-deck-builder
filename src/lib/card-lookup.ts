@@ -7,9 +7,20 @@ const cardsByKey = new Map(
   (allCards as Card[]).map((c) => [`${c.character.toLowerCase()}:${c.title}`, c]),
 )
 
-/** Find a card available to this character: their own first, then colorless. */
+/** The upgraded version of a card, titled "Bash+". */
+export function upgradeCard(card: Card): Card {
+  if (card.upgraded) return card
+  return { ...card, ...card.upgrade, title: `${card.title}+`, upgraded: true }
+}
+
+/**
+ * Find a card available to this character: their own first, then colorless.
+ * A title ending in "+" gives the upgraded version.
+ */
 export function findCard(title: string, characterId: string): Card | undefined {
-  return cardsByKey.get(`${characterId}:${title}`) ?? cardsByKey.get(`colorless:${title}`)
+  const base = title.replace(/\+$/, '')
+  const card = cardsByKey.get(`${characterId}:${base}`) ?? cardsByKey.get(`colorless:${base}`)
+  return card && title.endsWith('+') ? upgradeCard(card) : card
 }
 
 /** Resolve deck entries to cards, listing titles that no longer exist. */

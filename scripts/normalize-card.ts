@@ -12,6 +12,9 @@ export const RawCardSchema = z.object({
   rarity: z.string(),
   color: z.string(),
   keywords: z.array(z.string()).nullable(),
+  vars: z.record(z.unknown()).nullable(),
+  upgrade: z.record(z.union([z.string(), z.number()])).nullable(),
+  upgrade_description: z.string().nullable(),
 })
 
 export type RawCard = z.infer<typeof RawCardSchema>
@@ -81,15 +84,56 @@ export function withKeywords(text: string, keywords: string[]): string {
     .join(' ')
 }
 
+/** Keywords after upgrading, from flags like add_innate and remove_exhaust. */
+export function upgradeKeywords(keywords: string[], upgrade: object): string[] {
+  const result = new Set(keywords)
+  for (const key of Object.keys(upgrade)) {
+    const [, action, word] = key.match(/^(add|remove)_(\w+)$/) ?? []
+    if (!action || !word) continue
+    const keyword = word.charAt(0).toUpperCase() + word.slice(1)
+    if (action === 'add') result.add(keyword)
+    else if (!result.delete(keyword)) throw new Error(`Can't remove ${keyword}: card lacks it`)
+  }
+  return [...result]
+}
+
+/**
+ * For cards whose damage scales with something, the source's upgraded text still shows the old
+ * base damage. Raise it here.
+ */
+function raiseBaseDamage(text: string, raw: RawCard): string {
+  const base = raw.vars?.CalculatedDamage
+  const extra = Number(raw.upgrade?.calculationbase ?? 0)
+  if (typeof base !== 'number' || !extra) return text
+  return text.replace(new RegExp(`(\\bdeals? )${base}( damage)`, 'i'), `$1${base + extra}$2`)
+}
+
+function normalizeUpgrade(raw: RawCard, base: string): Card['upgrade'] {
+  const changes = raw.upgrade ?? {}
+  // The source leaves the description empty when only the cost or keywords change.
+  const description = withKeywords(
+    raiseBaseDamage(plainText(raw.upgrade_description ?? raw.description), raw),
+    upgradeKeywords(raw.keywords ?? [], changes),
+  )
+  const upgrade = {
+    ...(description !== base && { description }),
+    // Unlike the other changes, cost is the new value and not a difference.
+    ...(changes.cost !== undefined && { energyCost: String(changes.cost) }),
+  }
+  if (!Object.keys(upgrade).length) throw new Error(`Upgrading ${raw.name} changes nothing`)
+  return upgrade
+}
+
 /** Returns null for cards that can't be part of a deck. */
 export function normalizeCard(raw: RawCard): Card | null {
   const character = CHARACTERS[raw.color]
   if (!character) return null
   if (raw.cost < 0 && !raw.is_x_cost) throw new Error(`${raw.name} has no usable cost`)
 
+  const description = withKeywords(plainText(raw.description), raw.keywords ?? [])
   return {
     title: raw.name.trim(),
-    description: withKeywords(plainText(raw.description), raw.keywords ?? []),
+    description,
     character,
     type: TypeSchema.parse(raw.type),
     energyCost: raw.is_x_cost ? 'X' : String(raw.cost),
@@ -97,6 +141,7 @@ export function normalizeCard(raw: RawCard): Card | null {
       ? { starCost: 'X' }
       : raw.star_cost !== null && { starCost: String(raw.star_cost) }),
     rarity: RaritySchema.parse(raw.rarity === 'Basic' ? 'Starter' : raw.rarity),
+    upgrade: normalizeUpgrade(raw, description),
   }
 }
 

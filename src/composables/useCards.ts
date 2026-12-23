@@ -1,8 +1,8 @@
 import allCards from '@/data/cards.json'
-import { compareCost } from '@/lib/card-lookup'
+import { compareCost, upgradeCard } from '@/lib/card-lookup'
 import { getEffectNames, getEffectOptions } from '@/lib/effects'
 import type { Card } from '@/lib/types'
-import { computed, ref } from 'vue'
+import { computed, ref, watch } from 'vue'
 
 export type SortField = 'name' | 'cost' | 'type' | 'rarity'
 
@@ -24,10 +24,12 @@ export function useCards(characterId: string) {
 
   const characterName = characterId.charAt(0).toUpperCase() + characterId.slice(1)
 
+  const showUpgraded = ref(false)
+  const baseCards = (allCards as Card[]).filter(
+    (c) => c.character === characterName || c.character === 'Colorless',
+  )
   const characterCards = computed(() =>
-    (allCards as Card[]).filter(
-      (c) => c.character === characterName || c.character === 'Colorless',
-    ),
+    showUpgraded.value ? baseCards.map(upgradeCard) : baseCards,
   )
 
   const availableCosts = computed(() =>
@@ -35,6 +37,14 @@ export function useCards(characterId: string) {
   )
 
   const effectOptions = computed(() => getEffectOptions(characterCards.value))
+
+  // Upgrading can remove the cost or effect that was being filtered on.
+  watch(showUpgraded, () => {
+    if (!availableCosts.value.includes(costFilter.value)) costFilter.value = ''
+    if (!effectOptions.value.some((g) => g.names.includes(effectFilter.value))) {
+      effectFilter.value = ''
+    }
+  })
 
   const filteredCards = computed(() => {
     let cards = characterCards.value
@@ -94,6 +104,7 @@ export function useCards(characterId: string) {
     costFilter,
     effectFilter,
     sortBy,
+    showUpgraded,
     characterCards,
     availableCosts,
     effectOptions,

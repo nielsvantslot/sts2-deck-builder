@@ -10,6 +10,16 @@ describe('findCard', () => {
     expect(findCard('Defend', id)?.character).toBe(name)
   })
 
+  it('gives the upgraded version for titles ending in "+"', () => {
+    expect(findCard('Bash+', 'ironclad')).toMatchObject({
+      title: 'Bash+',
+      upgraded: true,
+      description: 'Deal 10 damage. Apply 3 Vulnerable.',
+    })
+    expect(findCard('Seven Stars+', 'regent')).toMatchObject({ energyCost: '1', starCost: '7' })
+    expect(findCard('Bash', 'ironclad')?.upgraded).toBeUndefined()
+  })
+
   it('finds colorless cards for any character', () => {
     expect(findCard('Automation', 'silent')?.character).toBe('Colorless')
   })

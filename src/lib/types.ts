@@ -11,6 +11,10 @@ export interface Card {
   /** Regent only: Stars paid on top of energy. */
   starCost?: string
   rarity: Rarity
+  /** What changes when the card is upgraded. */
+  upgrade: { description?: string; energyCost?: string }
+  /** Set on the upgraded version, whose title ends in "+". */
+  upgraded?: true
 }
 
 /** A card that other cards create in combat, like Shiv or Burn. Can't be added to a deck. */

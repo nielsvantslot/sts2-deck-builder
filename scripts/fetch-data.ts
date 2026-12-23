@@ -1,4 +1,4 @@
-import { writeFileSync } from 'node:fs'
+import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { z } from 'zod'
 import type { Card, CreatedCard, DataMeta } from '../src/lib/types'
@@ -24,16 +24,27 @@ async function main() {
   // Guard against an empty or truncated response replacing good data.
   if (cards.length < 400) throw new Error(`Only ${cards.length} cards returned, refusing to write`)
 
+  const outDir = resolve(import.meta.dirname, '..', 'src', 'data')
+  const write = (file: string, data: unknown): boolean => {
+    const path = resolve(outDir, file)
+    const next = `${JSON.stringify(data, null, 2)}\n`
+    if (existsSync(path) && readFileSync(path, 'utf8') === next) return false
+    writeFileSync(path, next)
+    return true
+  }
+
+  const changed = [write('cards.json', cards), write('created-cards.json', created)].some(Boolean)
+  if (!changed) {
+    console.log(`${cards.length} cards, already up to date`)
+    return
+  }
+
   const meta: DataMeta = {
     lastFetched: new Date().toISOString(),
     sourceUrl: SOURCE,
     cardCount: cards.length,
   }
-
-  const outDir = resolve(import.meta.dirname, '..', 'src', 'data')
-  writeFileSync(resolve(outDir, 'cards.json'), `${JSON.stringify(cards, null, 2)}\n`)
-  writeFileSync(resolve(outDir, 'created-cards.json'), `${JSON.stringify(created, null, 2)}\n`)
-  writeFileSync(resolve(outDir, 'meta.json'), `${JSON.stringify(meta, null, 2)}\n`)
+  write('meta.json', meta)
   console.log(`${cards.length} cards written to src/data/`)
 }
 

@@ -5,7 +5,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "0"
+    }
   },
   {
     "title": "Anointed",
@@ -13,7 +16,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Retain. Put every Rare card from your Draw Pile into your Hand. Exhaust."
+    }
   },
   {
     "title": "Automation",
@@ -21,7 +27,10 @@
     "character": "Colorless",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "energyCost": "0"
+    }
   },
   {
     "title": "Beacon of Hope",
@@ -29,7 +38,10 @@
     "character": "Colorless",
     "type": "Power",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Innate. Whenever you gain Block on your turn, other players gain half that much Block."
+    }
   },
   {
     "title": "Beat Down",
@@ -37,7 +49,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "3",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Play 4 random Attacks from your Discard Pile."
+    }
   },
   {
     "title": "Believe in You",
@@ -45,7 +60,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Another player gains 3 Energy."
+    }
   },
   {
     "title": "Bolas",
@@ -53,7 +71,10 @@
     "character": "Colorless",
     "type": "Attack",
     "energyCost": "0",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Deal 4 damage. At the start of your next turn, return this to your Hand."
+    }
   },
   {
     "title": "Calamity",
@@ -61,7 +82,10 @@
     "character": "Colorless",
     "type": "Power",
     "energyCost": "3",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "2"
+    }
   },
   {
     "title": "Catastrophe",
@@ -69,7 +93,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Play 3 random cards from your Draw Pile."
+    }
   },
   {
     "title": "Coordinate",
@@ -77,7 +104,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Give another player 8 Strength this turn."
+    }
   },
   {
     "title": "Dark Shackles",
@@ -85,7 +115,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Enemy loses 15 Strength this turn. Exhaust."
+    }
   },
   {
     "title": "Discovery",
@@ -93,7 +126,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Choose 1 of 3 random cards to add into your Hand. It's free to play this turn."
+    }
   },
   {
     "title": "Dramatic Entrance",
@@ -101,7 +137,10 @@
     "character": "Colorless",
     "type": "Attack",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Innate. Deal 15 damage to ALL enemies. Exhaust."
+    }
   },
   {
     "title": "Entropy",
@@ -109,7 +148,10 @@
     "character": "Colorless",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Innate. At the start of your turn, Transform 1 card in your Hand."
+    }
   },
   {
     "title": "Equilibrium",
@@ -117,7 +159,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 16 Block. Retain your Hand this turn."
+    }
   },
   {
     "title": "Eternal Armor",
@@ -125,7 +170,10 @@
     "character": "Colorless",
     "type": "Power",
     "energyCost": "3",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Gain 12 Plating."
+    }
   },
   {
     "title": "Fasten",
@@ -133,7 +181,10 @@
     "character": "Colorless",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain an additional 6 Block from Defend cards."
+    }
   },
   {
     "title": "Finesse",
@@ -141,7 +192,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 7 Block. Draw 1 card."
+    }
   },
   {
     "title": "Fisticuffs",
@@ -149,7 +203,10 @@
     "character": "Colorless",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 9 damage. Gain Block equal to damage dealt."
+    }
   },
   {
     "title": "Flash of Steel",
@@ -157,7 +214,10 @@
     "character": "Colorless",
     "type": "Attack",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 8 damage. Draw 1 card."
+    }
   },
   {
     "title": "Gang Up",
@@ -165,7 +225,10 @@
     "character": "Colorless",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 5 damage. Deals 7 additional damage for each time another player has attacked the enemy this turn."
+    }
   },
   {
     "title": "Gold Axe",
@@ -173,7 +236,10 @@
     "character": "Colorless",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Retain. Deal damage equal to the number of cards played this combat."
+    }
   },
   {
     "title": "Hand of Greed",
@@ -181,7 +247,10 @@
     "character": "Colorless",
     "type": "Attack",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Deal 25 damage. If Fatal, gain 25 Gold."
+    }
   },
   {
     "title": "Hidden Gem",
@@ -189,7 +258,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "A random card without Replay in your Draw Pile gains Replay 3."
+    }
   },
   {
     "title": "Huddle Up",
@@ -197,7 +269,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "ALL players draw 3 cards. Exhaust."
+    }
   },
   {
     "title": "Impatience",
@@ -205,7 +280,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "If you have no Attacks in your Hand, draw 3 cards."
+    }
   },
   {
     "title": "Intercept",
@@ -213,7 +291,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 13 Block. Redirect all incoming attacks that would be dealt to another player this turn to you."
+    }
   },
   {
     "title": "Jack of All Trades",
@@ -221,7 +302,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Add 2 random Colorless cards into your Hand. Exhaust."
+    }
   },
   {
     "title": "Jackpot",
@@ -229,7 +313,10 @@
     "character": "Colorless",
     "type": "Attack",
     "energyCost": "3",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Deal 30 damage. Add 3 random Upgraded 0 Energy cards into your Hand."
+    }
   },
   {
     "title": "Knockdown",
@@ -237,7 +324,10 @@
     "character": "Colorless",
     "type": "Attack",
     "energyCost": "3",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Deal 14 damage. The enemy takes triple damage from other players this turn."
+    }
   },
   {
     "title": "Lift",
@@ -245,7 +335,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Give another player 16 Block."
+    }
   },
   {
     "title": "Master of Strategy",
@@ -253,7 +346,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Draw 4 cards. Exhaust."
+    }
   },
   {
     "title": "Mayhem",
@@ -261,7 +357,10 @@
     "character": "Colorless",
     "type": "Power",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "1"
+    }
   },
   {
     "title": "Mimic",
@@ -269,7 +368,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Gain Block equal to the Block on another player."
+    }
   },
   {
     "title": "Mind Blast",
@@ -277,7 +379,10 @@
     "character": "Colorless",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "energyCost": "0"
+    }
   },
   {
     "title": "Nostalgia",
@@ -285,7 +390,10 @@
     "character": "Colorless",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "0"
+    }
   },
   {
     "title": "Omnislice",
@@ -293,7 +401,10 @@
     "character": "Colorless",
     "type": "Attack",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 11 damage. Damage ALL other enemies equal to the damage dealt."
+    }
   },
   {
     "title": "Panache",
@@ -301,7 +412,10 @@
     "character": "Colorless",
     "type": "Power",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Every time you play 5 cards in a single turn, deal 14 damage to ALL enemies."
+    }
   },
   {
     "title": "Panic Button",
@@ -309,7 +423,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 40 Block. You cannot gain Block from cards for 2 turns. Exhaust."
+    }
   },
   {
     "title": "Prep Time",
@@ -317,7 +434,10 @@
     "character": "Colorless",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "At the start of your turn, gain 6 Vigor."
+    }
   },
   {
     "title": "Production",
@@ -325,7 +445,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 3 Energy. Exhaust."
+    }
   },
   {
     "title": "Prolong",
@@ -333,7 +456,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Next turn, gain Block equal to your current Block."
+    }
   },
   {
     "title": "Prowess",
@@ -341,7 +467,10 @@
     "character": "Colorless",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 2 Strength. Gain 2 Dexterity."
+    }
   },
   {
     "title": "Purity",
@@ -349,7 +478,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Retain. Exhaust up to 5 cards in your Hand. Exhaust."
+    }
   },
   {
     "title": "Rally",
@@ -357,7 +489,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "ALL players gain 17 Block."
+    }
   },
   {
     "title": "Rend",
@@ -365,7 +500,10 @@
     "character": "Colorless",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Deal 12 damage. Deals 8 additional damage for each unique debuff on the enemy."
+    }
   },
   {
     "title": "Restlessness",
@@ -373,7 +511,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Retain. If your Hand is empty, draw 3 cards and gain 3 Energy."
+    }
   },
   {
     "title": "Rolling Boulder",
@@ -381,7 +522,10 @@
     "character": "Colorless",
     "type": "Power",
     "energyCost": "3",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "At the start of your turn, deal 10 damage to ALL enemies and increase this damage by 5."
+    }
   },
   {
     "title": "Salvo",
@@ -389,7 +533,10 @@
     "character": "Colorless",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 16 damage. Retain your Hand this turn."
+    }
   },
   {
     "title": "Scrawl",
@@ -397,7 +544,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Retain. Draw cards until your Hand is full. Exhaust."
+    }
   },
   {
     "title": "Secret Technique",
@@ -405,7 +555,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Put a Skill from your Draw Pile into your Hand."
+    }
   },
   {
     "title": "Secret Weapon",
@@ -413,7 +566,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Put an Attack from your Draw Pile into your Hand."
+    }
   },
   {
     "title": "Seeker Strike",
@@ -421,7 +577,10 @@
     "character": "Colorless",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 12 damage. Choose 1 of 3 cards in your Draw Pile to add into your Hand."
+    }
   },
   {
     "title": "Shockwave",
@@ -429,7 +588,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Apply 5 Weak and Vulnerable to ALL enemies. Exhaust."
+    }
   },
   {
     "title": "Splash",
@@ -437,7 +599,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Choose 1 of 3 random Upgraded Attacks from another character to add into your Hand. It's free to play this turn."
+    }
   },
   {
     "title": "Stratagem",
@@ -445,7 +610,10 @@
     "character": "Colorless",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "energyCost": "0"
+    }
   },
   {
     "title": "Tag Team",
@@ -453,7 +621,10 @@
     "character": "Colorless",
     "type": "Attack",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 15 damage. The next Attack another player plays on the enemy is played an extra time."
+    }
   },
   {
     "title": "The Ball",
@@ -461,7 +632,10 @@
     "character": "Colorless",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 10 damage. Increase this card's damage by 15 this combat and give it to a random ally."
+    }
   },
   {
     "title": "The Bomb",
@@ -469,7 +643,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "At the end of 3 turns, deal 50 damage to ALL enemies."
+    }
   },
   {
     "title": "The Gambit",
@@ -477,7 +654,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Gain 75 Block. If you take unblocked attack damage this combat, die."
+    }
   },
   {
     "title": "Thinking Ahead",
@@ -485,7 +665,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Draw 2 cards. Put 1 card from your Hand on top of your Draw Pile."
+    }
   },
   {
     "title": "Thrumming Hatchet",
@@ -493,7 +676,10 @@
     "character": "Colorless",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 14 damage. At the start of your next turn, return this to your Hand."
+    }
   },
   {
     "title": "Ultimate Defend",
@@ -501,7 +687,10 @@
     "character": "Colorless",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 15 Block."
+    }
   },
   {
     "title": "Ultimate Strike",
@@ -509,7 +698,10 @@
     "character": "Colorless",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 20 damage."
+    }
   },
   {
     "title": "Volley",
@@ -517,7 +709,10 @@
     "character": "Colorless",
     "type": "Attack",
     "energyCost": "X",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 14 damage to a random enemy X times."
+    }
   },
   {
     "title": "Adaptive Strike",
@@ -525,7 +720,10 @@
     "character": "Defect",
     "type": "Attack",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Deal 23 damage. Add a 0 Energy copy of this card into your Discard Pile."
+    }
   },
   {
     "title": "All for One",
@@ -533,7 +731,10 @@
     "character": "Defect",
     "type": "Attack",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Deal 14 damage. Put ALL 0 Energy cards from your Discard Pile into your Hand."
+    }
   },
   {
     "title": "Ball Lightning",
@@ -541,7 +742,10 @@
     "character": "Defect",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 10 damage. Channel 1 Lightning."
+    }
   },
   {
     "title": "Barrage",
@@ -549,7 +753,10 @@
     "character": "Defect",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 7 damage for each Channeled Orb."
+    }
   },
   {
     "title": "Beam Cell",
@@ -557,7 +764,10 @@
     "character": "Defect",
     "type": "Attack",
     "energyCost": "0",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 4 damage. Apply 2 Vulnerable."
+    }
   },
   {
     "title": "Biased Cognition",
@@ -565,7 +775,10 @@
     "character": "Defect",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Ancient"
+    "rarity": "Ancient",
+    "upgrade": {
+      "description": "Gain 6 Focus. At the start of your turn, lose 1 Focus."
+    }
   },
   {
     "title": "Boost Away",
@@ -573,7 +786,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Gain 9 Block. Add a Dazed into your Discard Pile."
+    }
   },
   {
     "title": "Boot Sequence",
@@ -581,7 +797,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Innate. Gain 13 Block. Exhaust."
+    }
   },
   {
     "title": "Buffer",
@@ -589,7 +808,10 @@
     "character": "Defect",
     "type": "Power",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Prevent the next 2 times you would lose HP."
+    }
   },
   {
     "title": "Bulk Up",
@@ -597,7 +819,10 @@
     "character": "Defect",
     "type": "Power",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Lose 1 Orb Slot. Gain 3 Strength. Gain 3 Dexterity."
+    }
   },
   {
     "title": "Capacitor",
@@ -605,7 +830,10 @@
     "character": "Defect",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 3 Orb Slots."
+    }
   },
   {
     "title": "Chaos",
@@ -613,7 +841,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Channel 2 random Orbs."
+    }
   },
   {
     "title": "Charge Battery",
@@ -621,7 +852,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Gain 10 Block. Next turn, gain 1 Energy."
+    }
   },
   {
     "title": "Chill",
@@ -629,7 +863,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Channel 1 Frost for each enemy."
+    }
   },
   {
     "title": "Claw",
@@ -637,7 +874,10 @@
     "character": "Defect",
     "type": "Attack",
     "energyCost": "0",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 4 damage. Increase the damage of ALL Claw cards by 3 this combat."
+    }
   },
   {
     "title": "Cold Snap",
@@ -645,7 +885,10 @@
     "character": "Defect",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 9 damage. Channel 1 Frost."
+    }
   },
   {
     "title": "Compact",
@@ -653,7 +896,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 7 Block. Transform all Status cards in your Hand into Fuel+."
+    }
   },
   {
     "title": "Compile Driver",
@@ -661,7 +907,10 @@
     "character": "Defect",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 10 damage. Draw 1 card for each unique Orb you have."
+    }
   },
   {
     "title": "Consuming Shadow",
@@ -669,7 +918,10 @@
     "character": "Defect",
     "type": "Power",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Channel 3 Dark. At the end of your turn, Evoke your leftmost Orb."
+    }
   },
   {
     "title": "Coolant",
@@ -677,7 +929,10 @@
     "character": "Defect",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "At the start of your turn, gain 3 Block for each unique Orb you have."
+    }
   },
   {
     "title": "Coolheaded",
@@ -685,7 +940,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Channel 1 Frost. Draw 2 cards."
+    }
   },
   {
     "title": "Creative AI",
@@ -693,7 +951,10 @@
     "character": "Defect",
     "type": "Power",
     "energyCost": "3",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "2"
+    }
   },
   {
     "title": "Darkness",
@@ -701,7 +962,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Channel 1 Dark. Trigger the passive ability of all Dark Orbs twice."
+    }
   },
   {
     "title": "Defend",
@@ -709,7 +973,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Starter"
+    "rarity": "Starter",
+    "upgrade": {
+      "description": "Gain 8 Block."
+    }
   },
   {
     "title": "Defragment",
@@ -717,7 +984,10 @@
     "character": "Defect",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Gain 2 Focus."
+    }
   },
   {
     "title": "Double Energy",
@@ -725,7 +995,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "energyCost": "0"
+    }
   },
   {
     "title": "Dualcast",
@@ -733,7 +1006,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Starter"
+    "rarity": "Starter",
+    "upgrade": {
+      "energyCost": "0"
+    }
   },
   {
     "title": "Echo Form",
@@ -741,7 +1017,10 @@
     "character": "Defect",
     "type": "Power",
     "energyCost": "3",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "The first card you play each turn is played an extra time."
+    }
   },
   {
     "title": "Energy Surge",
@@ -749,7 +1028,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "ALL players gain 3 Energy. Exhaust."
+    }
   },
   {
     "title": "Feral",
@@ -757,7 +1039,10 @@
     "character": "Defect",
     "type": "Power",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "energyCost": "1"
+    }
   },
   {
     "title": "Fight Through",
@@ -765,7 +1050,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 17 Block. Add 2 Wounds into your Discard Pile."
+    }
   },
   {
     "title": "Flak Cannon",
@@ -773,7 +1061,10 @@
     "character": "Defect",
     "type": "Attack",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Exhaust ALL your Status cards. Deal 11 damage to a random enemy for each card Exhausted."
+    }
   },
   {
     "title": "Focused Strike",
@@ -781,7 +1072,10 @@
     "character": "Defect",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 11 damage. Gain 2 Focus this turn."
+    }
   },
   {
     "title": "FTL",
@@ -789,7 +1083,10 @@
     "character": "Defect",
     "type": "Attack",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 6 damage. If you have played fewer than 4 cards this turn, draw 1 card."
+    }
   },
   {
     "title": "Fusion",
@@ -797,7 +1094,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Channel 1 Plasma."
+    }
   },
   {
     "title": "Genetic Algorithm",
@@ -805,7 +1105,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Gain 1 Block. Permanently increase this card's Block by 4. Exhaust."
+    }
   },
   {
     "title": "Glacier",
@@ -813,7 +1116,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 9 Block. Channel 2 Frost."
+    }
   },
   {
     "title": "Glasswork",
@@ -821,7 +1127,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 8 Block. Channel 1 Glass."
+    }
   },
   {
     "title": "Go for the Eyes",
@@ -829,7 +1138,10 @@
     "character": "Defect",
     "type": "Attack",
     "energyCost": "0",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 4 damage. If the enemy intends to attack, apply 2 Weak."
+    }
   },
   {
     "title": "Gunk Up",
@@ -837,7 +1149,10 @@
     "character": "Defect",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 5 damage 3 times. Add a Slimed into your Discard Pile."
+    }
   },
   {
     "title": "Hailstorm",
@@ -845,7 +1160,10 @@
     "character": "Defect",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "At the end of your turn, if you have Frost, deal 8 damage to ALL enemies."
+    }
   },
   {
     "title": "Helix Drill",
@@ -853,7 +1171,10 @@
     "character": "Defect",
     "type": "Attack",
     "energyCost": "0",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Deal 5 damage for each Energy spent on other cards this turn."
+    }
   },
   {
     "title": "Hibernate",
@@ -861,7 +1182,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "This turn, your Frost grants ALL allies Block. Channel 3 Frost."
+    }
   },
   {
     "title": "Hologram",
@@ -869,7 +1193,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Gain 5 Block. Put a card from your Discard Pile into your Hand."
+    }
   },
   {
     "title": "Hotfix",
@@ -877,7 +1204,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Gain 2 Focus this turn."
+    }
   },
   {
     "title": "Hyperbeam",
@@ -885,7 +1215,10 @@
     "character": "Defect",
     "type": "Attack",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Deal 30 damage to ALL enemies. Lose 3 Focus this turn."
+    }
   },
   {
     "title": "Ice Lance",
@@ -893,7 +1226,10 @@
     "character": "Defect",
     "type": "Attack",
     "energyCost": "3",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Deal 24 damage. Channel 3 Frost."
+    }
   },
   {
     "title": "Ignition",
@@ -901,7 +1237,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Another player Channels Plasma."
+    }
   },
   {
     "title": "Imitation Learning",
@@ -909,7 +1248,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Choose another player. The next 3 times they play a Power, you play a copy of it. Exhaust."
+    }
   },
   {
     "title": "Iteration",
@@ -917,7 +1259,10 @@
     "character": "Defect",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "The first time you draw a Status each turn, draw 3 cards."
+    }
   },
   {
     "title": "Leap",
@@ -925,7 +1270,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Gain 12 Block."
+    }
   },
   {
     "title": "Lightning Rod",
@@ -933,7 +1281,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Gain 7 Block. At the start of the next 2 turns, Channel 1 Lightning."
+    }
   },
   {
     "title": "Loop",
@@ -941,7 +1292,10 @@
     "character": "Defect",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "At the start of your turn, trigger the passive ability of your rightmost Orb 2 times."
+    }
   },
   {
     "title": "Machine Learning",
@@ -949,7 +1303,10 @@
     "character": "Defect",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Innate. At the start of your turn, draw 1 additional card."
+    }
   },
   {
     "title": "Meteor Strike",
@@ -957,7 +1314,10 @@
     "character": "Defect",
     "type": "Attack",
     "energyCost": "5",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Deal 30 damage. Channel 3 Plasma."
+    }
   },
   {
     "title": "Modded",
@@ -965,7 +1325,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Gain 1 Orb Slot. Draw 2 cards. Increase this card's cost by 1."
+    }
   },
   {
     "title": "Momentum Strike",
@@ -973,7 +1336,10 @@
     "character": "Defect",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 15 damage. Reduce this card's cost to 0 Energy."
+    }
   },
   {
     "title": "Multi-Cast",
@@ -981,7 +1347,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "X",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Evoke your rightmost Orb X+1 times."
+    }
   },
   {
     "title": "Null",
@@ -989,7 +1358,10 @@
     "character": "Defect",
     "type": "Attack",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 13 damage. Apply 2 Weak. Channel 1 Dark."
+    }
   },
   {
     "title": "One for All",
@@ -997,7 +1369,10 @@
     "character": "Defect",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "EVERYONE'S 0 Energy Attacks deal 4 additional damage."
+    }
   },
   {
     "title": "Overclock",
@@ -1005,7 +1380,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Draw 3 cards. Add a Burn into your Discard Pile."
+    }
   },
   {
     "title": "Quadcast",
@@ -1013,7 +1391,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Ancient"
+    "rarity": "Ancient",
+    "upgrade": {
+      "energyCost": "0"
+    }
   },
   {
     "title": "Rainbow",
@@ -1021,7 +1402,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Channel 1 Lightning. Channel 1 Frost. Channel 1 Dark."
+    }
   },
   {
     "title": "Reboot",
@@ -1029,7 +1413,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Shuffle ALL your cards into your Draw Pile. Draw 6 cards. Exhaust."
+    }
   },
   {
     "title": "Refract",
@@ -1037,7 +1424,10 @@
     "character": "Defect",
     "type": "Attack",
     "energyCost": "3",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 13 damage twice. Channel 2 Glass."
+    }
   },
   {
     "title": "Rocket Punch",
@@ -1045,7 +1435,10 @@
     "character": "Defect",
     "type": "Attack",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 14 damage. Draw 2 cards. Whenever you create a Status, reduce this card's cost by 1 Energy until played."
+    }
   },
   {
     "title": "Scavenge",
@@ -1053,7 +1446,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Exhaust a card. Next turn, gain 3 Energy."
+    }
   },
   {
     "title": "Scrape",
@@ -1061,7 +1457,10 @@
     "character": "Defect",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 10 damage. Draw 5 cards. Discard all cards drawn this way that do not cost 0 Energy."
+    }
   },
   {
     "title": "Shadow Shield",
@@ -1069,7 +1468,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 15 Block. Channel 1 Dark."
+    }
   },
   {
     "title": "Shatter",
@@ -1077,7 +1479,10 @@
     "character": "Defect",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Deal 11 damage to ALL enemies. Evoke all of your Orbs twice. Exhaust."
+    }
   },
   {
     "title": "Signal Boost",
@@ -1085,7 +1490,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "0"
+    }
   },
   {
     "title": "Skim",
@@ -1093,7 +1501,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Draw 4 cards."
+    }
   },
   {
     "title": "Smokestack",
@@ -1101,7 +1512,10 @@
     "character": "Defect",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Whenever you create a Status, deal 7 damage to ALL enemies."
+    }
   },
   {
     "title": "Spinner",
@@ -1109,7 +1523,10 @@
     "character": "Defect",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Channel 1 Glass. At the start of your turn, Channel 1 Glass."
+    }
   },
   {
     "title": "Storm",
@@ -1117,7 +1534,10 @@
     "character": "Defect",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Whenever you play a Power, Channel 2 Lightning."
+    }
   },
   {
     "title": "Strike",
@@ -1125,7 +1545,10 @@
     "character": "Defect",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Starter"
+    "rarity": "Starter",
+    "upgrade": {
+      "description": "Deal 9 damage."
+    }
   },
   {
     "title": "Subroutine",
@@ -1133,7 +1556,10 @@
     "character": "Defect",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "energyCost": "0"
+    }
   },
   {
     "title": "Sunder",
@@ -1141,7 +1567,10 @@
     "character": "Defect",
     "type": "Attack",
     "energyCost": "3",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 34 damage. If this kills an enemy, gain 3 Energy."
+    }
   },
   {
     "title": "Supercritical",
@@ -1149,7 +1578,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Gain 6 Energy. Exhaust."
+    }
   },
   {
     "title": "Sweeping Beam",
@@ -1157,7 +1589,10 @@
     "character": "Defect",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 9 damage to ALL enemies. Draw 1 card."
+    }
   },
   {
     "title": "Synchronize",
@@ -1165,7 +1600,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 2 Focus this turn for each unique Orb you have."
+    }
   },
   {
     "title": "Synthesis",
@@ -1173,7 +1611,10 @@
     "character": "Defect",
     "type": "Attack",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 20 damage. The next Power you play costs 0 Energy."
+    }
   },
   {
     "title": "Tempest",
@@ -1181,7 +1622,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "X",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Channel X+1 Lightning."
+    }
   },
   {
     "title": "Tesla Coil",
@@ -1189,7 +1633,10 @@
     "character": "Defect",
     "type": "Attack",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 4 damage. Trigger all Lightning against the enemy twice."
+    }
   },
   {
     "title": "Thunder",
@@ -1197,7 +1644,10 @@
     "character": "Defect",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Whenever you Evoke Lightning, deal 11 damage to each enemy hit."
+    }
   },
   {
     "title": "Trash to Treasure",
@@ -1205,7 +1655,10 @@
     "character": "Defect",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "0"
+    }
   },
   {
     "title": "TURBO",
@@ -1213,7 +1666,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Gain 3 Energy. Add a Void into your Discard Pile."
+    }
   },
   {
     "title": "Uproar",
@@ -1221,7 +1677,10 @@
     "character": "Defect",
     "type": "Attack",
     "energyCost": "2",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 8 damage twice. Play a random Attack from your Draw Pile."
+    }
   },
   {
     "title": "Voltaic",
@@ -1229,7 +1688,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "3",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Channel Lightning equal to the Lightning already Channeled this combat."
+    }
   },
   {
     "title": "White Noise",
@@ -1237,7 +1699,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "energyCost": "0"
+    }
   },
   {
     "title": "Zap",
@@ -1245,7 +1710,10 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Starter"
+    "rarity": "Starter",
+    "upgrade": {
+      "energyCost": "0"
+    }
   },
   {
     "title": "Aggression",
@@ -1253,7 +1721,10 @@
     "character": "Ironclad",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Innate. At the start of your turn, put a random Attack from your Discard Pile into your Hand and Upgrade it."
+    }
   },
   {
     "title": "Anger",
@@ -1261,7 +1732,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "0",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 8 damage. Add a copy of this card into your Discard Pile."
+    }
   },
   {
     "title": "Armaments",
@@ -1269,7 +1743,10 @@
     "character": "Ironclad",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Gain 5 Block. Upgrade ALL cards in your Hand."
+    }
   },
   {
     "title": "Ashen Strike",
@@ -1277,7 +1754,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 6 damage. Deals 4 additional damage for each card in your Exhaust Pile."
+    }
   },
   {
     "title": "Barricade",
@@ -1285,7 +1765,10 @@
     "character": "Ironclad",
     "type": "Power",
     "energyCost": "3",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "2"
+    }
   },
   {
     "title": "Bash",
@@ -1293,7 +1776,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "2",
-    "rarity": "Starter"
+    "rarity": "Starter",
+    "upgrade": {
+      "description": "Deal 10 damage. Apply 3 Vulnerable."
+    }
   },
   {
     "title": "Battle Trance",
@@ -1301,7 +1787,10 @@
     "character": "Ironclad",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Draw 4 cards. You cannot draw additional cards this turn."
+    }
   },
   {
     "title": "Blaze",
@@ -1309,7 +1798,10 @@
     "character": "Ironclad",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Give another player 7 Strength."
+    }
   },
   {
     "title": "Blood Wall",
@@ -1317,7 +1809,10 @@
     "character": "Ironclad",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Lose 2 HP. Gain 20 Block."
+    }
   },
   {
     "title": "Bloodletting",
@@ -1325,7 +1820,10 @@
     "character": "Ironclad",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Lose 3 HP. Gain 3 Energy."
+    }
   },
   {
     "title": "Bludgeon",
@@ -1333,7 +1831,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "3",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 42 damage."
+    }
   },
   {
     "title": "Body Slam",
@@ -1341,7 +1842,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "energyCost": "0"
+    }
   },
   {
     "title": "Brand",
@@ -1349,7 +1853,10 @@
     "character": "Ironclad",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Lose 1 HP. Exhaust 1 card. Gain 2 Strength."
+    }
   },
   {
     "title": "Break",
@@ -1357,7 +1864,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Ancient"
+    "rarity": "Ancient",
+    "upgrade": {
+      "description": "Deal 30 damage. Apply 7 Vulnerable."
+    }
   },
   {
     "title": "Breakthrough",
@@ -1365,7 +1875,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Lose 1 HP. Deal 13 damage to ALL enemies."
+    }
   },
   {
     "title": "Bully",
@@ -1373,7 +1886,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 4 damage. Deals 3 additional damage for each Vulnerable on the enemy."
+    }
   },
   {
     "title": "Burning Pact",
@@ -1381,7 +1897,10 @@
     "character": "Ironclad",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Exhaust 1 card. Draw 3 cards."
+    }
   },
   {
     "title": "Cascade",
@@ -1389,7 +1908,10 @@
     "character": "Ironclad",
     "type": "Skill",
     "energyCost": "X",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Play the top X+1 cards of your Draw Pile."
+    }
   },
   {
     "title": "Cinder",
@@ -1397,7 +1919,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "2",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 24 damage. Exhaust 1 card at random."
+    }
   },
   {
     "title": "Colossus",
@@ -1405,7 +1930,10 @@
     "character": "Ironclad",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 7 Block. You receive 50% less damage from Vulnerable enemies this turn."
+    }
   },
   {
     "title": "Conflagration",
@@ -1413,7 +1941,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Deal 2 damage to ALL enemies 5 times."
+    }
   },
   {
     "title": "Corruption",
@@ -1421,7 +1952,10 @@
     "character": "Ironclad",
     "type": "Power",
     "energyCost": "3",
-    "rarity": "Ancient"
+    "rarity": "Ancient",
+    "upgrade": {
+      "energyCost": "2"
+    }
   },
   {
     "title": "Crimson Mantle",
@@ -1429,7 +1963,10 @@
     "character": "Ironclad",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "At the start of your turn, lose 1 HP and gain 10 Block."
+    }
   },
   {
     "title": "Cruelty",
@@ -1437,7 +1974,10 @@
     "character": "Ironclad",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Vulnerable enemies take an additional 50% damage."
+    }
   },
   {
     "title": "Dark Embrace",
@@ -1445,7 +1985,10 @@
     "character": "Ironclad",
     "type": "Power",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "1"
+    }
   },
   {
     "title": "Defend",
@@ -1453,7 +1996,10 @@
     "character": "Ironclad",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Starter"
+    "rarity": "Starter",
+    "upgrade": {
+      "description": "Gain 8 Block."
+    }
   },
   {
     "title": "Demon Form",
@@ -1461,7 +2007,10 @@
     "character": "Ironclad",
     "type": "Power",
     "energyCost": "3",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "At the start of your turn, gain 4 Strength."
+    }
   },
   {
     "title": "Demonic Shield",
@@ -1469,7 +2018,10 @@
     "character": "Ironclad",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Lose 1 HP. Give another player Block equal to your Block."
+    }
   },
   {
     "title": "Dismantle",
@@ -1477,7 +2029,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 10 damage. If the enemy is Vulnerable, hits twice."
+    }
   },
   {
     "title": "Dominate",
@@ -1485,7 +2040,10 @@
     "character": "Ironclad",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Apply 2 Vulnerable. Gain 1 Strength for each Vulnerable on the enemy. Exhaust."
+    }
   },
   {
     "title": "Drum of Battle",
@@ -1493,7 +2051,10 @@
     "character": "Ironclad",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Draw 2 cards. When this card is Exhausted, gain 3 Energy."
+    }
   },
   {
     "title": "Evil Eye",
@@ -1501,7 +2062,10 @@
     "character": "Ironclad",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 11 Block. Gain another 11 Block if you have Exhausted a card this turn."
+    }
   },
   {
     "title": "Expect a Fight",
@@ -1509,7 +2073,10 @@
     "character": "Ironclad",
     "type": "Skill",
     "energyCost": "3",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 16 Block. Gains 8 additional Block for each Strength you have."
+    }
   },
   {
     "title": "Feed",
@@ -1517,7 +2084,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Deal 12 damage. If Fatal, raise your Max HP by 4. Exhaust."
+    }
   },
   {
     "title": "Feel No Pain",
@@ -1525,7 +2095,10 @@
     "character": "Ironclad",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Whenever a card is Exhausted, gain 4 Block."
+    }
   },
   {
     "title": "Fiend Fire",
@@ -1533,7 +2106,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Exhaust your Hand. Deal 10 damage for each card Exhausted. Exhaust."
+    }
   },
   {
     "title": "Fight Me!",
@@ -1541,7 +2117,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 6 damage twice. Gain 4 Strength. The enemy gains 1 Strength."
+    }
   },
   {
     "title": "Flame Barrier",
@@ -1549,7 +2128,10 @@
     "character": "Ironclad",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 16 Block. Whenever you are attacked this turn, deal 6 damage back."
+    }
   },
   {
     "title": "Forgotten Ritual",
@@ -1557,7 +2139,10 @@
     "character": "Ironclad",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 4 Energy. Exhaust."
+    }
   },
   {
     "title": "Havoc",
@@ -1565,7 +2150,10 @@
     "character": "Ironclad",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "energyCost": "0"
+    }
   },
   {
     "title": "Headbutt",
@@ -1573,7 +2161,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 12 damage. Put a card from your Discard Pile on top of your Draw Pile."
+    }
   },
   {
     "title": "Hellraiser",
@@ -1581,7 +2172,10 @@
     "character": "Ironclad",
     "type": "Power",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "1"
+    }
   },
   {
     "title": "Hemokinesis",
@@ -1589,7 +2183,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Lose 2 HP. Deal 20 damage."
+    }
   },
   {
     "title": "Howl from Beyond",
@@ -1597,7 +2194,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "3",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 24 damage to ALL enemies. At the end of your turn, if this is in your Exhaust Pile, play it."
+    }
   },
   {
     "title": "Impervious",
@@ -1605,7 +2205,10 @@
     "character": "Ironclad",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Gain 40 Block. Exhaust."
+    }
   },
   {
     "title": "Infernal Blade",
@@ -1613,7 +2216,10 @@
     "character": "Ironclad",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "energyCost": "0"
+    }
   },
   {
     "title": "Inferno",
@@ -1621,7 +2227,10 @@
     "character": "Ironclad",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "At the start of your turn, lose 1 HP. Whenever you lose HP on your turn, deal 9 damage to ALL enemies."
+    }
   },
   {
     "title": "Inflame",
@@ -1629,7 +2238,10 @@
     "character": "Ironclad",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 3 Strength."
+    }
   },
   {
     "title": "Iron Wave",
@@ -1637,7 +2249,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Gain 7 Block. Deal 7 damage."
+    }
   },
   {
     "title": "Juggernaut",
@@ -1645,7 +2260,10 @@
     "character": "Ironclad",
     "type": "Power",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Whenever you gain Block, deal 8 damage to a random enemy."
+    }
   },
   {
     "title": "Juggling",
@@ -1653,7 +2271,10 @@
     "character": "Ironclad",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Innate. Add a copy of the third Attack you play each turn into your Hand."
+    }
   },
   {
     "title": "Mangle",
@@ -1661,7 +2282,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "3",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Deal 26 damage. Enemy loses 15 Strength this turn."
+    }
   },
   {
     "title": "Midnight",
@@ -1669,7 +2293,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "12",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Deal 72 damage. Costs 1 less Energy for each card Exhausted this combat by ANYONE."
+    }
   },
   {
     "title": "Molten Fist",
@@ -1677,7 +2304,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 14 damage. Double the enemy's Vulnerable. Exhaust."
+    }
   },
   {
     "title": "Not Yet",
@@ -1685,7 +2315,10 @@
     "character": "Ironclad",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Heal 13 HP. Exhaust."
+    }
   },
   {
     "title": "Offering",
@@ -1693,7 +2326,10 @@
     "character": "Ironclad",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Lose 6 HP. Gain 2 Energy. Draw 5 cards. Exhaust."
+    }
   },
   {
     "title": "One-Two Punch",
@@ -1701,7 +2337,10 @@
     "character": "Ironclad",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "This turn, your next 2 Attacks are played an extra time."
+    }
   },
   {
     "title": "Outrage",
@@ -1709,7 +2348,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 13 damage. Add a copy of this card into EVERYONE'S Discard Pile."
+    }
   },
   {
     "title": "Pact's End",
@@ -1717,7 +2359,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "0",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "If you have 3 or more cards in your Exhaust Pile, deal 24 damage to ALL enemies."
+    }
   },
   {
     "title": "Perfected Strike",
@@ -1725,7 +2370,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "2",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 6 damage. Deals 3 additional damage for ALL your cards containing “Strike”."
+    }
   },
   {
     "title": "Pillage",
@@ -1733,7 +2381,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 9 damage. Draw cards until you draw a non-Attack card."
+    }
   },
   {
     "title": "Pommel Strike",
@@ -1741,7 +2392,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 10 damage. Draw 2 cards."
+    }
   },
   {
     "title": "Primal Force",
@@ -1749,7 +2403,10 @@
     "character": "Ironclad",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Transform all Attacks in your Hand into Giant Rock+."
+    }
   },
   {
     "title": "Pyre",
@@ -1757,7 +2414,10 @@
     "character": "Ironclad",
     "type": "Power",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Gain 2 Energy at the start of each turn."
+    }
   },
   {
     "title": "Rage",
@@ -1765,7 +2425,10 @@
     "character": "Ironclad",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Whenever you play an Attack this turn, gain 5 Block."
+    }
   },
   {
     "title": "Rampage",
@@ -1773,7 +2436,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 10 damage. Increase this card's damage by 10 this combat."
+    }
   },
   {
     "title": "Rupture",
@@ -1781,7 +2447,10 @@
     "character": "Ironclad",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Whenever you lose HP on your turn, gain 2 Strength."
+    }
   },
   {
     "title": "Second Wind",
@@ -1789,7 +2458,10 @@
     "character": "Ironclad",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Exhaust all non-Attack cards in your Hand. Gain 7 Block for each card Exhausted."
+    }
   },
   {
     "title": "Setup Strike",
@@ -1797,7 +2469,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 9 damage. Gain 4 Strength this turn."
+    }
   },
   {
     "title": "Shrug It Off",
@@ -1805,7 +2480,10 @@
     "character": "Ironclad",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Gain 11 Block. Draw 1 card."
+    }
   },
   {
     "title": "Spite",
@@ -1813,7 +2491,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 5 damage. If you lost HP this turn, hits 3 times."
+    }
   },
   {
     "title": "Stampede",
@@ -1821,7 +2502,10 @@
     "character": "Ironclad",
     "type": "Power",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "energyCost": "1"
+    }
   },
   {
     "title": "Stoke",
@@ -1829,7 +2513,10 @@
     "character": "Ironclad",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Exhaust your Hand. Add 1 random Upgraded card into your Hand for each card Exhausted."
+    }
   },
   {
     "title": "Stomp",
@@ -1837,7 +2524,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "3",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 15 damage to ALL enemies. Costs 1 less Energy for each Attack played this turn."
+    }
   },
   {
     "title": "Stone Armor",
@@ -1845,7 +2535,10 @@
     "character": "Ironclad",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 6 Plating."
+    }
   },
   {
     "title": "Strike",
@@ -1853,7 +2546,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Starter"
+    "rarity": "Starter",
+    "upgrade": {
+      "description": "Deal 9 damage."
+    }
   },
   {
     "title": "Sword Boomerang",
@@ -1861,7 +2557,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 3 damage to a random enemy 4 times."
+    }
   },
   {
     "title": "Tank",
@@ -1869,7 +2568,10 @@
     "character": "Ironclad",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "0"
+    }
   },
   {
     "title": "Taunt",
@@ -1877,7 +2579,10 @@
     "character": "Ironclad",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Gain 7 Block. Apply 2 Vulnerable."
+    }
   },
   {
     "title": "Tear Asunder",
@@ -1885,7 +2590,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Deal 7 damage. Hits an additional time for each time you lost HP this combat."
+    }
   },
   {
     "title": "Thrash",
@@ -1893,7 +2601,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Deal 6 damage twice. Exhaust a random Attack in your Hand and add its damage to this card."
+    }
   },
   {
     "title": "Thunderclap",
@@ -1901,7 +2612,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 7 damage and apply 1 Vulnerable to ALL enemies."
+    }
   },
   {
     "title": "Tremble",
@@ -1909,7 +2623,10 @@
     "character": "Ironclad",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Apply 4 Vulnerable. Exhaust."
+    }
   },
   {
     "title": "True Grit",
@@ -1917,7 +2634,10 @@
     "character": "Ironclad",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Gain 9 Block. Exhaust 1 card."
+    }
   },
   {
     "title": "Twin Strike",
@@ -1925,7 +2645,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 7 damage twice."
+    }
   },
   {
     "title": "Unmovable",
@@ -1933,7 +2656,10 @@
     "character": "Ironclad",
     "type": "Power",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "1"
+    }
   },
   {
     "title": "Unrelenting",
@@ -1941,7 +2667,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 20 damage. The next Attack you play costs 0 Energy."
+    }
   },
   {
     "title": "Uppercut",
@@ -1949,7 +2678,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 13 damage. Apply 2 Weak. Apply 2 Vulnerable."
+    }
   },
   {
     "title": "Vicious",
@@ -1957,7 +2689,10 @@
     "character": "Ironclad",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Whenever you apply Vulnerable, draw 2 cards."
+    }
   },
   {
     "title": "Whirlwind",
@@ -1965,7 +2700,10 @@
     "character": "Ironclad",
     "type": "Attack",
     "energyCost": "X",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 8 damage to ALL enemies X times."
+    }
   },
   {
     "title": "Afterlife",
@@ -1973,7 +2711,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Summon 9. Exhaust."
+    }
   },
   {
     "title": "Banshee's Cry",
@@ -1981,7 +2722,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "9",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "7"
+    }
   },
   {
     "title": "Blight Strike",
@@ -1989,7 +2733,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 10 damage. Apply Doom equal to damage dealt."
+    }
   },
   {
     "title": "Bodyguard",
@@ -1997,7 +2744,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Starter"
+    "rarity": "Starter",
+    "upgrade": {
+      "description": "Summon 7."
+    }
   },
   {
     "title": "Bone Shards",
@@ -2005,7 +2755,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "If Osty is alive, he deals 12 damage to ALL enemies and you gain 12 Block. Osty dies."
+    }
   },
   {
     "title": "Borrowed Time",
@@ -2013,7 +2766,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 6 Energy. Cards cost an additional 1 Energy this turn."
+    }
   },
   {
     "title": "Bury",
@@ -2021,7 +2777,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "4",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 63 damage."
+    }
   },
   {
     "title": "Cacophony",
@@ -2029,7 +2788,10 @@
     "character": "Necrobinder",
     "type": "Power",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Every 33 cards drawn by ALL players, deal 99 damage to a random enemy."
+    }
   },
   {
     "title": "Calcify",
@@ -2037,7 +2799,10 @@
     "character": "Necrobinder",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Osty's attacks deal 6 additional damage."
+    }
   },
   {
     "title": "Call of the Void",
@@ -2045,7 +2810,10 @@
     "character": "Necrobinder",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Innate. At the start of your turn, add 1 random card into your Hand. It gains Ethereal."
+    }
   },
   {
     "title": "Capture Spirit",
@@ -2053,7 +2821,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Enemy loses 4 HP. Add 4 Souls into your Draw Pile."
+    }
   },
   {
     "title": "Cleanse",
@@ -2061,7 +2832,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Summon 5. Exhaust 1 card from your Draw Pile."
+    }
   },
   {
     "title": "Countdown",
@@ -2069,7 +2843,10 @@
     "character": "Necrobinder",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "At the start of your turn, apply 9 Doom to a random enemy."
+    }
   },
   {
     "title": "Danse Macabre",
@@ -2077,7 +2854,10 @@
     "character": "Necrobinder",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Whenever you play a card that costs 2 Energy or more, gain 6 Block."
+    }
   },
   {
     "title": "Death March",
@@ -2085,7 +2865,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 9 damage. Deals 6 additional damage for each card drawn during your turn."
+    }
   },
   {
     "title": "Death's Door",
@@ -2093,7 +2876,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 7 Block. If you applied Doom this turn, gain Block 2 additional times."
+    }
   },
   {
     "title": "Deathbringer",
@@ -2101,7 +2887,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Apply 26 Doom and 1 Weak to ALL enemies."
+    }
   },
   {
     "title": "Debilitate",
@@ -2109,7 +2898,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 12 damage. Vulnerable and Weak are twice as effective against the enemy for the next 3 turns."
+    }
   },
   {
     "title": "Defend",
@@ -2117,7 +2909,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Starter"
+    "rarity": "Starter",
+    "upgrade": {
+      "description": "Gain 8 Block."
+    }
   },
   {
     "title": "Defile",
@@ -2125,7 +2920,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Ethereal. Deal 17 damage."
+    }
   },
   {
     "title": "Defy",
@@ -2133,7 +2931,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Ethereal. Gain 9 Block. Apply 1 Weak."
+    }
   },
   {
     "title": "Delay",
@@ -2141,7 +2942,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 13 Block. Next turn, gain 2 Energy."
+    }
   },
   {
     "title": "Demesne",
@@ -2149,7 +2953,10 @@
     "character": "Necrobinder",
     "type": "Power",
     "energyCost": "3",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "2"
+    }
   },
   {
     "title": "Devour Life",
@@ -2157,7 +2964,10 @@
     "character": "Necrobinder",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Whenever you play a Soul, Summon 2."
+    }
   },
   {
     "title": "Dirge",
@@ -2165,7 +2975,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "X",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Summon 4 X times. Add X Souls+ into your Draw Pile. Exhaust."
+    }
   },
   {
     "title": "Drain Power",
@@ -2173,7 +2986,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 12 damage. Upgrade 3 random cards in your Discard Pile."
+    }
   },
   {
     "title": "Dredge",
@@ -2181,7 +2997,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Retain. Put 3 cards from your Discard Pile into your Hand. Exhaust."
+    }
   },
   {
     "title": "Eidolon",
@@ -2189,7 +3008,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "1"
+    }
   },
   {
     "title": "End of Days",
@@ -2197,7 +3019,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "3",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Apply 37 Doom to ALL enemies. Kill enemies with at least as much Doom as HP."
+    }
   },
   {
     "title": "Enfeebling Touch",
@@ -2205,7 +3030,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Ethereal. Enemy loses 11 Strength this turn."
+    }
   },
   {
     "title": "Eradicate",
@@ -2213,7 +3041,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "X",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Retain. Deal 14 damage X times."
+    }
   },
   {
     "title": "Fear",
@@ -2221,7 +3052,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Ethereal. Deal 8 damage. Apply 2 Vulnerable."
+    }
   },
   {
     "title": "Fetch",
@@ -2229,7 +3063,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Osty deals 6 damage. If this is the first time this card has been played this turn, draw 1 card."
+    }
   },
   {
     "title": "Flatten",
@@ -2237,7 +3074,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "2",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Osty deals 16 damage. This card costs 0 Energy if Osty has attacked this turn."
+    }
   },
   {
     "title": "Forbidden Grimoire",
@@ -2245,7 +3085,10 @@
     "character": "Necrobinder",
     "type": "Power",
     "energyCost": "2",
-    "rarity": "Ancient"
+    "rarity": "Ancient",
+    "upgrade": {
+      "energyCost": "1"
+    }
   },
   {
     "title": "Friendship",
@@ -2253,7 +3096,10 @@
     "character": "Necrobinder",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Lose 1 Strength. Gain 1 Energy at the start of each turn."
+    }
   },
   {
     "title": "Glimpse Beyond",
@@ -2261,7 +3107,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "ALL players add 4 Souls into their Draw Pile. Exhaust."
+    }
   },
   {
     "title": "Grave Warden",
@@ -2269,7 +3118,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Gain 11 Block. Add a Soul into your Draw Pile."
+    }
   },
   {
     "title": "Graveblast",
@@ -2277,7 +3129,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 6 damage. Put a card from your Discard Pile into your Hand."
+    }
   },
   {
     "title": "Hang",
@@ -2285,7 +3140,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Deal 13 damage. Double the damage ALL Hang cards deal to this enemy."
+    }
   },
   {
     "title": "Haunt",
@@ -2293,7 +3151,10 @@
     "character": "Necrobinder",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Whenever you play a Soul, a random enemy loses 9 HP."
+    }
   },
   {
     "title": "High Five",
@@ -2301,7 +3162,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Osty deals 13 damage and applies 3 Vulnerable to ALL enemies."
+    }
   },
   {
     "title": "Invoke",
@@ -2309,7 +3173,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Next turn, Summon 3 and gain 3 Energy."
+    }
   },
   {
     "title": "Legion of Bone",
@@ -2317,7 +3184,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "ALL players Summon 8."
+    }
   },
   {
     "title": "Lethality",
@@ -2325,7 +3195,10 @@
     "character": "Necrobinder",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Ethereal. The first Attack each turn deals 75% additional damage."
+    }
   },
   {
     "title": "Melancholy",
@@ -2333,7 +3206,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "3",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 17 Block. Reduce this card's cost by 1 Energy whenever ANYONE dies."
+    }
   },
   {
     "title": "Misery",
@@ -2341,7 +3217,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "0",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Retain. Deal 9 damage. Apply any debuffs on the enemy to ALL other enemies."
+    }
   },
   {
     "title": "Necro Mastery",
@@ -2349,7 +3228,10 @@
     "character": "Necrobinder",
     "type": "Power",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Summon 8. Whenever Osty loses HP, ALL enemies lose that much HP as well."
+    }
   },
   {
     "title": "Negative Pulse",
@@ -2357,7 +3239,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Gain 6 Block. Apply 11 Doom to ALL enemies."
+    }
   },
   {
     "title": "Neurosurge",
@@ -2365,7 +3250,10 @@
     "character": "Necrobinder",
     "type": "Power",
     "energyCost": "0",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Gain 4 Energy. Draw 2 cards. At the start of your turn, apply 3 Doom to yourself."
+    }
   },
   {
     "title": "No Escape",
@@ -2373,7 +3261,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Apply 15 Doom, plus an additional 5 Doom for every 10 Doom already on this enemy."
+    }
   },
   {
     "title": "Oblivion",
@@ -2381,7 +3272,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Whenever you play a card this turn, apply 4 Doom to the enemy."
+    }
   },
   {
     "title": "Pagestorm",
@@ -2389,7 +3283,10 @@
     "character": "Necrobinder",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "energyCost": "0"
+    }
   },
   {
     "title": "Parse",
@@ -2397,7 +3294,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Ethereal. Draw 4 cards."
+    }
   },
   {
     "title": "Poke",
@@ -2405,7 +3305,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "0",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Osty deals 9 damage."
+    }
   },
   {
     "title": "Protector",
@@ -2413,7 +3316,11 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Ancient"
+    "rarity": "Ancient",
+    "upgrade": {
+      "description": "Osty deals 15 damage. Deals additional damage equal to Osty's Max HP.",
+      "energyCost": "0"
+    }
   },
   {
     "title": "Pull Aggro",
@@ -2421,7 +3328,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Summon 5. Gain 9 Block."
+    }
   },
   {
     "title": "Pull from Below",
@@ -2429,7 +3339,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 7 damage for each Ethereal card played this combat."
+    }
   },
   {
     "title": "Putrefy",
@@ -2437,7 +3350,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Apply 3 Weak. Apply 3 Vulnerable. Exhaust."
+    }
   },
   {
     "title": "Rattle",
@@ -2445,7 +3361,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Osty deals 9 damage. Hits an additional time for each other time he has attacked this turn."
+    }
   },
   {
     "title": "Reanimate",
@@ -2453,7 +3372,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "3",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Summon 25. Exhaust."
+    }
   },
   {
     "title": "Reap",
@@ -2461,7 +3383,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "3",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Retain. Deal 33 damage."
+    }
   },
   {
     "title": "Reaper Form",
@@ -2469,7 +3394,10 @@
     "character": "Necrobinder",
     "type": "Power",
     "energyCost": "3",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Retain. Whenever Attacks deal damage, apply that much Doom."
+    }
   },
   {
     "title": "Reave",
@@ -2477,7 +3405,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 13 damage. Add a Soul+ into your Draw Pile."
+    }
   },
   {
     "title": "Right Hand Hand",
@@ -2485,7 +3416,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Osty deals 6 damage. Whenever you play a card that costs 2 Energy or more, return this to your Hand from the Discard Pile."
+    }
   },
   {
     "title": "Sacrifice",
@@ -2493,7 +3427,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "0"
+    }
   },
   {
     "title": "Scourge",
@@ -2501,7 +3438,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Apply 16 Doom. Draw 2 cards."
+    }
   },
   {
     "title": "Sculpting Strike",
@@ -2509,7 +3449,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 12 damage. Add Ethereal to a card in your Hand."
+    }
   },
   {
     "title": "Seance",
@@ -2517,7 +3460,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "0"
+    }
   },
   {
     "title": "Sentry Mode",
@@ -2525,7 +3471,10 @@
     "character": "Necrobinder",
     "type": "Power",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "1"
+    }
   },
   {
     "title": "Severance",
@@ -2533,7 +3482,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 18 damage. Add a Soul into your Draw Pile, Hand, and Discard Pile."
+    }
   },
   {
     "title": "Shared Fate",
@@ -2541,7 +3493,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Lose 2 Strength. Enemy loses 3 Strength. Exhaust."
+    }
   },
   {
     "title": "Shroud",
@@ -2549,7 +3504,10 @@
     "character": "Necrobinder",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Whenever you apply Doom, gain 4 Block."
+    }
   },
   {
     "title": "Sic 'Em",
@@ -2557,7 +3515,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Osty deals 6 damage. Whenever Osty hits this enemy this turn, Summon 4."
+    }
   },
   {
     "title": "Sleight of Flesh",
@@ -2565,7 +3526,10 @@
     "character": "Necrobinder",
     "type": "Power",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Whenever you apply a debuff to an enemy, they take 13 damage."
+    }
   },
   {
     "title": "Snap",
@@ -2573,7 +3537,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Osty deals 10 damage. Add Retain to a card in your Hand."
+    }
   },
   {
     "title": "Soul Storm",
@@ -2581,7 +3548,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Deal 9 damage. Deals 6 additional damage for each Soul in your Exhaust Pile."
+    }
   },
   {
     "title": "Soulbound",
@@ -2589,7 +3559,10 @@
     "character": "Necrobinder",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Innate. Choose an ally. Whenever you create a Soul, add a Soul to their Draw Pile."
+    }
   },
   {
     "title": "Sow",
@@ -2597,7 +3570,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Retain. Deal 11 damage to ALL enemies."
+    }
   },
   {
     "title": "Spirit of Ash",
@@ -2605,7 +3581,10 @@
     "character": "Necrobinder",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Whenever you play an Ethereal card, gain 5 Block."
+    }
   },
   {
     "title": "Spur",
@@ -2613,7 +3592,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Retain. Summon 5. Osty heals 7 HP."
+    }
   },
   {
     "title": "Squeeze",
@@ -2621,7 +3603,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "3",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Osty deals 30 damage. Deals 6 additional damage for ALL your other Osty Attacks."
+    }
   },
   {
     "title": "Strike",
@@ -2629,7 +3614,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Starter"
+    "rarity": "Starter",
+    "upgrade": {
+      "description": "Deal 9 damage."
+    }
   },
   {
     "title": "The Scythe",
@@ -2637,7 +3625,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Deal 13 damage. Permanently increase this card's damage by 7. Exhaust."
+    }
   },
   {
     "title": "Time's Up",
@@ -2645,7 +3636,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Retain. Deal damage equal to the enemy's Doom."
+    }
   },
   {
     "title": "Transfigure",
@@ -2653,7 +3647,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Add Replay to a card in your Hand. It costs an extra 1 Energy."
+    }
   },
   {
     "title": "Undeath",
@@ -2661,7 +3658,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Gain 9 Block. Add a copy of this card into your Discard Pile."
+    }
   },
   {
     "title": "Underworld",
@@ -2669,7 +3669,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Whenever other players deal attack damage this turn, apply that much Doom."
+    }
   },
   {
     "title": "Unleash",
@@ -2677,7 +3680,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Starter"
+    "rarity": "Starter",
+    "upgrade": {
+      "description": "Osty deals 9 damage. Deals additional damage equal to Osty's current HP."
+    }
   },
   {
     "title": "Veilpiercer",
@@ -2685,7 +3691,10 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 13 damage. The next Ethereal card you play costs 0 Energy."
+    }
   },
   {
     "title": "Wisp",
@@ -2693,7 +3702,10 @@
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Retain. Gain 1 Energy. Exhaust."
+    }
   },
   {
     "title": "Alignment",
@@ -2702,7 +3714,10 @@
     "type": "Skill",
     "energyCost": "0",
     "starCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 3 Energy."
+    }
   },
   {
     "title": "Arsenal",
@@ -2710,7 +3725,10 @@
     "character": "Regent",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Innate. Whenever you create a card, gain 1 Strength."
+    }
   },
   {
     "title": "Astral Pulse",
@@ -2719,7 +3737,10 @@
     "type": "Attack",
     "energyCost": "0",
     "starCost": "3",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 8 damage to ALL enemies twice."
+    }
   },
   {
     "title": "Beat into Shape",
@@ -2727,7 +3748,10 @@
     "character": "Regent",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Deal 7 damage. Forge 7. Forges an additional 7 for every other time you've hit the enemy this turn."
+    }
   },
   {
     "title": "BEGONE!",
@@ -2735,7 +3759,10 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Choose a card in your Hand to Transform into Minion Strike+."
+    }
   },
   {
     "title": "Big Bang",
@@ -2743,7 +3770,10 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Innate. Draw 1 card. Gain 1 Energy. Gain 1 Star. Forge 5. Exhaust."
+    }
   },
   {
     "title": "Black Hole",
@@ -2751,7 +3781,10 @@
     "character": "Regent",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Whenever you spend or gain Stars, deal 4 damage to ALL enemies."
+    }
   },
   {
     "title": "Bombardment",
@@ -2759,7 +3792,10 @@
     "character": "Regent",
     "type": "Attack",
     "energyCost": "3",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Deal 24 damage. At the start of your turn, if this is in your Exhaust Pile, play it. Exhaust."
+    }
   },
   {
     "title": "Bulwark",
@@ -2767,7 +3803,10 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 15 Block. Forge 13."
+    }
   },
   {
     "title": "Bundle of Joy",
@@ -2775,7 +3814,10 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Add 4 random Colorless cards into your Hand. Exhaust."
+    }
   },
   {
     "title": "Celestial Might",
@@ -2783,7 +3825,10 @@
     "character": "Regent",
     "type": "Attack",
     "energyCost": "2",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 6 damage 4 times."
+    }
   },
   {
     "title": "CHARGE!!",
@@ -2791,7 +3836,10 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Choose 2 cards in your Draw Pile to Transform into Minion Dive Bombs+."
+    }
   },
   {
     "title": "Child of the Stars",
@@ -2799,7 +3847,10 @@
     "character": "Regent",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Whenever you spend Stars, gain 3 Block for each Star spent."
+    }
   },
   {
     "title": "Cloak of Stars",
@@ -2808,7 +3859,10 @@
     "type": "Skill",
     "energyCost": "0",
     "starCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Gain 10 Block."
+    }
   },
   {
     "title": "Collision Course",
@@ -2816,7 +3870,10 @@
     "character": "Regent",
     "type": "Attack",
     "energyCost": "0",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 14 damage. Add a Debris into your Hand."
+    }
   },
   {
     "title": "Comet",
@@ -2825,7 +3882,10 @@
     "type": "Attack",
     "energyCost": "0",
     "starCost": "5",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Deal 44 damage. Apply 3 Weak. Apply 3 Vulnerable."
+    }
   },
   {
     "title": "Conqueror",
@@ -2833,7 +3893,10 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Forge 5. Sovereign Blade deals double damage to the enemy this turn."
+    }
   },
   {
     "title": "Constellation",
@@ -2842,7 +3905,10 @@
     "type": "Skill",
     "energyCost": "0",
     "starCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Another player draws 1 card, gains 1 Energy, and gains 12 Block."
+    }
   },
   {
     "title": "Convergence",
@@ -2850,7 +3916,10 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Next turn, gain 1 Energy and 2 Stars. Retain your Hand this turn."
+    }
   },
   {
     "title": "Cosmic Indifference",
@@ -2858,7 +3927,10 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Gain 9 Block. Put a card from your Discard Pile on top of your Draw Pile."
+    }
   },
   {
     "title": "Crash Landing",
@@ -2866,7 +3938,10 @@
     "character": "Regent",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Deal 26 damage to ALL enemies. Fill your Hand with Debris."
+    }
   },
   {
     "title": "Crescent Spear",
@@ -2875,7 +3950,10 @@
     "type": "Attack",
     "energyCost": "1",
     "starCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 8 damage. Deals 3 additional damage for ALL your cards that have a Star cost."
+    }
   },
   {
     "title": "Crush Under",
@@ -2883,7 +3961,10 @@
     "character": "Regent",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 9 damage to ALL enemies. All enemies lose 2 Strength this turn."
+    }
   },
   {
     "title": "Decisions, Decisions",
@@ -2892,7 +3973,10 @@
     "type": "Skill",
     "energyCost": "0",
     "starCost": "6",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Draw 5 cards. Choose a Skill in your Hand and play it 3 times. Exhaust."
+    }
   },
   {
     "title": "Defend",
@@ -2900,7 +3984,10 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Starter"
+    "rarity": "Starter",
+    "upgrade": {
+      "description": "Gain 8 Block."
+    }
   },
   {
     "title": "Devastate",
@@ -2909,7 +3996,10 @@
     "type": "Attack",
     "energyCost": "1",
     "starCost": "4",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 45 damage."
+    }
   },
   {
     "title": "Dying Star",
@@ -2918,7 +4008,10 @@
     "type": "Attack",
     "energyCost": "1",
     "starCost": "3",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Ethereal. Deal 11 damage to ALL enemies. ALL enemies lose 11 Strength this turn."
+    }
   },
   {
     "title": "Falling Star",
@@ -2927,7 +4020,10 @@
     "type": "Attack",
     "energyCost": "0",
     "starCost": "2",
-    "rarity": "Starter"
+    "rarity": "Starter",
+    "upgrade": {
+      "description": "Deal 12 damage. Apply 1 Weak. Apply 1 Vulnerable."
+    }
   },
   {
     "title": "Foregone Conclusion",
@@ -2935,7 +4031,10 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Next turn, put 3 cards from your Draw Pile into your Hand."
+    }
   },
   {
     "title": "Furnace",
@@ -2943,7 +4042,10 @@
     "character": "Regent",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "At the start of your turn, Forge 7."
+    }
   },
   {
     "title": "Gamma Blast",
@@ -2952,7 +4054,10 @@
     "type": "Attack",
     "energyCost": "0",
     "starCost": "3",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 18 damage. Apply 2 Weak. Apply 2 Vulnerable."
+    }
   },
   {
     "title": "Gather Light",
@@ -2960,7 +4065,10 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Gain 11 Block. Gain 1 Star."
+    }
   },
   {
     "title": "Genesis",
@@ -2968,7 +4076,10 @@
     "character": "Regent",
     "type": "Power",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "At the start of your turn, gain 3 Stars."
+    }
   },
   {
     "title": "Glimmer",
@@ -2976,7 +4087,10 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Draw 4 cards. Put 1 card from your Hand on top of your Draw Pile."
+    }
   },
   {
     "title": "Glitterstream",
@@ -2984,7 +4098,10 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Gain 13 Block. Next turn, gain 7 Block."
+    }
   },
   {
     "title": "Glow",
@@ -2992,7 +4109,10 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Gain 2 Stars. Draw 1 card. Next turn, draw 1 card."
+    }
   },
   {
     "title": "GUARDS!!!",
@@ -3000,7 +4120,10 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Transform any number of cards in your Hand into Minion Sacrifice+. Exhaust."
+    }
   },
   {
     "title": "Guiding Star",
@@ -3009,7 +4132,10 @@
     "type": "Attack",
     "energyCost": "1",
     "starCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 13 damage. Next turn, draw 3 cards."
+    }
   },
   {
     "title": "Hammer Time",
@@ -3017,7 +4143,10 @@
     "character": "Regent",
     "type": "Power",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "1"
+    }
   },
   {
     "title": "Heavenly Drill",
@@ -3025,7 +4154,10 @@
     "character": "Regent",
     "type": "Attack",
     "energyCost": "X",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Deal 10 damage X times. Double X if it's 4 or more."
+    }
   },
   {
     "title": "Hegemony",
@@ -3033,7 +4165,10 @@
     "character": "Regent",
     "type": "Attack",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 18 damage. Next turn, gain 3 Energy."
+    }
   },
   {
     "title": "Heirloom Hammer",
@@ -3041,7 +4176,10 @@
     "character": "Regent",
     "type": "Attack",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Deal 25 damage. Choose a Colorless card in your Hand. Add a copy of that card into your Hand."
+    }
   },
   {
     "title": "Hidden Cache",
@@ -3049,7 +4187,10 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Gain 1 Star. Next turn, gain 4 Stars."
+    }
   },
   {
     "title": "I Am Invincible",
@@ -3057,7 +4198,10 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Gain 13 Block. At the end of your turn, if this is on top of your Draw Pile, play it."
+    }
   },
   {
     "title": "Kingly Kick",
@@ -3065,7 +4209,10 @@
     "character": "Regent",
     "type": "Attack",
     "energyCost": "4",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 35 damage. Whenever you draw this card, reduce its cost by 1."
+    }
   },
   {
     "title": "Kingly Punch",
@@ -3073,7 +4220,10 @@
     "character": "Regent",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 10 damage. Whenever you draw this card, increase its damage by 6 this combat."
+    }
   },
   {
     "title": "Knockout Blow",
@@ -3081,7 +4231,10 @@
     "character": "Regent",
     "type": "Attack",
     "energyCost": "3",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 38 damage. If this kills an enemy, gain 5 Stars."
+    }
   },
   {
     "title": "Know Thy Place",
@@ -3089,7 +4242,10 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Apply 1 Weak. Apply 1 Vulnerable."
+    }
   },
   {
     "title": "Largesse",
@@ -3097,7 +4253,10 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Another player adds 1 random Upgraded Colorless card to their Hand."
+    }
   },
   {
     "title": "Lunar Blast",
@@ -3105,7 +4264,10 @@
     "character": "Regent",
     "type": "Attack",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 5 damage for each Skill already played this turn."
+    }
   },
   {
     "title": "Make It So",
@@ -3113,7 +4275,10 @@
     "character": "Regent",
     "type": "Attack",
     "energyCost": "0",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Deal 9 damage. Every 3 Skills you play in a turn, put this into your Hand."
+    }
   },
   {
     "title": "Manifest Authority",
@@ -3121,7 +4286,10 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 8 Block. Add 1 random Upgraded Colorless card into your Hand."
+    }
   },
   {
     "title": "Meteor Shower",
@@ -3130,7 +4298,10 @@
     "type": "Attack",
     "energyCost": "0",
     "starCost": "2",
-    "rarity": "Ancient"
+    "rarity": "Ancient",
+    "upgrade": {
+      "description": "Deal 21 damage to ALL enemies. Apply 2 Weak and Vulnerable to ALL enemies."
+    }
   },
   {
     "title": "Monarch's Gaze",
@@ -3138,7 +4309,10 @@
     "character": "Regent",
     "type": "Power",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "1"
+    }
   },
   {
     "title": "Monologue",
@@ -3146,7 +4320,10 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Retain. Whenever you play a card this turn, gain 1 Strength this turn."
+    }
   },
   {
     "title": "Neutron Aegis",
@@ -3155,7 +4332,10 @@
     "type": "Power",
     "energyCost": "1",
     "starCost": "5",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Gain 11 Plating."
+    }
   },
   {
     "title": "Orbit",
@@ -3163,7 +4343,10 @@
     "character": "Regent",
     "type": "Power",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "energyCost": "1"
+    }
   },
   {
     "title": "Pale Blue Dot",
@@ -3171,7 +4354,10 @@
     "character": "Regent",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "If you play 5 or more cards in a turn, draw 2 cards at the start of your next turn."
+    }
   },
   {
     "title": "Parry",
@@ -3179,7 +4365,10 @@
     "character": "Regent",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Sovereign Blade now gains 14 Block."
+    }
   },
   {
     "title": "Particle Wall",
@@ -3188,7 +4377,10 @@
     "type": "Skill",
     "energyCost": "0",
     "starCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 12 Block. Return this card to your Hand."
+    }
   },
   {
     "title": "Patter",
@@ -3196,7 +4388,10 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Gain 10 Block. Gain 3 Vigor."
+    }
   },
   {
     "title": "Photon Cut",
@@ -3204,7 +4399,10 @@
     "character": "Regent",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 13 damage. Draw 2 cards. Put 1 card from your Hand on top of your Draw Pile."
+    }
   },
   {
     "title": "Pillar of Creation",
@@ -3212,7 +4410,10 @@
     "character": "Regent",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Whenever you create a card, gain 3 Block."
+    }
   },
   {
     "title": "Plot",
@@ -3220,7 +4421,10 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Next turn, ALL players draw 3 cards."
+    }
   },
   {
     "title": "Prophesize",
@@ -3228,7 +4432,10 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Draw 9 cards."
+    }
   },
   {
     "title": "Quasar",
@@ -3237,7 +4444,10 @@
     "type": "Skill",
     "energyCost": "0",
     "starCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Choose 1 of 3 random Upgraded Colorless cards to add into your Hand."
+    }
   },
   {
     "title": "Radiate",
@@ -3245,7 +4455,10 @@
     "character": "Regent",
     "type": "Attack",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 4 damage to ALL enemies for each Star gained this turn."
+    }
   },
   {
     "title": "Refine Blade",
@@ -3253,7 +4466,10 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Forge 12. Next turn, gain 1 Energy."
+    }
   },
   {
     "title": "Reflect",
@@ -3262,7 +4478,10 @@
     "type": "Skill",
     "energyCost": "1",
     "starCost": "3",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 20 Block. Blocked attack damage is reflected to your attacker this turn."
+    }
   },
   {
     "title": "Resonance",
@@ -3271,7 +4490,10 @@
     "type": "Skill",
     "energyCost": "1",
     "starCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 2 Strength. ALL enemies lose 1 Strength."
+    }
   },
   {
     "title": "Royal Gamble",
@@ -3280,7 +4502,10 @@
     "type": "Skill",
     "energyCost": "0",
     "starCost": "5",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Retain. Gain 9 Stars. Exhaust."
+    }
   },
   {
     "title": "Royalties",
@@ -3288,7 +4513,10 @@
     "character": "Regent",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "At the end of combat, gain 40 Gold."
+    }
   },
   {
     "title": "Seeking Edge",
@@ -3296,7 +4524,10 @@
     "character": "Regent",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Forge 11. Sovereign Blade now deals damage to ALL enemies."
+    }
   },
   {
     "title": "Seven Stars",
@@ -3305,7 +4536,10 @@
     "type": "Attack",
     "energyCost": "2",
     "starCost": "7",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "1"
+    }
   },
   {
     "title": "Shining Strike",
@@ -3313,7 +4547,10 @@
     "character": "Regent",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 11 damage. Gain 2 Stars. Put this card on top of your Draw Pile."
+    }
   },
   {
     "title": "Solar Strike",
@@ -3321,7 +4558,10 @@
     "character": "Regent",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 10 damage. Gain 2 Stars."
+    }
   },
   {
     "title": "Spectrum Shift",
@@ -3329,7 +4569,10 @@
     "character": "Regent",
     "type": "Power",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "energyCost": "1"
+    }
   },
   {
     "title": "Spoils of Battle",
@@ -3337,7 +4580,10 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Forge 9. Draw 2 cards."
+    }
   },
   {
     "title": "Stardust",
@@ -3346,7 +4592,10 @@
     "type": "Attack",
     "energyCost": "0",
     "starCost": "X",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 7 damage to a random enemy X times."
+    }
   },
   {
     "title": "Strike",
@@ -3354,7 +4603,10 @@
     "character": "Regent",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Starter"
+    "rarity": "Starter",
+    "upgrade": {
+      "description": "Deal 9 damage."
+    }
   },
   {
     "title": "Summon Forth",
@@ -3362,7 +4614,10 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Put Sovereign Blade into your Hand from anywhere. Forge 11."
+    }
   },
   {
     "title": "Supermassive",
@@ -3370,7 +4625,10 @@
     "character": "Regent",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 5 damage. Deals 4 additional damage for each card you created this combat."
+    }
   },
   {
     "title": "Sword Sage",
@@ -3378,7 +4636,10 @@
     "character": "Regent",
     "type": "Power",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "1"
+    }
   },
   {
     "title": "Terraforming",
@@ -3386,7 +4647,10 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 10 Vigor."
+    }
   },
   {
     "title": "The Sealed Throne",
@@ -3395,7 +4659,10 @@
     "type": "Power",
     "energyCost": "1",
     "starCost": "3",
-    "rarity": "Ancient"
+    "rarity": "Ancient",
+    "upgrade": {
+      "energyCost": "0"
+    }
   },
   {
     "title": "The Smith",
@@ -3404,7 +4671,10 @@
     "type": "Skill",
     "energyCost": "1",
     "starCost": "4",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Forge 40."
+    }
   },
   {
     "title": "Tutor",
@@ -3412,7 +4682,10 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "0"
+    }
   },
   {
     "title": "Tyranny",
@@ -3420,7 +4693,10 @@
     "character": "Regent",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Innate. At the start of your turn, draw 1 card and Exhaust 1 card from your Hand. Exhaust."
+    }
   },
   {
     "title": "Venerate",
@@ -3428,7 +4704,10 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Starter"
+    "rarity": "Starter",
+    "upgrade": {
+      "description": "Gain 3 Stars."
+    }
   },
   {
     "title": "Void Form",
@@ -3436,7 +4715,10 @@
     "character": "Regent",
     "type": "Power",
     "energyCost": "3",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "End your turn. The first 2 cards you play each turn are free to play."
+    }
   },
   {
     "title": "Wrought in War",
@@ -3444,7 +4726,10 @@
     "character": "Regent",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 9 damage. Forge 9."
+    }
   },
   {
     "title": "Abrasive",
@@ -3452,7 +4737,10 @@
     "character": "Silent",
     "type": "Power",
     "energyCost": "3",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Sly. Gain 1 Dexterity. Gain 6 Thorns."
+    }
   },
   {
     "title": "Accelerant",
@@ -3460,7 +4748,10 @@
     "character": "Silent",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Poison is triggered 2 additional times."
+    }
   },
   {
     "title": "Accuracy",
@@ -3468,7 +4759,10 @@
     "character": "Silent",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Shivs deal 6 additional damage."
+    }
   },
   {
     "title": "Acrobatics",
@@ -3476,7 +4770,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Draw 4 cards. Discard 1 card."
+    }
   },
   {
     "title": "Adrenaline",
@@ -3484,7 +4781,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Gain 2 Energy. Draw 2 cards. Exhaust."
+    }
   },
   {
     "title": "Afterimage",
@@ -3492,7 +4792,10 @@
     "character": "Silent",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Innate. Whenever you play a card, gain 1 Block."
+    }
   },
   {
     "title": "Anticipate",
@@ -3500,7 +4803,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Gain 4 Dexterity this turn."
+    }
   },
   {
     "title": "Assassinate",
@@ -3508,7 +4814,10 @@
     "character": "Silent",
     "type": "Attack",
     "energyCost": "0",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Innate. Deal 13 damage. Apply 2 Vulnerable. Exhaust."
+    }
   },
   {
     "title": "Backflip",
@@ -3516,7 +4825,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Gain 8 Block. Draw 2 cards."
+    }
   },
   {
     "title": "Backstab",
@@ -3524,7 +4836,10 @@
     "character": "Silent",
     "type": "Attack",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Innate. Deal 15 damage. Exhaust."
+    }
   },
   {
     "title": "Blade Dance",
@@ -3532,7 +4847,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Add 4 Shivs into your Hand. Exhaust."
+    }
   },
   {
     "title": "Blade of Ink",
@@ -3540,7 +4858,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Add 3 Inky Shivs into your Hand."
+    }
   },
   {
     "title": "Blade Symphony",
@@ -3548,7 +4869,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "energyCost": "1"
+    }
   },
   {
     "title": "Blur",
@@ -3556,7 +4880,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 8 Block. Block is not removed at the start of your next turn."
+    }
   },
   {
     "title": "Bouncing Flask",
@@ -3564,7 +4891,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Apply 3 Poison to a random enemy 4 times."
+    }
   },
   {
     "title": "Bubble Bubble",
@@ -3572,7 +4902,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "If the enemy has Poison, apply 12 Poison."
+    }
   },
   {
     "title": "Bullet Time",
@@ -3580,7 +4913,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "3",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "2"
+    }
   },
   {
     "title": "Burst",
@@ -3588,7 +4924,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "This turn, your next 2 Skills are played an extra time."
+    }
   },
   {
     "title": "Calculated Gamble",
@@ -3596,7 +4935,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Retain. Discard your Hand, then draw that many cards. Exhaust."
+    }
   },
   {
     "title": "Cloak and Dagger",
@@ -3604,7 +4946,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Gain 6 Block. Add 2 Shivs into your Hand."
+    }
   },
   {
     "title": "Concoct",
@@ -3612,7 +4957,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Choose another player. Whenever their Attacks deal unblocked damage this turn, they apply 4 Poison."
+    }
   },
   {
     "title": "Corrosive Wave",
@@ -3620,7 +4968,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Whenever you draw a card this turn, apply 3 Poison to ALL enemies."
+    }
   },
   {
     "title": "Dagger Spray",
@@ -3628,7 +4979,10 @@
     "character": "Silent",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 6 damage to ALL enemies twice."
+    }
   },
   {
     "title": "Dagger Throw",
@@ -3636,7 +4990,10 @@
     "character": "Silent",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 12 damage. Draw 1 card. Discard 1 card."
+    }
   },
   {
     "title": "Dash",
@@ -3644,7 +5001,10 @@
     "character": "Silent",
     "type": "Attack",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 13 Block. Deal 13 damage."
+    }
   },
   {
     "title": "Deadly Poison",
@@ -3652,7 +5012,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Apply 7 Poison."
+    }
   },
   {
     "title": "Defend",
@@ -3660,7 +5023,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Starter"
+    "rarity": "Starter",
+    "upgrade": {
+      "description": "Gain 8 Block."
+    }
   },
   {
     "title": "Deflect",
@@ -3668,7 +5034,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Gain 7 Block."
+    }
   },
   {
     "title": "Dodge and Roll",
@@ -3676,7 +5045,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Gain 6 Block. Next turn, gain 6 Block."
+    }
   },
   {
     "title": "Echoing Slash",
@@ -3684,7 +5056,10 @@
     "character": "Silent",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 13 damage to ALL enemies. Repeat this effect for each enemy killed."
+    }
   },
   {
     "title": "Envenom",
@@ -3692,7 +5067,10 @@
     "character": "Silent",
     "type": "Power",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Whenever an Attack deals unblocked damage, apply 2 Poison."
+    }
   },
   {
     "title": "Escape Plan",
@@ -3700,7 +5078,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Draw 1 card. If you draw a Skill, gain 5 Block."
+    }
   },
   {
     "title": "Expertise",
@@ -3708,7 +5089,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Draw 3 cards. They gain Retain this turn."
+    }
   },
   {
     "title": "Expose",
@@ -3716,7 +5100,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Remove all Artifact and Block from the enemy. Apply 3 Vulnerable. Exhaust."
+    }
   },
   {
     "title": "Fade",
@@ -3724,7 +5111,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Retain. Another player gains 9 Dexterity this turn."
+    }
   },
   {
     "title": "Fan of Knives",
@@ -3732,7 +5122,10 @@
     "character": "Silent",
     "type": "Power",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Shivs now hit ALL enemies. Add 5 Shivs into your Hand."
+    }
   },
   {
     "title": "Finisher",
@@ -3740,7 +5133,10 @@
     "character": "Silent",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 8 damage for each Attack already played this turn."
+    }
   },
   {
     "title": "Flanking",
@@ -3748,7 +5144,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "1"
+    }
   },
   {
     "title": "Flechettes",
@@ -3756,7 +5155,10 @@
     "character": "Silent",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 7 damage for each Skill in your Hand."
+    }
   },
   {
     "title": "Flick-Flack",
@@ -3764,7 +5166,10 @@
     "character": "Silent",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Sly. Deal 9 damage to ALL enemies."
+    }
   },
   {
     "title": "Footwork",
@@ -3772,7 +5177,10 @@
     "character": "Silent",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 3 Dexterity."
+    }
   },
   {
     "title": "Grand Finale",
@@ -3780,7 +5188,10 @@
     "character": "Silent",
     "type": "Attack",
     "energyCost": "0",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Can only be played if there are no cards in your Draw Pile. Deal 75 damage to ALL enemies."
+    }
   },
   {
     "title": "Hand Trick",
@@ -3788,7 +5199,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain 10 Block. Add Sly to a Skill in your Hand this turn."
+    }
   },
   {
     "title": "Haze",
@@ -3796,7 +5210,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Apply 6 Poison and 2 Weak to ALL enemies."
+    }
   },
   {
     "title": "Hidden Daggers",
@@ -3804,7 +5221,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Discard 2 cards. Add 2 Shivs+ into your Hand."
+    }
   },
   {
     "title": "Infinite Blades",
@@ -3812,7 +5232,10 @@
     "character": "Silent",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Innate. At the start of your turn, add 1 Shiv into your Hand."
+    }
   },
   {
     "title": "Knife Trap",
@@ -3820,7 +5243,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Upgrade and play every Shiv in your Exhaust Pile on the enemy."
+    }
   },
   {
     "title": "Leading Strike",
@@ -3828,7 +5254,10 @@
     "character": "Silent",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 6 damage. Add 2 Shivs into your Hand."
+    }
   },
   {
     "title": "Leg Sweep",
@@ -3836,7 +5265,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Apply 3 Weak. Gain 14 Block."
+    }
   },
   {
     "title": "Malaise",
@@ -3844,7 +5276,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "X",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Enemy loses X+1 Strength. Apply X+1 Weak. Exhaust."
+    }
   },
   {
     "title": "Master Planner",
@@ -3852,7 +5287,10 @@
     "character": "Silent",
     "type": "Power",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "1"
+    }
   },
   {
     "title": "Memento Mori",
@@ -3860,7 +5298,10 @@
     "character": "Silent",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 11 damage. Deals 5 additional damage for each card discarded this turn."
+    }
   },
   {
     "title": "Mirage",
@@ -3868,7 +5309,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Gain Block equal to Poison on ALL enemies."
+    }
   },
   {
     "title": "Murder",
@@ -3876,7 +5320,10 @@
     "character": "Silent",
     "type": "Attack",
     "energyCost": "3",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "2"
+    }
   },
   {
     "title": "Neutralize",
@@ -3884,7 +5331,10 @@
     "character": "Silent",
     "type": "Attack",
     "energyCost": "0",
-    "rarity": "Starter"
+    "rarity": "Starter",
+    "upgrade": {
+      "description": "Deal 4 damage. Apply 2 Weak."
+    }
   },
   {
     "title": "Nightmare",
@@ -3892,7 +5342,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "3",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "2"
+    }
   },
   {
     "title": "Noxious Fumes",
@@ -3900,7 +5353,10 @@
     "character": "Silent",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "At the start of your turn, apply 3 Poison to ALL enemies."
+    }
   },
   {
     "title": "Outbreak",
@@ -3908,7 +5364,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "3",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Apply 12 Poison to ALL enemies. Poison triggers immediately."
+    }
   },
   {
     "title": "Phantom Blades",
@@ -3916,7 +5375,10 @@
     "character": "Silent",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Shivs gain Retain. The first Shiv you play each turn deals 12 additional damage."
+    }
   },
   {
     "title": "Piercing Wail",
@@ -3924,7 +5386,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "ALL enemies lose 8 Strength this turn. Exhaust."
+    }
   },
   {
     "title": "Pinpoint",
@@ -3932,7 +5397,10 @@
     "character": "Silent",
     "type": "Attack",
     "energyCost": "3",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 19 damage. Costs 1 less Energy for each Skill played this turn."
+    }
   },
   {
     "title": "Poisoned Stab",
@@ -3940,7 +5408,10 @@
     "character": "Silent",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 8 damage. Apply 4 Poison."
+    }
   },
   {
     "title": "Pounce",
@@ -3948,7 +5419,10 @@
     "character": "Silent",
     "type": "Attack",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 20 damage. The next Skill you play costs 0 Energy."
+    }
   },
   {
     "title": "Precise Cut",
@@ -3956,7 +5430,10 @@
     "character": "Silent",
     "type": "Attack",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 16 damage. Deals 2 less damage for each other card in your Hand."
+    }
   },
   {
     "title": "Predator",
@@ -3964,7 +5441,10 @@
     "character": "Silent",
     "type": "Attack",
     "energyCost": "2",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 20 damage. Next turn, draw 2 cards."
+    }
   },
   {
     "title": "Prepared",
@@ -3972,7 +5452,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Draw 2 cards. Discard 2 cards."
+    }
   },
   {
     "title": "Reflex",
@@ -3980,7 +5463,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "3",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Sly. Draw 3 cards."
+    }
   },
   {
     "title": "Ricochet",
@@ -3988,7 +5474,10 @@
     "character": "Silent",
     "type": "Attack",
     "energyCost": "2",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Sly. Deal 3 damage to a random enemy 5 times."
+    }
   },
   {
     "title": "Serpent Form",
@@ -3996,7 +5485,10 @@
     "character": "Silent",
     "type": "Power",
     "energyCost": "3",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Whenever you play a card, deal 6 damage to a random enemy."
+    }
   },
   {
     "title": "Shadow Step",
@@ -4004,7 +5496,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "0"
+    }
   },
   {
     "title": "Shadowmeld",
@@ -4012,7 +5507,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "0"
+    }
   },
   {
     "title": "Sidestep",
@@ -4020,7 +5518,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Next turn, gain 2 Energy."
+    }
   },
   {
     "title": "Skewer",
@@ -4028,7 +5529,10 @@
     "character": "Silent",
     "type": "Attack",
     "energyCost": "X",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 11 damage X times."
+    }
   },
   {
     "title": "Slice",
@@ -4036,7 +5540,10 @@
     "character": "Silent",
     "type": "Attack",
     "energyCost": "0",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 9 damage."
+    }
   },
   {
     "title": "Snakebite",
@@ -4044,7 +5551,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Retain. Apply 10 Poison."
+    }
   },
   {
     "title": "Sneaky",
@@ -4052,7 +5562,10 @@
     "character": "Silent",
     "type": "Power",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Sly. Whenever another player attacks an enemy, gain 2 Block."
+    }
   },
   {
     "title": "Speedster",
@@ -4060,7 +5573,10 @@
     "character": "Silent",
     "type": "Power",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Innate. Whenever you draw a card during your turn, deal 2 damage to ALL enemies."
+    }
   },
   {
     "title": "Storm of Steel",
@@ -4068,7 +5584,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Discard your Hand. Add 1 Shiv+ into your Hand for each card discarded."
+    }
   },
   {
     "title": "Strangle",
@@ -4076,7 +5595,10 @@
     "character": "Silent",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Deal 10 damage. Whenever you play a card this turn, the enemy loses 3 HP."
+    }
   },
   {
     "title": "Strike",
@@ -4084,7 +5606,10 @@
     "character": "Silent",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Starter"
+    "rarity": "Starter",
+    "upgrade": {
+      "description": "Deal 9 damage."
+    }
   },
   {
     "title": "Sucker Punch",
@@ -4092,7 +5617,10 @@
     "character": "Silent",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Deal 10 damage. Apply 2 Weak."
+    }
   },
   {
     "title": "Suppress",
@@ -4100,7 +5628,10 @@
     "character": "Silent",
     "type": "Attack",
     "energyCost": "0",
-    "rarity": "Ancient"
+    "rarity": "Ancient",
+    "upgrade": {
+      "description": "Innate. Deal 17 damage. Apply 5 Weak."
+    }
   },
   {
     "title": "Survivor",
@@ -4108,7 +5639,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Starter"
+    "rarity": "Starter",
+    "upgrade": {
+      "description": "Gain 11 Block. Discard 1 card."
+    }
   },
   {
     "title": "Tactician",
@@ -4116,7 +5650,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "3",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Sly. Gain 2 Energy."
+    }
   },
   {
     "title": "The Hunt",
@@ -4124,7 +5661,10 @@
     "character": "Silent",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "description": "Deal 15 damage. If Fatal, gain an additional card reward. Exhaust."
+    }
   },
   {
     "title": "Tools of the Trade",
@@ -4132,7 +5672,10 @@
     "character": "Silent",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "0"
+    }
   },
   {
     "title": "Tracking",
@@ -4140,7 +5683,10 @@
     "character": "Silent",
     "type": "Power",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "1"
+    }
   },
   {
     "title": "Untouchable",
@@ -4148,7 +5694,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Common"
+    "rarity": "Common",
+    "upgrade": {
+      "description": "Sly. Gain 9 Block."
+    }
   },
   {
     "title": "Up My Sleeve",
@@ -4156,7 +5705,10 @@
     "character": "Silent",
     "type": "Skill",
     "energyCost": "2",
-    "rarity": "Uncommon"
+    "rarity": "Uncommon",
+    "upgrade": {
+      "description": "Add 4 Shivs into your Hand. Reduce this card's cost by 1."
+    }
   },
   {
     "title": "Well-Laid Plans",
@@ -4164,7 +5716,10 @@
     "character": "Silent",
     "type": "Power",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "upgrade": {
+      "energyCost": "1"
+    }
   },
   {
     "title": "Wraith Form",
@@ -4172,6 +5727,9 @@
     "character": "Silent",
     "type": "Power",
     "energyCost": "3",
-    "rarity": "Ancient"
+    "rarity": "Ancient",
+    "upgrade": {
+      "description": "Gain 3 Intangible. At the start of your turn, lose 1 Dexterity."
+    }
   }
 ]

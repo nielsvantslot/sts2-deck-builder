@@ -1,3 +1,4 @@
+import { upgradeCard } from '@/lib/card-lookup'
 import type { Card } from '@/lib/types'
 import { computed, ref } from 'vue'
 
@@ -51,6 +52,13 @@ export function useDeck() {
     deckMap.value = new Map(deckMap.value)
   }
 
+  /** Swap one copy for its upgraded version. */
+  function upgradeOne(card: Card) {
+    if (card.upgraded || !deckMap.value.has(card.title)) return
+    removeCard(card)
+    addCard(upgradeCard(card))
+  }
+
   function clearDeck() {
     deckMap.value = new Map()
   }
@@ -62,7 +70,8 @@ export function useDeck() {
   function loadDeck(cards: { card: Card; count: number }[]) {
     const map = new Map<string, DeckEntry>()
     for (const { card, count } of cards) {
-      map.set(card.title, { card, count })
+      // The same card can be listed twice, like a guide that adds more copies of a starter card.
+      map.set(card.title, { card, count: count + (map.get(card.title)?.count ?? 0) })
     }
     deckMap.value = map
   }
@@ -80,6 +89,7 @@ export function useDeck() {
     stats,
     addCard,
     removeCard,
+    upgradeOne,
     clearDeck,
     getCount,
     loadDeck,
