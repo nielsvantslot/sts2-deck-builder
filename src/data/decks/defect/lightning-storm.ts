@@ -6,7 +6,7 @@ export const lightningStorm: FeaturedDeck = {
   character: 'Defect',
   characterId: 'defect',
   strategy:
-    'Spam Powers to feed Storm (channels 1 Lightning per Power played) and Subroutine (gain 1 energy per Power played). Creative AI generates a free Power each turn, which Storm converts into Lightning automatically. Thunder makes every Lightning evoke deal +6 bonus damage (14 total). Echo Form doubles your first card each turn — doubling a Power means double Storm channels and double Subroutine energy. Use Synthesis (next Power costs 0) before big Powers like Creative AI or Echo Form. Voltaic channels Lightning equal to all Lightning channeled this combat for a massive refill. The deck snowballs — more Powers mean more Lightning, more energy, more damage.',
+    'Spam Powers to feed Storm (channels 1 Lightning per Power played) and Subroutine (gain 1 energy per Power played). Creative AI generates a free Power each turn, which Storm converts into Lightning automatically. Thunder makes every Lightning evoke deal +8 bonus damage (16 total). Echo Form doubles your first card each turn — doubling a Power means double Storm channels and double Subroutine energy. Use Synthesis (next Power costs 0) before big Powers like Creative AI or Echo Form. Voltaic (3 energy, Exhaust) channels Lightning equal to all Lightning channeled this combat for one massive refill. The deck snowballs — more Powers mean more Lightning, more energy, more damage.',
   pickups: [
     // Core: The Lightning engine and its best amplifier
     { title: 'Storm', count: 1, priority: 'core' },
@@ -27,7 +27,10 @@ export const lightningStorm: FeaturedDeck = {
     { title: 'Glacier', count: 1, priority: 'situational' },
   ],
   removals: [
-    { title: 'Strike', reason: 'Powers and Lightning do the damage. Remove 1 if you have spare gold.' },
+    {
+      title: 'Strike',
+      reason: 'Powers and Lightning do the damage. Remove 1 if you have spare gold.',
+    },
   ],
   combos: [
     {
@@ -38,7 +41,7 @@ export const lightningStorm: FeaturedDeck = {
     {
       name: 'Thunder + Lightning Evoke',
       description:
-        'Thunder adds 6 damage to every Lightning evoke. Lightning base evoke = 8 damage. With Thunder: 14 per evoke. When Orb Slots fill up and new Lightning pushes old ones out, each forced evoke hits for 14. With Focus: even more.',
+        'Thunder adds 8 damage to every Lightning evoke. Lightning base evoke = 8 damage. With Thunder: 16 per evoke. When Orb Slots fill up and new Lightning pushes old ones out, each forced evoke hits for 16. With Focus: even more.',
     },
     {
       name: 'Echo Form + Powers',

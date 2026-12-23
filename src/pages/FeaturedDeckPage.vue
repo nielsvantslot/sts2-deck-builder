@@ -1,11 +1,12 @@
 <script setup lang="ts">
-import { computed } from 'vue'
+import CardImage from '@/components/CardImage.vue'
+import CharacterIcon from '@/components/CharacterIcon.vue'
+import DeckEffects from '@/components/DeckEffects.vue'
+import allCards from '@/data/cards.json'
 import { FEATURED_DECKS, resolveDeckCards, resolveStarterCards } from '@/data/decks'
 import { CHARACTER_MAP } from '@/lib/constants'
 import type { Card } from '@/lib/types'
-import allCards from '@/data/cards.json'
-import CharacterIcon from '@/components/CharacterIcon.vue'
-import CardImage from '@/components/CardImage.vue'
+import { computed } from 'vue'
 
 const props = defineProps<{ deckId: string }>()
 
@@ -176,6 +177,11 @@ const maxCostCount = computed(() => Math.max(...costDistribution.value.map(([, c
         </div>
 
         <!-- COMPOSITION -->
+        <div class="side-card" v-reveal>
+          <h3 class="side-label">Effects</h3>
+          <DeckEffects :entries="allDeckCards" />
+        </div>
+
         <div class="side-card" v-reveal>
           <h3 class="side-label">Composition</h3>
           <div class="comp-rows">

@@ -1,0 +1,151 @@
+[
+  {
+    "title": "Beckon",
+    "description": "At the end of your turn, if this is in your Hand, lose 6 HP.",
+    "type": "Status",
+    "energyCost": "1"
+  },
+  {
+    "title": "Burn",
+    "description": "Unplayable. At the end of your turn, if this is in your Hand, take 2 damage.",
+    "type": "Status"
+  },
+  {
+    "title": "Dazed",
+    "description": "Ethereal. Unplayable.",
+    "type": "Status"
+  },
+  {
+    "title": "Debris",
+    "description": "Exhaust.",
+    "type": "Status",
+    "energyCost": "1"
+  },
+  {
+    "title": "Disintegration",
+    "description": "At the end of your turn, take 6 damage.",
+    "type": "Status",
+    "energyCost": "-1"
+  },
+  {
+    "title": "Frantic Escape",
+    "description": "Get farther away. Increase Sandpit by 1. Increase the cost of this card by 1.",
+    "type": "Status",
+    "energyCost": "1"
+  },
+  {
+    "title": "Fuel",
+    "description": "Gain 1 Energy. Exhaust.",
+    "type": "Skill",
+    "energyCost": "0"
+  },
+  {
+    "title": "Giant Rock",
+    "description": "Deal 20 damage.",
+    "type": "Attack",
+    "energyCost": "1"
+  },
+  {
+    "title": "Infection",
+    "description": "Unplayable. At the end of your turn, if this is in your Hand, take 3 damage.",
+    "type": "Status"
+  },
+  {
+    "title": "Luminesce",
+    "description": "Retain. Gain 2 Energy. Exhaust.",
+    "type": "Skill",
+    "energyCost": "0"
+  },
+  {
+    "title": "Mind Rot",
+    "description": "Draw 1 fewer card each turn.",
+    "type": "Status",
+    "energyCost": "-1"
+  },
+  {
+    "title": "Minion Dive Bomb",
+    "description": "Deal 13 damage. Exhaust.",
+    "type": "Attack",
+    "energyCost": "0"
+  },
+  {
+    "title": "Minion Sacrifice",
+    "description": "Gain 7 Block. Exhaust.",
+    "type": "Skill",
+    "energyCost": "0"
+  },
+  {
+    "title": "Minion Strike",
+    "description": "Deal 6 damage. Draw 1 card. Exhaust.",
+    "type": "Attack",
+    "energyCost": "0"
+  },
+  {
+    "title": "Shiv",
+    "description": "Deal 4 damage. Exhaust.",
+    "type": "Attack",
+    "energyCost": "0"
+  },
+  {
+    "title": "Slimed",
+    "description": "Draw 1 card. Exhaust.",
+    "type": "Status",
+    "energyCost": "1"
+  },
+  {
+    "title": "Sloth",
+    "description": "You cannot play more than 3 cards each turn.",
+    "type": "Status",
+    "energyCost": "-1"
+  },
+  {
+    "title": "Soot",
+    "description": "Unplayable.",
+    "type": "Status"
+  },
+  {
+    "title": "Soul",
+    "description": "Draw 2 cards. Exhaust.",
+    "type": "Skill",
+    "energyCost": "0"
+  },
+  {
+    "title": "Sovereign Blade",
+    "description": "Retain. Deal 10 damage.",
+    "type": "Attack",
+    "energyCost": "2"
+  },
+  {
+    "title": "Sweeping Gaze",
+    "description": "Ethereal. Osty deals 10 damage to a random enemy. Exhaust.",
+    "type": "Attack",
+    "energyCost": "0"
+  },
+  {
+    "title": "Toxic",
+    "description": "At the end of your turn, if this is in your Hand, take 5 damage. Exhaust.",
+    "type": "Status",
+    "energyCost": "1"
+  },
+  {
+    "title": "Void",
+    "description": "Ethereal. Unplayable. Whenever you draw this card, lose 1 Energy.",
+    "type": "Status"
+  },
+  {
+    "title": "Waste Away",
+    "description": "Gain 1 less Energy per turn.",
+    "type": "Status",
+    "energyCost": "-1"
+  },
+  {
+    "title": "Wither",
+    "description": "Unplayable. At the end of your turn, if this is in your Hand, take 3 damage.",
+    "type": "Status"
+  },
+  {
+    "title": "Wound",
+    "description": "Unplayable.",
+    "type": "Status"
+  }
+]

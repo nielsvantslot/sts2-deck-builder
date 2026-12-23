@@ -6,7 +6,7 @@ export const spectralTide: FeaturedDeck = {
   character: 'Necrobinder',
   characterId: 'necrobinder',
   strategy:
-    "Play Ethereal cards aggressively — they auto-exhaust at end of turn if unplayed, naturally thinning the deck. Spirit of Ash (1 energy Power) gives 4 Block per Ethereal played, turning every Ethereal card into offense + defense. Pagestorm draws 1 whenever you draw an Ethereal, cascading your 5-card draw into 7–8 cards per turn. Defile (Ethereal, 1 energy, 13 damage) and Fear (Ethereal, 1 energy, 7 damage + Vuln) are efficient attacks. Parse (Ethereal, 1 energy, draw 3) cycles deep. Demesne (Ethereal, 3 energy) gives permanent +1 energy and +1 draw. Banshee's Cry starts at 6 energy but costs 1 less per Ethereal played this combat — by mid-fight it's free 33 AoE. Lethality makes the first Attack each turn deal 50% more damage.",
+    "Play Ethereal cards aggressively — they auto-exhaust at end of turn if unplayed, naturally thinning the deck. Spirit of Ash (1 energy Power) gives 4 Block per Ethereal played, turning every Ethereal card into offense + defense. Pagestorm draws 1 whenever you draw an Ethereal, cascading your 5-card draw into 7–8 cards per turn. Defile (Ethereal, 1 energy, 13 damage) and Fear (Ethereal, 1 energy, 7 damage + Vuln) are efficient attacks. Parse (Ethereal, 1 energy, draw 3) cycles deep. Demesne (Ethereal, 3 energy) gives permanent +1 energy and +1 draw. Banshee's Cry starts at 9 energy but costs 2 less per Ethereal played this combat — after 5 Ethereals it's free 33 AoE. Lethality makes the first Attack each turn deal 50% more damage.",
   pickups: [
     // Core: The Ethereal engine and key payoffs
     { title: 'Spirit of Ash', count: 1, priority: 'core' },
@@ -26,7 +26,10 @@ export const spectralTide: FeaturedDeck = {
     { title: 'Grave Warden', count: 1, priority: 'situational' },
   ],
   removals: [
-    { title: 'Strike', reason: 'Ethereal attacks like Defile deal more damage. Remove 1 if you have spare gold.' },
+    {
+      title: 'Strike',
+      reason: 'Ethereal attacks like Defile deal more damage. Remove 1 if you have spare gold.',
+    },
   ],
   combos: [
     {
@@ -42,12 +45,12 @@ export const spectralTide: FeaturedDeck = {
     {
       name: "Banshee's Cry Ramp",
       description:
-        "Banshee's Cry: 33 AoE damage, costs 6 minus 1 per Ethereal played this combat. Playing 2 Ethereals per turn means it's free by turn 3. Free 33 AoE damage every time you draw it after that. Devastating in multi-enemy fights.",
+        "Banshee's Cry: 33 AoE damage, costs 9 minus 2 per Ethereal played this combat. Playing 2 Ethereals per turn means it's free on turn 3. Free 33 AoE damage every time you draw it after that. Devastating in multi-enemy fights.",
     },
     {
       name: 'Lethality + Defile',
       description:
-        'Lethality (Ethereal): first Attack each turn deals 50% more damage. Defile (Ethereal, 13 damage) becomes ~20 damage. Pull from Below (1 energy, 5 damage per Ethereal played this combat) scales enormously: after 15 Ethereals played, it deals 80 damage.',
+        'Lethality (Ethereal): first Attack each turn deals 50% more damage. Defile (Ethereal, 13 damage) becomes ~20 damage. Pull from Below (1 energy, 5 damage per Ethereal played this combat) scales enormously: after 15 Ethereals played, it deals 75 damage.',
     },
   ],
 }

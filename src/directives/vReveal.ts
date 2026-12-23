@@ -10,7 +10,7 @@ export const vReveal: Directive<HTMLElement, number | undefined> = {
     const observer = new IntersectionObserver(
       (entries) => {
         const entry = entries[0]
-        if (entry && entry.isIntersecting) {
+        if (entry?.isIntersecting) {
           el.style.opacity = '1'
           el.style.transform = 'translateY(0)'
           observer.disconnect()

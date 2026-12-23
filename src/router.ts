@@ -1,5 +1,5 @@
-import { createRouter, createWebHistory } from 'vue-router'
 import { CHARACTER_MAP } from '@/lib/constants'
+import { createRouter, createWebHistory } from 'vue-router'
 
 export const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -53,7 +53,11 @@ export const router = createRouter({
         const hasSharedDeck = typeof to.query.d === 'string' && to.query.d.length > 0
         const wantsEdit = to.query.edit === '1'
         if (hasSharedDeck && !wantsEdit) {
-          return { name: 'custom-deck', params: { character: to.params.character }, query: { d: to.query.d } }
+          return {
+            name: 'custom-deck',
+            params: { character: to.params.character },
+            query: { d: to.query.d },
+          }
         }
       },
     },

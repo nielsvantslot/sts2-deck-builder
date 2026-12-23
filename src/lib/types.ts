@@ -1,6 +1,6 @@
 export type CardType = 'Attack' | 'Skill' | 'Power'
 
-export type Rarity = 'Common' | 'Uncommon' | 'Rare' | 'Starter'
+export type Rarity = 'Common' | 'Uncommon' | 'Rare' | 'Starter' | 'Ancient'
 
 export interface Card {
   title: string
@@ -8,7 +8,18 @@ export interface Card {
   character: string
   type: CardType
   energyCost: string
+  /** Regent only: Stars paid on top of energy. */
+  starCost?: string
   rarity: Rarity
+}
+
+/** A card that other cards create in combat, like Shiv or Burn. Can't be added to a deck. */
+export interface CreatedCard {
+  title: string
+  description: string
+  type: 'Attack' | 'Skill' | 'Power' | 'Status'
+  /** Missing for unplayable cards. */
+  energyCost?: string
 }
 
 export interface Relic {
@@ -29,6 +40,4 @@ export interface DataMeta {
   lastFetched: string
   sourceUrl: string
   cardCount: number
-  relicCount: number
-  potionCount: number
 }

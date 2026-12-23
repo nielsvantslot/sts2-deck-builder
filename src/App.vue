@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { RouterView, useRoute } from 'vue-router'
-import { ref, onMounted, onUnmounted, watch } from 'vue'
+import CardTooltip from '@/components/CardTooltip.vue'
 import { Analytics } from '@vercel/analytics/vue'
-
+import { onMounted, onUnmounted, ref, watch } from 'vue'
+import { RouterView, useRoute } from 'vue-router'
 
 const route = useRoute()
 const scrolled = ref(false)
@@ -42,8 +42,8 @@ watch(
   <main id="main-content">
     <RouterView />
   </main>
+  <CardTooltip />
   <Analytics />
-  <KoFiWidget />
 </template>
 
 <style scoped>

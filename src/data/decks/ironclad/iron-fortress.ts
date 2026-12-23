@@ -6,7 +6,7 @@ export const ironFortress: FeaturedDeck = {
   character: 'Ironclad',
   characterId: 'ironclad',
   strategy:
-    'Stack permanent Block behind Barricade, then one-shot with Body Slam. Survive early with Shrug It Off (8 Block + draw) and True Grit (7 Block + exhaust a card to thin the deck). Play Barricade (3 energy) when you can afford a full turn — from here all Block persists. Unmovable doubles the first Block from a card each turn, so Impervious becomes 60 permanent Block for 2 energy. Once Block reaches 80+, Body Slam converts it all into lethal damage for 1 energy. Use Offering (0 cost, lose 6 HP, +2 energy, draw 3) to play Barricade alongside other cards. Thin Strikes and Defends with True Grit to cycle key cards faster.',
+    'Stack permanent Block behind Barricade, then one-shot with Body Slam. Survive early with Shrug It Off (8 Block + draw) and True Grit (7 Block + exhaust a random card to thin the deck). Play Barricade (3 energy) when you can afford a full turn — from here all Block persists. Unmovable doubles the first Block from a card each turn, so Impervious becomes 60 permanent Block for 2 energy. Once Block reaches 80+, Body Slam converts it all into lethal damage for 1 energy. Use Offering (0 cost, lose 6 HP, +2 energy, draw 3) to play Barricade alongside other cards. True Grit thins the deck so key cards cycle faster, but it picks at random, so play it when your hand is mostly Strikes and Defends.',
   pickups: [
     // Core: The Block-stacking win condition
     { title: 'Barricade', count: 1, priority: 'core' },
@@ -25,7 +25,10 @@ export const ironFortress: FeaturedDeck = {
     { title: 'Crimson Mantle', count: 1, priority: 'situational' },
   ],
   removals: [
-    { title: 'Strike', reason: 'Body Slam is your damage — Strikes waste energy. Remove 1–2 if you have spare gold.' },
+    {
+      title: 'Strike',
+      reason: 'Body Slam is your damage — Strikes waste energy. Remove 1–2 if you have spare gold.',
+    },
   ],
   combos: [
     {
@@ -46,7 +49,7 @@ export const ironFortress: FeaturedDeck = {
     {
       name: 'True Grit Deck Thinning',
       description:
-        'True Grit gives 7 Block and exhausts a card. Remove Strikes and extra Defends to shrink your deck so you draw Barricade, Body Slam, and key Block cards faster every shuffle.',
+        'True Grit gives 7 Block and exhausts a random card from your hand. Play your key cards first so it hits a Strike or spare Defend. A smaller deck draws Barricade, Body Slam, and key Block cards faster every shuffle.',
     },
   ],
 }

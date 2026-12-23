@@ -1,5 +1,5 @@
-import { computed, ref } from 'vue'
 import type { Card } from '@/lib/types'
+import { computed, ref } from 'vue'
 
 export interface DeckEntry {
   card: Card
@@ -10,14 +10,10 @@ export function useDeck() {
   const deckMap = ref<Map<string, DeckEntry>>(new Map())
 
   const deckEntries = computed(() =>
-    [...deckMap.value.values()].sort((a, b) =>
-      a.card.title.localeCompare(b.card.title),
-    ),
+    [...deckMap.value.values()].sort((a, b) => a.card.title.localeCompare(b.card.title)),
   )
 
-  const deckSize = computed(() =>
-    [...deckMap.value.values()].reduce((sum, e) => sum + e.count, 0),
-  )
+  const deckSize = computed(() => [...deckMap.value.values()].reduce((sum, e) => sum + e.count, 0))
 
   const stats = computed(() => {
     const types: Record<string, number> = { Attack: 0, Skill: 0, Power: 0 }

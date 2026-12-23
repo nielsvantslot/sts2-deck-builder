@@ -1,4 +1,5 @@
-.floatingchat-container-wrap, .floating-chat-kofi-popup-iframe {
+.floatingchat-container-wrap,
+.floating-chat-kofi-popup-iframe {
   left: auto !important;
   right: 16px !important;
 }
@@ -74,8 +75,8 @@
   --text-display: clamp(3rem, 1.5rem + 5vw, 7rem);
 
   /* Font families */
-  --font-body: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
-  --font-display: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  --font-body: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
 }
 
 *,
@@ -104,12 +105,14 @@ body {
 
 /* Animated mesh gradient — cinematic atmosphere */
 body::before {
-  content: '';
+  content: "";
   position: fixed;
   inset: 0;
-  background:
-    radial-gradient(ellipse 100% 80% at 50% -30%, rgba(139, 92, 246, 0.08) 0%, transparent 60%),
-    radial-gradient(ellipse 50% 50% at 90% 30%, rgba(244, 63, 94, 0.04) 0%, transparent 50%),
+  background: radial-gradient(
+      ellipse 100% 80% at 50% -30%,
+      rgba(139, 92, 246, 0.08) 0%,
+      transparent 60%
+    ), radial-gradient(ellipse 50% 50% at 90% 30%, rgba(244, 63, 94, 0.04) 0%, transparent 50%),
     radial-gradient(ellipse 50% 60% at 10% 70%, rgba(56, 189, 248, 0.03) 0%, transparent 50%),
     radial-gradient(ellipse 40% 40% at 60% 90%, rgba(251, 191, 36, 0.02) 0%, transparent 50%);
   pointer-events: none;
@@ -118,7 +121,7 @@ body::before {
 
 /* Noise texture for depth */
 body::after {
-  content: '';
+  content: "";
   position: fixed;
   inset: 0;
   opacity: 0.3;
@@ -174,22 +177,38 @@ a {
 }
 
 @keyframes gradient-spin {
-  to { --gradient-angle: 360deg; }
+  to {
+    --gradient-angle: 360deg;
+  }
 }
 
 @keyframes float {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-8px); }
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
 }
 
 @keyframes glow-pulse {
-  0%, 100% { opacity: 0.5; }
-  50% { opacity: 1; }
+  0%,
+  100% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 1;
+  }
 }
 
 @keyframes shimmer {
-  0% { background-position: -200% 0; }
-  100% { background-position: 200% 0; }
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
 }
 
 @keyframes fade-up {

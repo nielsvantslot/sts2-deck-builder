@@ -1,5 +1,5 @@
-import type { Card } from '@/lib/types'
 import { STARTER_DECKS } from '@/lib/starter-decks'
+import type { Card } from '@/lib/types'
 
 export interface FeaturedDeck {
   id: string
@@ -12,29 +12,29 @@ export interface FeaturedDeck {
   combos: { name: string; description: string }[]
 }
 
-// Ironclad
-import { ironFortress } from './ironclad/iron-fortress'
 import { corruptionEngine } from './ironclad/corruption-engine'
 import { demonsWrath } from './ironclad/demons-wrath'
+// Ironclad
+import { ironFortress } from './ironclad/iron-fortress'
 
+import { shadowDancer } from './silent/shadow-dancer'
+import { thousandCuts } from './silent/thousand-cuts'
 // Silent
 import { toxicTempest } from './silent/toxic-tempest'
-import { thousandCuts } from './silent/thousand-cuts'
-import { shadowDancer } from './silent/shadow-dancer'
 
 // Defect
 import { absoluteZero } from './defect/absolute-zero'
-import { lightningStorm } from './defect/lightning-storm'
 import { clawMachine } from './defect/claw-machine'
+import { lightningStorm } from './defect/lightning-storm'
 
 // Necrobinder
 import { doomsayer } from './necrobinder/doomsayer'
 import { ostysFury } from './necrobinder/ostys-fury'
 import { spectralTide } from './necrobinder/spectral-tide'
 
+import { celestialEmperor } from './regent/celestial-emperor'
 // Regent
 import { sovereignBladeMaster } from './regent/sovereign-blade-master'
-import { celestialEmperor } from './regent/celestial-emperor'
 import { starfall } from './regent/starfall'
 
 export const FEATURED_DECKS: FeaturedDeck[] = [
@@ -70,7 +70,10 @@ export function resolveDeckCards(
       const card = cardMap.get(`${deck.character}:${entry.title}`) ?? cardMap.get(entry.title)
       return card ? { card, count: entry.count, priority: entry.priority ?? 'high' } : null
     })
-    .filter((e): e is { card: Card; count: number; priority: 'core' | 'high' | 'situational' } => e !== null)
+    .filter(
+      (e): e is { card: Card; count: number; priority: 'core' | 'high' | 'situational' } =>
+        e !== null,
+    )
 }
 
 export function resolveStarterCards(

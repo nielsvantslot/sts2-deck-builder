@@ -1,3 +1,7 @@
+import lzString from 'lz-string'
+
+const { decompressFromEncodedURIComponent } = lzString
+
 function escapeHtmlAttr(value) {
   return String(value)
     .replaceAll('&', '&amp;')
@@ -13,98 +17,76 @@ function getOrigin(req) {
   return `${proto}://${host}`
 }
 
-
-
-import lzString from 'lz-string'
-const { decompressFromEncodedURIComponent } = lzString
-
-
-export default function handler(req, res) {
-  let errorTitle = null
-  try {
-    const character = typeof req.query.character === 'string' ? req.query.character : ''
-    let n = typeof req.query.n === 'string' ? req.query.n.trim() : ''
-
-    // If n is missing, try to extract name from compressed deck code (d param)
-    if (!n && typeof req.query.d === 'string' && req.query.d.length > 0) {
-      try {
-        const json = decompressFromEncodedURIComponent(req.query.d)
-        if (json) {
-          const parsed = JSON.parse(json)
-          if (typeof parsed === 'object' && parsed !== null && 'name' in parsed && typeof parsed.name === 'string') {
-            n = parsed.name.trim()
-          }
-        }
-      } catch (err) {
-        errorTitle = 'Invalid or corrupt deck code'
-      }
-    }
-
-    let title = n || `Custom ${character || 'deck'}`
-    let description = 'Shared deck for Slay the Spire 2 deck builder.'
-    if (errorTitle) {
-      title = errorTitle
-      description = 'There was a problem decoding this deck.'
-    }
-
-    const origin = getOrigin(req)
-    const shareUrl = new URL(`${origin}/share/${encodeURIComponent(character || '')}`)
-    for (const [k, v] of Object.entries(req.query)) {
-      if (typeof v === 'string') shareUrl.searchParams.set(k, v)
-    }
-
-    const imageUrl = `${origin}/favicon.svg`
-
-    const html = `<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>${escapeHtmlAttr(title)}</title>
-    <meta name="description" content="${escapeHtmlAttr(description)}" />
-
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="${escapeHtmlAttr(title)}" />
-    <meta property="og:description" content="${escapeHtmlAttr(description)}" />
-    <meta property="og:url" content="${escapeHtmlAttr(shareUrl.toString())}" />
-    <meta property="og:image" content="${escapeHtmlAttr(imageUrl)}" />
-
-    <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="${escapeHtmlAttr(title)}" />
-    <meta name="twitter:description" content="${escapeHtmlAttr(description)}" />
-    <meta name="twitter:image" content="${escapeHtmlAttr(imageUrl)}" />
-  </head>
-  <body></body>
-</html>`
-
-    res.setHeader('Content-Type', 'text/html; charset=utf-8')
-    res.setHeader('Cache-Control', 'public, s-maxage=86400, stale-while-revalidate=604800')
-    res.status(200).send(html)
-  } catch (err) {
-    // Always return valid HTML with Open Graph tags, even on error
-    const fallbackTitle = 'Deck unavailable'
-    const fallbackDescription = 'There was an error generating this deck embed.'
-    const fallbackHtml = `<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>${escapeHtmlAttr(fallbackTitle)}</title>
-    <meta name="description" content="${escapeHtmlAttr(fallbackDescription)}" />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="${escapeHtmlAttr(fallbackTitle)}" />
-    <meta property="og:description" content="${escapeHtmlAttr(fallbackDescription)}" />
-    <meta property="og:url" content="" />
-    <meta property="og:image" content="/favicon.svg" />
-    <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="${escapeHtmlAttr(fallbackTitle)}" />
-    <meta name="twitter:description" content="${escapeHtmlAttr(fallbackDescription)}" />
-    <meta name="twitter:image" content="/favicon.svg" />
-  </head>
-  <body></body>
-</html>`
-    res.setHeader('Content-Type', 'text/html; charset=utf-8')
-    res.status(200).send(fallbackHtml)
-  }
+/** Deck name from the compressed code. Throws if the code is corrupt. */
+function readDeckName(code) {
+  const parsed = JSON.parse(decompressFromEncodedURIComponent(code) || 'null')
+  if (!parsed) throw new Error('Empty deck code')
+  return typeof parsed.name === 'string' ? parsed.name.trim() : ''
 }
 
+function renderPage({ title, description, url, image }) {
+  const t = escapeHtmlAttr(title)
+  const d = escapeHtmlAttr(description)
+  const i = escapeHtmlAttr(image)
+  return `<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>${t}</title>
+    <meta name="description" content="${d}" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="${t}" />
+    <meta property="og:description" content="${d}" />
+    <meta property="og:url" content="${escapeHtmlAttr(url)}" />
+    <meta property="og:image" content="${i}" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="${t}" />
+    <meta name="twitter:description" content="${d}" />
+    <meta name="twitter:image" content="${i}" />
+  </head>
+  <body></body>
+</html>`
+}
+
+/** Link previews for shared decks. middleware.ts sends chat and social bots here. */
+export default function handler(req, res) {
+  const query = req.query ?? {}
+  const text = (key) => (typeof query[key] === 'string' ? query[key].trim() : '')
+
+  const character = text('character')
+  const label = character ? character.charAt(0).toUpperCase() + character.slice(1) : ''
+
+  let title = text('n')
+  let description = 'Shared deck for Slay the Spire 2 deck builder.'
+  if (!title && text('d')) {
+    try {
+      title = readDeckName(query.d)
+    } catch {
+      title = 'Invalid or corrupt deck code'
+      description = 'There was a problem decoding this deck.'
+    }
+  }
+  title ||= label ? `Custom ${label} deck` : 'Custom deck'
+
+  const origin = getOrigin(req)
+  const params = new URLSearchParams()
+  for (const [k, v] of Object.entries(query)) {
+    if (k !== 'character' && typeof v === 'string') params.set(k, v)
+  }
+
+  res.setHeader('Content-Type', 'text/html; charset=utf-8')
+  res.setHeader('Cache-Control', 'public, s-maxage=86400, stale-while-revalidate=604800')
+  res.status(200).send(
+    renderPage({
+      title,
+      description,
+      url: `${origin}/share/${encodeURIComponent(character)}?${params}`,
+      image: `${origin}/og-image.png`,
+    }),
+  )
+}

@@ -1,7 +1,8 @@
 <script setup lang="ts">
-import { ref, computed } from 'vue'
-import type { Card } from '@/lib/types'
+import DeckEffects from '@/components/DeckEffects.vue'
 import type { DeckEntry } from '@/composables/useDeck'
+import type { Card } from '@/lib/types'
+import { computed, ref } from 'vue'
 
 const props = defineProps<{
   entries: DeckEntry[]
@@ -32,19 +33,20 @@ function confirmClear() {
     emit('clear')
   } else {
     confirmingClear.value = true
-    clearTimer = setTimeout(() => { confirmingClear.value = false }, 2000)
+    clearTimer = setTimeout(() => {
+      confirmingClear.value = false
+    }, 2000)
   }
 }
 
 const costDistribution = computed(() => {
-  const entries: [string, number][] = []
-  for (let i = 0; i <= 6; i++) {
-    entries.push([String(i), props.stats.costs[String(i)] || 0])
+  // 0-5 always show; the few cards above that share a "6+" column.
+  const columns = new Map(['0', '1', '2', '3', '4', '5', '6+'].map((c) => [c, 0]))
+  for (const [cost, count] of Object.entries(props.stats.costs)) {
+    const column = Number(cost) >= 6 ? '6+' : cost
+    columns.set(column, (columns.get(column) ?? 0) + count)
   }
-  if (props.stats.costs['X']) {
-    entries.push(['X', props.stats.costs['X']])
-  }
-  return entries
+  return [...columns]
 })
 
 const maxCostCount = computed(() => Math.max(...costDistribution.value.map(([, c]) => c), 1))
@@ -120,6 +122,12 @@ const maxCostCount = computed(() => Math.max(...costDistribution.value.map(([, c
       </div>
     </div>
 
+    <!-- ===== EFFECTS ===== -->
+    <div v-if="deckSize" class="side-card">
+      <h3 class="side-label">Effects</h3>
+      <DeckEffects :entries="entries" />
+    </div>
+
     <!-- ===== CARD LIST ===== -->
     <div class="side-card side-card--entries">
       <h3 v-if="deckSize" class="side-label">Cards</h3>
@@ -134,7 +142,7 @@ const maxCostCount = computed(() => Math.max(...costDistribution.value.map(([, c
           <span class="entry-pip"></span>
           <span class="entry-qty">{{ entry.count }}x</span>
           <span class="entry-name">{{ entry.card.title }}</span>
-          <span class="entry-cost">{{ entry.card.energyCost }}</span>
+          <span class="entry-cost">{{ entry.card.energyCost }}<template v-if="entry.card.starCost"> +{{ entry.card.starCost }}&#9733;</template></span>
           <div class="entry-btns">
             <button @click="emit('add', entry.card)" title="Add one" aria-label="Add one">+</button>
             <button @click="emit('remove', entry.card)" title="Remove one" aria-label="Remove one">&minus;</button>

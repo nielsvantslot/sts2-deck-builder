@@ -1,20 +1,18 @@
 <script setup lang="ts">
-import { computed } from 'vue'
-import { CHARACTER_MAP } from '@/lib/constants'
-import { FEATURED_DECKS } from '@/data/decks'
-import { STARTER_DECKS } from '@/lib/starter-decks'
-import type { Card } from '@/lib/types'
-import allCards from '@/data/cards.json'
 import CardImage from '@/components/CardImage.vue'
 import CharacterIcon from '@/components/CharacterIcon.vue'
+import allCards from '@/data/cards.json'
+import { FEATURED_DECKS } from '@/data/decks'
+import { CHARACTER_MAP } from '@/lib/constants'
+import { STARTER_DECKS } from '@/lib/starter-decks'
+import type { Card } from '@/lib/types'
+import { computed } from 'vue'
 
 const props = defineProps<{ characterId: string }>()
 
 const char = computed(() => CHARACTER_MAP[props.characterId] ?? null)
 
-const decks = computed(() =>
-  FEATURED_DECKS.filter((d) => d.characterId === props.characterId),
-)
+const decks = computed(() => FEATURED_DECKS.filter((d) => d.characterId === props.characterId))
 
 const starter = computed(() => STARTER_DECKS[props.characterId] ?? null)
 

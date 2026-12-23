@@ -1,12 +1,12 @@
 <script setup lang="ts">
-import { computed } from 'vue'
-import { useRoute, useRouter } from 'vue-router'
+import CardImage from '@/components/CardImage.vue'
+import CharacterIcon from '@/components/CharacterIcon.vue'
+import DeckEffects from '@/components/DeckEffects.vue'
+import { compareCost, resolveEntries } from '@/lib/card-lookup'
 import { CHARACTER_MAP } from '@/lib/constants'
 import { decodeDeck } from '@/lib/deck-code'
-import type { Card } from '@/lib/types'
-import allCards from '@/data/cards.json'
-import CharacterIcon from '@/components/CharacterIcon.vue'
-import CardImage from '@/components/CardImage.vue'
+import { computed } from 'vue'
+import { useRoute, useRouter } from 'vue-router'
 
 const props = defineProps<{ character: string }>()
 const route = useRoute()
@@ -21,7 +21,7 @@ const decodedDeck = computed(() => {
   return decodeDeck(code)
 })
 const deckName = computed(() => {
-  if (decodedDeck.value && decodedDeck.value.name) return decodedDeck.value.name.trim()
+  if (decodedDeck.value?.name) return decodedDeck.value.name.trim()
   return ''
 })
 const heroTitle = computed(() => {
@@ -29,22 +29,9 @@ const heroTitle = computed(() => {
   return `Custom ${charInfo.value?.name ?? 'character'} deck`
 })
 
-function buildCardMap(): Map<string, Card> {
-  const map = new Map<string, Card>()
-  for (const c of allCards as Card[]) map.set(c.title, c)
-  return map
-}
-
-const resolvedCards = computed(() => {
-  if (!decodedDeck.value) return [] as { card: Card; count: number }[]
-  const cardMap = buildCardMap()
-  return decodedDeck.value.entries
-    .map(({ title, count }) => {
-      const card = cardMap.get(title)
-      return card ? { card, count } : null
-    })
-    .filter((e): e is { card: Card; count: number } => e !== null)
-})
+const resolved = computed(() => resolveEntries(decodedDeck.value?.entries ?? [], props.character))
+const resolvedCards = computed(() => resolved.value.cards)
+const missingCards = computed(() => resolved.value.missing)
 
 const groupedByType = computed(() => {
   const groups = [
@@ -75,28 +62,16 @@ const costDistribution = computed(() => {
   for (const { card, count } of resolvedCards.value) {
     costs[card.energyCost] = (costs[card.energyCost] || 0) + count
   }
-  return Object.entries(costs).sort(([a], [b]) => {
-    if (a === 'X') return 1
-    if (b === 'X') return -1
-    return Number(a) - Number(b)
-  })
+  return Object.entries(costs).sort(([a], [b]) => compareCost(a, b))
 })
 
 const maxCostCount = computed(() => Math.max(...costDistribution.value.map(([, c]) => c), 1))
 
 function goEdit() {
-  const code = deckCode.value
-  if (!code) return
-  // For legacy: if deckName is not in code, add n param for backwards compatibility
-  const decoded = decodedDeck.value
-  const query: Record<string, string> = { d: code, edit: '1' }
-  if (!decoded || !decoded.name) {
-    if (deckName.value) query.n = deckName.value
-  }
   router.push({
     name: 'deck-builder',
     params: { character: props.character },
-    query,
+    query: { d: deckCode.value, edit: '1' },
   })
 }
 </script>
@@ -135,6 +110,9 @@ function goEdit() {
             <span class="cs-count">{{ totalCards }} cards</span>
           </div>
           <p class="cs-hint">Use Edit deck to open this list in the builder.</p>
+          <p v-if="missingCards.length" class="cs-hint">
+            No longer in the game, so left out: {{ missingCards.join(', ') }}.
+          </p>
 
           <div v-for="group in groupedByType" :key="group.key" class="prio-group">
             <div class="prio-bar" :class="`prio-${group.key.toLowerCase()}`">
@@ -170,6 +148,11 @@ function goEdit() {
               <span class="curve-lbl">{{ cost }}</span>
             </div>
           </div>
+        </div>
+
+        <div class="side-card" v-reveal>
+          <h3 class="side-label">Effects</h3>
+          <DeckEffects :entries="resolvedCards" />
         </div>
 
         <div class="side-card" v-reveal>

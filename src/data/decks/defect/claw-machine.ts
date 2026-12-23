@@ -6,7 +6,7 @@ export const clawMachine: FeaturedDeck = {
   character: 'Defect',
   characterId: 'defect',
   strategy:
-    'Abuse 0-cost cards and Claw\'s permanent scaling. Every time any Claw is played, ALL Claws gain +2 damage permanently. Feral (2 energy Power) returns the first 0-cost Attack to your hand each turn — guaranteed Claw recycling. All for One (2 energy) deals 10 damage AND pulls every 0-cost card from discard back to hand for another burst. Fill the deck with efficient 0-cost cards: FTL (draw 1), Beam Cell (1 Vulnerable), Go for the Eyes (3 Weak), TURBO (+1 energy), Overclock (draw 2). Play 5+ cards per turn for free, then spend 2-3 energy on All for One or other payoffs. Echo Form doubles All for One for a complete hand refill. By mid-combat each Claw hits for 15+ and the machine runs itself.',
+    "Abuse 0-cost cards and Claw's permanent scaling. Every time any Claw is played, ALL Claws gain +2 damage permanently. Feral (2 energy Power) returns the first 0-cost Attack to your hand each turn — guaranteed Claw recycling. All for One (2 energy) deals 10 damage AND pulls every 0-cost card from discard back to hand for another burst. Fill the deck with efficient 0-cost cards: FTL (draw 1), Beam Cell (1 Vulnerable), Go for the Eyes (1 Weak if the enemy intends to attack), TURBO (+1 energy), Overclock (draw 2). Play 5+ cards per turn for free, then spend 2-3 energy on All for One or other payoffs. Echo Form plays your first card each turn twice, so open with a Claw or All for One. By mid-combat each Claw hits for 15+ and the machine runs itself.",
   pickups: [
     // Core: The scaling engine and hand-refill loop
     { title: 'Claw', count: 3, priority: 'core' },
@@ -27,7 +27,11 @@ export const clawMachine: FeaturedDeck = {
     { title: 'Momentum Strike', count: 1, priority: 'situational' },
   ],
   removals: [
-    { title: 'Defend', reason: 'The deck is all-in on 0-cost offense. Consider removing 1 if you need room for more Claws.' },
+    {
+      title: 'Defend',
+      reason:
+        'The deck is all-in on 0-cost offense. Consider removing 1 if you need room for more Claws.',
+    },
   ],
   combos: [
     {
@@ -38,17 +42,17 @@ export const clawMachine: FeaturedDeck = {
     {
       name: 'All for One Reset',
       description:
-        'All for One (2 energy): deal 10 damage, pull ALL 0-cost cards from discard to hand. With 6-8 zero-cost cards, your hand instantly refills. Play them all, then you\'re set up for next turn\'s cycle. The entire deck loops.',
+        "All for One (2 energy): deal 10 damage, pull ALL 0-cost cards from discard to hand. With 6-8 zero-cost cards, your hand instantly refills. Play them all, then you're set up for next turn's cycle. The entire deck loops.",
     },
     {
       name: 'Feral Infinite Loop',
       description:
-        'Feral: first 0-cost Attack played each turn returns to your hand. Play Claw (0), it returns, play again, it stays in discard. That\'s 2 Claw plays (+4 permanent damage) for 0 energy every turn. Guaranteed scaling.',
+        "Feral: first 0-cost Attack played each turn returns to your hand. Play Claw (0), it returns, play again, it stays in discard. That's 2 Claw plays (+4 permanent damage) for 0 energy every turn. Guaranteed scaling.",
     },
     {
       name: 'Echo Form + All for One',
       description:
-        'Echo Form doubles All for One: pull 0-cost cards back twice. Play all 0-cost cards, All for One pulls them back, play again. You can play 10+ cards in a single turn. Claw damage skyrockets.',
+        'Echo Form plays the first card of each turn twice. Open with All for One: 20 damage, and every 0-cost card from your discard pile is back in hand with 1 energy left. Or open with Claw for an extra +2 on every Claw.',
     },
   ],
 }

@@ -1,10 +1,22 @@
 <script setup lang="ts">
-import { computed } from 'vue'
+import { useCardTooltip } from '@/composables/useCardTooltip'
 import type { Card } from '@/lib/types'
+import { computed } from 'vue'
 
 const props = defineProps<{
   card: Card
 }>()
+
+const tooltip = useCardTooltip()
+
+function onEnter(e: PointerEvent) {
+  tooltip.show(props.card, e.currentTarget as HTMLElement)
+}
+
+function onLeave(e: PointerEvent) {
+  // Lifting a finger also counts as leaving. On touch, keep it open until the next tap or scroll.
+  if (e.pointerType !== 'touch') tooltip.hide()
+}
 
 const characterSlug = computed(() => props.card.character.toLowerCase())
 
@@ -38,6 +50,8 @@ const raritySlug = computed(() => {
     :data-color="characterSlug"
     :data-rarity="raritySlug"
     :data-type="typeSlug"
+    @pointerenter="onEnter"
+    @pointerleave="onLeave"
   >
     <div class="texture-container">
       <img
@@ -133,6 +147,37 @@ const raritySlug = computed(() => {
       </text>
     </svg>
 
+    <svg
+      v-if="card.starCost"
+      class="star-cost"
+      viewBox="0 0 100 100"
+      role="img"
+      :aria-label="`Star cost: ${card.starCost}`"
+    >
+      <path
+        d="M50 4l14 29 32 5-23 23 5 33-28-15-28 15 5-33L4 38l32-5z"
+        fill="#f5c542"
+        stroke="#6b3f05"
+        stroke-width="5"
+        stroke-linejoin="round"
+      />
+      <text
+        x="50"
+        y="70"
+        text-anchor="middle"
+        fill="var(--sts-card-fg)"
+        stroke="#6b3f05"
+        stroke-width="12"
+        stroke-linejoin="round"
+        paint-order="stroke"
+        font-size="50"
+        font-family="Kreon, sans-serif"
+        font-weight="700"
+      >
+        {{ card.starCost }}
+      </text>
+    </svg>
+
     <svg class="card-text" viewBox="0 0 165 115" xmlns="http://www.w3.org/2000/svg">
       <foreignObject x="0" y="0" width="165" height="115">
         <div class="text-container" xmlns="http://www.w3.org/1999/xhtml">
@@ -207,6 +252,13 @@ const raritySlug = computed(() => {
   position: absolute;
   top: 5.5%;
   left: 9%;
+}
+
+.star-cost {
+  width: 17%;
+  position: absolute;
+  top: 15%;
+  left: 5.5%;
 }
 
 .border-label-text {
@@ -305,4 +357,12 @@ const raritySlug = computed(() => {
 }
 
 [data-rarity="rare"] { --stroke-color: #6c4b04; }
+
+[data-rarity="ancient"] .border-img,
+[data-rarity="ancient"] .border-label,
+[data-rarity="ancient"] .banner {
+  filter: hue-rotate(95deg) saturate(0.9);
+}
+
+[data-rarity="ancient"] { --stroke-color: #4b2a6b; }
 </style>

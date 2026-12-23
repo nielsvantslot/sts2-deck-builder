@@ -1,123 +1,40 @@
-import { writeFileSync, mkdirSync } from 'node:fs'
+import { writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { z } from 'zod'
+import type { Card, CreatedCard, DataMeta } from '../src/lib/types'
+import { RawCardSchema, normalizeCard, normalizeCreatedCard } from './normalize-card'
 
-const SOURCES = {
-  cards: 'https://raw.githubusercontent.com/cjodo/sts2/main/cards.json',
-  relics: 'https://raw.githubusercontent.com/cjodo/sts2/main/relics.json',
-  potions: 'https://raw.githubusercontent.com/cjodo/sts2/main/potions.json',
-}
-
-const RawCardSchema = z.object({
-  URL: z.string().optional().default(''),
-  Title: z.string(),
-  Description: z.string(),
-  Character: z.string(),
-  Type: z.string(),
-  EnergyCost: z.string(),
-  Rarity: z.string(),
-  Img: z.string().optional().default(''),
-})
-
-const RawRelicSchema = z.object({
-  Name: z.string(),
-  Description: z.string(),
-  Rarity: z.string(),
-  Character: z.string().optional().default(''),
-  Img: z.string().optional().default(''),
-})
-
-const RawPotionSchema = z.object({
-  Name: z.string(),
-  Description: z.string(),
-  Character: z.string().optional().default(''),
-  Rarity: z.string(),
-  Img: z.string().optional().default(''),
-})
-
-function normalizeRarity(rarity: string): string {
-  if (!rarity || rarity.trim() === '') return 'Starter'
-  return rarity
-}
-
-function normalizeCard(raw: z.infer<typeof RawCardSchema>) {
-  return {
-    title: raw.Title.trim(),
-    description: raw.Description.trim(),
-    character: raw.Character.trim(),
-    type: raw.Type.trim(),
-    energyCost: raw.EnergyCost.trim(),
-    rarity: normalizeRarity(raw.Rarity),
-  }
-}
-
-function normalizeRelic(raw: z.infer<typeof RawRelicSchema>) {
-  return {
-    name: raw.Name.trim(),
-    description: raw.Description.trim(),
-    rarity: raw.Rarity.trim(),
-    character: raw.Character?.trim() || undefined,
-  }
-}
-
-function normalizePotion(raw: z.infer<typeof RawPotionSchema>) {
-  return {
-    name: raw.Name.trim(),
-    description: raw.Description.trim(),
-    character: raw.Character?.trim() || undefined,
-    rarity: raw.Rarity.trim(),
-  }
-}
-
-async function fetchJson(url: string): Promise<unknown> {
-  console.log(`Fetching ${url}...`)
-  const res = await fetch(url)
-  if (!res.ok) throw new Error(`Failed to fetch ${url}: ${res.status}`)
-  return res.json()
-}
+const SOURCE = 'https://spire-codex.com/api/cards'
 
 async function main() {
-  const outDir = resolve(import.meta.dirname, '..', 'src', 'data')
-  mkdirSync(outDir, { recursive: true })
+  console.log(`Fetching ${SOURCE}...`)
+  const res = await fetch(SOURCE)
+  if (!res.ok) throw new Error(`Failed to fetch ${SOURCE}: ${res.status}`)
 
-  // Fetch all data
-  const [rawCards, rawRelics, rawPotions] = await Promise.all([
-    fetchJson(SOURCES.cards),
-    fetchJson(SOURCES.relics),
-    fetchJson(SOURCES.potions),
-  ])
+  const raw = z.array(RawCardSchema).parse(await res.json())
+  const created = raw
+    .map(normalizeCreatedCard)
+    .filter((c): c is CreatedCard => c !== null)
+    .sort((a, b) => a.title.localeCompare(b.title))
+  const cards = raw
+    .map(normalizeCard)
+    .filter((c): c is Card => c !== null)
+    .sort((a, b) => a.character.localeCompare(b.character) || a.title.localeCompare(b.title))
 
-  // Validate & normalize cards
-  const cards = z.array(RawCardSchema).parse(rawCards).map(normalizeCard)
-  console.log(`✓ ${cards.length} cards validated`)
+  // Guard against an empty or truncated response replacing good data.
+  if (cards.length < 400) throw new Error(`Only ${cards.length} cards returned, refusing to write`)
 
-  // Validate & normalize relics
-  const relics = z.array(RawRelicSchema).parse(rawRelics).map(normalizeRelic)
-  console.log(`✓ ${relics.length} relics validated`)
-
-  // Validate & normalize potions
-  const potions = z.array(RawPotionSchema).parse(rawPotions).map(normalizePotion)
-  console.log(`✓ ${potions.length} potions validated`)
-
-  // Write output files
-  writeFileSync(resolve(outDir, 'cards.json'), JSON.stringify(cards, null, 2))
-  writeFileSync(resolve(outDir, 'relics.json'), JSON.stringify(relics, null, 2))
-  writeFileSync(resolve(outDir, 'potions.json'), JSON.stringify(potions, null, 2))
-
-  // Write metadata
-  const meta = {
+  const meta: DataMeta = {
     lastFetched: new Date().toISOString(),
-    sourceUrl: 'https://github.com/cjodo/sts2',
+    sourceUrl: SOURCE,
     cardCount: cards.length,
-    relicCount: relics.length,
-    potionCount: potions.length,
   }
-  writeFileSync(resolve(outDir, 'meta.json'), JSON.stringify(meta, null, 2))
 
-  console.log(`\nData written to src/data/`)
-  console.log(`  Cards:   ${cards.length}`)
-  console.log(`  Relics:  ${relics.length}`)
-  console.log(`  Potions: ${potions.length}`)
+  const outDir = resolve(import.meta.dirname, '..', 'src', 'data')
+  writeFileSync(resolve(outDir, 'cards.json'), `${JSON.stringify(cards, null, 2)}\n`)
+  writeFileSync(resolve(outDir, 'created-cards.json'), `${JSON.stringify(created, null, 2)}\n`)
+  writeFileSync(resolve(outDir, 'meta.json'), `${JSON.stringify(meta, null, 2)}\n`)
+  console.log(`${cards.length} cards written to src/data/`)
 }
 
 main().catch((err) => {

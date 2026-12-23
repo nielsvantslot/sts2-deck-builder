@@ -5,15 +5,20 @@ const search = defineModel<string>('search', { default: '' })
 const type = defineModel<string>('type', { default: '' })
 const rarity = defineModel<string>('rarity', { default: '' })
 const cost = defineModel<string>('cost', { default: '' })
+const effect = defineModel<string>('effect', { default: '' })
 const sort = defineModel<SortField>('sort', { default: 'name' })
+
+defineProps<{
+  costs: string[]
+  effects: { label: string; names: string[] }[]
+}>()
 
 defineEmits<{
   clear: []
 }>()
 
 const types = ['Attack', 'Skill', 'Power']
-const rarities = ['Starter', 'Common', 'Uncommon', 'Rare']
-const costs = ['0', '1', '2', '3', '4', '5', '6', 'X']
+const rarities = ['Starter', 'Common', 'Uncommon', 'Rare', 'Ancient']
 </script>
 
 <template>
@@ -47,6 +52,12 @@ const costs = ['0', '1', '2', '3', '4', '5', '6', 'X']
       <select v-model="cost" class="f-select" aria-label="Filter by cost">
         <option value="">All Costs</option>
         <option v-for="c in costs" :key="c" :value="c">{{ c }} Energy</option>
+      </select>
+      <select v-model="effect" class="f-select" aria-label="Filter by effect">
+        <option value="">All Effects</option>
+        <optgroup v-for="g in effects" :key="g.label" :label="g.label">
+          <option v-for="n in g.names" :key="n" :value="n">{{ n }}</option>
+        </optgroup>
       </select>
       <select v-model="sort" class="f-select" aria-label="Sort cards">
         <option value="name">Name</option>

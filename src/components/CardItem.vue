@@ -1,6 +1,7 @@
 <script setup lang="ts">
-import { ref } from 'vue'
+import { useCardTooltip } from '@/composables/useCardTooltip'
 import type { Card } from '@/lib/types'
+import { ref } from 'vue'
 import CardImage from './CardImage.vue'
 
 const props = defineProps<{
@@ -14,7 +15,12 @@ const emit = defineEmits<{
 }>()
 
 const cardRef = ref<HTMLElement | null>(null)
+const tooltip = useCardTooltip()
 const tiltStyle = ref('')
+
+function onFocus() {
+  if (cardRef.value) tooltip.show(props.card, cardRef.value)
+}
 
 function onPointerMove(e: PointerEvent) {
   const el = cardRef.value
@@ -38,6 +44,8 @@ function onPointerLeave() {
     :style="{ transform: tiltStyle }"
     @pointermove="onPointerMove"
     @pointerleave="onPointerLeave"
+    @focusin="onFocus"
+    @focusout="tooltip.hide"
   >
     <div class="card-visual">
       <CardImage :card="card" />

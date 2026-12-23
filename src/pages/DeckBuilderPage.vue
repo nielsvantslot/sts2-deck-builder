@@ -1,53 +1,63 @@
 <script setup lang="ts">
-import { onMounted, ref } from 'vue'
-import { useRoute, useRouter } from 'vue-router'
-import { CHARACTER_MAP } from '@/lib/constants'
-import { useCards } from '@/composables/useCards'
-import { useDeck } from '@/composables/useDeck'
-import { encodeDeck, decodeDeck } from '@/lib/deck-code'
-import type { Card } from '@/lib/types'
-import allCards from '@/data/cards.json'
-import CharacterIcon from '@/components/CharacterIcon.vue'
 import CardFilters from '@/components/CardFilters.vue'
 import CardList from '@/components/CardList.vue'
+import CharacterIcon from '@/components/CharacterIcon.vue'
 import DeckPanel from '@/components/DeckPanel.vue'
+import { useCards } from '@/composables/useCards'
+import { useDeck } from '@/composables/useDeck'
+import { resolveEntries } from '@/lib/card-lookup'
+import { CHARACTER_MAP } from '@/lib/constants'
+import { decodeDeck, encodeDeck } from '@/lib/deck-code'
+import { loadDraft, saveDraft } from '@/lib/deck-storage'
+import { ref, watch } from 'vue'
+import { useRoute, useRouter } from 'vue-router'
 
 const props = defineProps<{ character: string }>()
 const route = useRoute()
 const router = useRouter()
 
 const charInfo = CHARACTER_MAP[props.character]
-const { searchQuery, typeFilter, rarityFilter, costFilter, sortBy, characterCards, filteredCards, clearFilters } =
-  useCards(props.character)
-const { deckEntries, deckSize, stats, addCard, removeCard, clearDeck, getCount, loadDeck, exportDeck } = useDeck()
+const {
+  searchQuery,
+  typeFilter,
+  rarityFilter,
+  costFilter,
+  effectFilter,
+  sortBy,
+  characterCards,
+  filteredCards,
+  availableCosts,
+  effectOptions,
+  clearFilters,
+} = useCards(props.character)
+const {
+  deckEntries,
+  deckSize,
+  stats,
+  addCard,
+  removeCard,
+  clearDeck,
+  getCount,
+  loadDeck,
+  exportDeck,
+} = useDeck()
 
 const shareStatus = ref<'idle' | 'copied'>('idle')
 const deckName = ref('')
 
-function buildCardMap(): Map<string, Card> {
-  const map = new Map<string, Card>()
-  for (const c of allCards as Card[]) {
-    map.set(c.title, c)
-  }
-  return map
+// A deck in the URL wins over the locally saved draft.
+const linkedDeck = typeof route.query.d === 'string' ? decodeDeck(route.query.d) : null
+const initialDeck = linkedDeck ?? loadDraft(props.character)
+if (initialDeck) {
+  deckName.value = initialDeck.name ?? ''
+  loadDeck(resolveEntries(initialDeck.entries, props.character).cards)
 }
 
-onMounted(() => {
-  const code = route.query.d as string | undefined
-  if (!code) return
-  const decoded = decodeDeck(code)
-  if (!decoded) return
-  if (decoded.name) {
-    deckName.value = decoded.name
-  }
-  const cardMap = buildCardMap()
-  const resolved = decoded.entries
-    .map(({ title, count }) => {
-      const card = cardMap.get(title)
-      return card ? { card, count } : null
-    })
-    .filter((e): e is { card: Card; count: number } => e !== null)
-  if (resolved.length) loadDeck(resolved)
+watch([deckEntries, deckName], () => {
+  saveDraft(props.character, exportDeck(), deckName.value)
+  // Once edited, drop the linked deck from the URL so a refresh restores the draft instead.
+  if (route.query.d)
+    router.replace({ name: 'deck-builder', params: { character: props.character } })
 })
 
 async function shareDeck() {
@@ -64,7 +74,9 @@ async function shareDeck() {
   )
   await navigator.clipboard.writeText(url.toString())
   shareStatus.value = 'copied'
-  setTimeout(() => { shareStatus.value = 'idle' }, 2000)
+  setTimeout(() => {
+    shareStatus.value = 'idle'
+  }, 2000)
 }
 </script>
 
@@ -101,6 +113,9 @@ async function shareDeck() {
           v-model:rarity="rarityFilter"
           v-model:cost="costFilter"
           v-model:sort="sortBy"
+          v-model:effect="effectFilter"
+          :effects="effectOptions"
+          :costs="availableCosts"
           @clear="clearFilters"
         />
         <CardList

@@ -6,7 +6,7 @@ export const absoluteZero: FeaturedDeck = {
   character: 'Defect',
   characterId: 'defect',
   strategy:
-    'Build a Frost Orb wall boosted by Focus. Each Frost Orb generates Block equal to 2 + Focus at end of turn. Defragment (+1 Focus) and Biased Cognition (+4 Focus) are the key scaling Powers. With 5 Orb Slots (via Capacitor) and +5 Focus, that\'s 35 passive Block per turn before playing any cards. Glacier (2 energy, 6 Block + 2 Frost) and Coolheaded (1 energy, 1 Frost + draw 1) fill your Orb Slots efficiently. Loop triggers the rightmost Orb again at start of turn for bonus Block. Hailstorm adds 6 free AoE damage per turn while you sit behind an impenetrable wall. The deck wins slowly but is nearly unkillable once Focus + Frost are online.',
+    "Build a Frost Orb wall boosted by Focus. Each Frost Orb generates Block equal to 2 + Focus at end of turn. Defragment (+1 Focus) and Biased Cognition (+5 Focus, then -1 each turn) are the key scaling Powers. With 5 Orb Slots (via Capacitor) and +6 Focus, that's 40 passive Block per turn before playing any cards. Glacier (2 energy, 6 Block + 2 Frost) and Coolheaded (1 energy, 1 Frost + draw 1) fill your Orb Slots efficiently. Loop triggers the rightmost Orb again at start of turn for bonus Block. Hailstorm adds 6 free AoE damage per turn while you sit behind an impenetrable wall. The deck wins slowly but is nearly unkillable once Focus + Frost are online.",
   pickups: [
     // Core: Frost generation and Focus scaling
     { title: 'Glacier', count: 2, priority: 'core' },
@@ -25,13 +25,16 @@ export const absoluteZero: FeaturedDeck = {
     { title: 'Skim', count: 1, priority: 'situational' },
   ],
   removals: [
-    { title: 'Strike', reason: 'Frost Orbs and Hailstorm handle damage passively. Remove 1 if you have spare gold.' },
+    {
+      title: 'Strike',
+      reason: 'Frost Orbs and Hailstorm handle damage passively. Remove 1 if you have spare gold.',
+    },
   ],
   combos: [
     {
       name: 'Focus + Frost Wall',
       description:
-        'Defragment (+1 Focus) and Biased Cognition (+4 Focus) boost every Frost Orb\'s passive Block. With 4 Orbs at +5 Focus: each generates 7 Block = 28 passive Block every turn. Capacitor adds 2 more slots for 42 passive Block.',
+        "Defragment (+1 Focus) and Biased Cognition (+5 Focus) boost every Frost Orb's passive Block. With 3 Orbs at +6 Focus, each generates 8 Block = 24 passive Block. Capacitor adds 2 more slots for 40. Biased Cognition costs you 1 Focus each turn, so play it once your Orb Slots are full.",
     },
     {
       name: 'Loop + Rightmost Frost',
@@ -46,7 +49,7 @@ export const absoluteZero: FeaturedDeck = {
     {
       name: 'Hailstorm Passive AoE',
       description:
-        'Hailstorm: at end of turn, if you have Frost, deal 6 AoE damage. Completely free every turn once active. Combined with passive Frost Block, you\'re unkillable AND dealing 6 damage per turn without spending energy.',
+        "Hailstorm: at end of turn, if you have Frost, deal 6 AoE damage. Completely free every turn once active. Combined with passive Frost Block, you're unkillable AND dealing 6 damage per turn without spending energy.",
     },
   ],
 }

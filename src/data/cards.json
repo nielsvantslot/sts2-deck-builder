@@ -1,1407 +1,527 @@
 [
   {
-    "title": "Aggression",
-    "description": "At the start of your turn, put a random Attack from your Discard Pile into your Hand and Upgrade it.",
-    "character": "Ironclad",
-    "type": "Power",
+    "title": "Alchemize",
+    "description": "Procure a random potion. Exhaust.",
+    "character": "Colorless",
+    "type": "Skill",
     "energyCost": "1",
     "rarity": "Rare"
   },
   {
-    "title": "Anger",
-    "description": "Deal 6 damage. Add a copy of this card into your Discard Pile.",
-    "character": "Ironclad",
-    "type": "Attack",
-    "energyCost": "0",
-    "rarity": "Common"
-  },
-  {
-    "title": "Armaments",
-    "description": "Gain 5 Block. Upgrade a card in your Hand.",
-    "character": "Ironclad",
+    "title": "Anointed",
+    "description": "Put every Rare card from your Draw Pile into your Hand. Exhaust.",
+    "character": "Colorless",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Common"
+    "rarity": "Rare"
   },
   {
-    "title": "Ashen Strike",
-    "description": "Deal 6 damage. Deals 3 additional damage for each card in your Exhaust Pile.",
-    "character": "Ironclad",
-    "type": "Attack",
+    "title": "Automation",
+    "description": "Every 10 cards you draw, gain 1 Energy.",
+    "character": "Colorless",
+    "type": "Power",
     "energyCost": "1",
     "rarity": "Uncommon"
   },
   {
-    "title": "Barricade",
-    "description": "Block is not removed at the start of your turn.",
-    "character": "Ironclad",
+    "title": "Beacon of Hope",
+    "description": "Whenever you gain Block on your turn, other players gain half that much Block.",
+    "character": "Colorless",
+    "type": "Power",
+    "energyCost": "2",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Beat Down",
+    "description": "Play 3 random Attacks from your Discard Pile.",
+    "character": "Colorless",
+    "type": "Skill",
+    "energyCost": "3",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Believe in You",
+    "description": "Another player gains 2 Energy.",
+    "character": "Colorless",
+    "type": "Skill",
+    "energyCost": "0",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Bolas",
+    "description": "Deal 3 damage. At the start of your next turn, return this to your Hand.",
+    "character": "Colorless",
+    "type": "Attack",
+    "energyCost": "0",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Calamity",
+    "description": "Whenever you play an Attack, add a random Attack into your Hand.",
+    "character": "Colorless",
     "type": "Power",
     "energyCost": "3",
     "rarity": "Rare"
   },
   {
-    "title": "Bash",
-    "description": "Deal 8 damage. Apply 2 Vulnerable.",
-    "character": "Ironclad",
-    "type": "Attack",
-    "energyCost": "2",
-    "rarity": "Starter"
-  },
-  {
-    "title": "Battle Trance",
-    "description": "Draw 3 cards. You cannot draw additional cards this turn.",
-    "character": "Ironclad",
+    "title": "Catastrophe",
+    "description": "Play 2 random cards from your Draw Pile.",
+    "character": "Colorless",
     "type": "Skill",
-    "energyCost": "0",
+    "energyCost": "2",
     "rarity": "Uncommon"
   },
   {
-    "title": "Blood Wall",
-    "description": "Lose 2 HP. Gain 16 Block.",
-    "character": "Ironclad",
-    "type": "Skill",
-    "energyCost": "2",
-    "rarity": "Common"
-  },
-  {
-    "title": "Bloodletting",
-    "description": "Lose 3 HP. Gain .",
-    "character": "Ironclad",
-    "type": "Skill",
-    "energyCost": "0",
-    "rarity": "Common"
-  },
-  {
-    "title": "Bludgeon",
-    "description": "Deal 32 damage.",
-    "character": "Ironclad",
-    "type": "Attack",
-    "energyCost": "3",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Body Slam",
-    "description": "Deal damage equal to your Block.",
-    "character": "Ironclad",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Common"
-  },
-  {
-    "title": "Brand",
-    "description": "Lose 1 HP. Exhaust 1 card. Gain 1 Strength.",
-    "character": "Ironclad",
-    "type": "Skill",
-    "energyCost": "0",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Break",
-    "description": "Deal 20 damage. Apply 5 Vulnerable.",
-    "character": "Ironclad",
-    "type": "Attack",
-    "energyCost": "2",
-    "rarity": "Starter"
-  },
-  {
-    "title": "Breakthrough",
-    "description": "Lose 1 HP. Deal 9 damage to ALL enemies.",
-    "character": "Ironclad",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Common"
-  },
-  {
-    "title": "Bully",
-    "description": "Deal 4 damage. Deals 2 additional damage for each Vulnerable on the enemy.",
-    "character": "Ironclad",
-    "type": "Attack",
-    "energyCost": "0",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Burning Pact",
-    "description": "Exhaust 1 card. Draw 2 cards.",
-    "character": "Ironclad",
+    "title": "Coordinate",
+    "description": "Give another player 5 Strength this turn.",
+    "character": "Colorless",
     "type": "Skill",
     "energyCost": "1",
     "rarity": "Uncommon"
   },
   {
-    "title": "Cascade",
-    "description": "Play the top X cards of your Draw Pile.",
-    "character": "Ironclad",
+    "title": "Dark Shackles",
+    "description": "Enemy loses 9 Strength this turn. Exhaust.",
+    "character": "Colorless",
     "type": "Skill",
-    "energyCost": "X",
-    "rarity": "Rare"
+    "energyCost": "0",
+    "rarity": "Uncommon"
   },
   {
-    "title": "Cinder",
-    "description": "Deal 17 damage. Exhaust the top card of your Draw Pile.",
-    "character": "Ironclad",
+    "title": "Discovery",
+    "description": "Choose 1 of 3 random cards to add into your Hand. It's free to play this turn. Exhaust.",
+    "character": "Colorless",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Dramatic Entrance",
+    "description": "Innate. Deal 11 damage to ALL enemies. Exhaust.",
+    "character": "Colorless",
     "type": "Attack",
-    "energyCost": "2",
-    "rarity": "Common"
+    "energyCost": "0",
+    "rarity": "Uncommon"
   },
   {
-    "title": "Colossus",
-    "description": "Gain 5 Block. You receive 50% less damage from Vulnerable enemies this turn.",
-    "character": "Ironclad",
+    "title": "Entropy",
+    "description": "At the start of your turn, Transform 1 card in your Hand.",
+    "character": "Colorless",
+    "type": "Power",
+    "energyCost": "1",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Equilibrium",
+    "description": "Gain 13 Block. Retain your Hand this turn.",
+    "character": "Colorless",
     "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Conflagration",
-    "description": "Deal 8 damage to ALL enemies. Deals 2 additional damage for each other Attack you've played this turn.",
-    "character": "Ironclad",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Corruption",
-    "description": "Skills cost 0 . Whenever you play a Skill, Exhaust it.",
-    "character": "Ironclad",
-    "type": "Power",
-    "energyCost": "3",
-    "rarity": "Starter"
-  },
-  {
-    "title": "Crimson Mantle",
-    "description": "At the start of your turn, lose 1 HP and gain 8 Block.",
-    "character": "Ironclad",
-    "type": "Power",
-    "energyCost": "1",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Cruelty",
-    "description": "Vulnerable enemies take an additional 25% damage.",
-    "character": "Ironclad",
-    "type": "Power",
-    "energyCost": "1",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Dark Embrace",
-    "description": "Whenever a card is Exhausted, draw 1 card.",
-    "character": "Ironclad",
-    "type": "Power",
     "energyCost": "2",
-    "rarity": "Rare"
+    "rarity": "Uncommon"
   },
   {
-    "title": "Defend",
-    "description": "Gain 5 Block.",
-    "character": "Ironclad",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Starter"
-  },
-  {
-    "title": "Demon Form",
-    "description": "At the start of your turn, gain 2 Strength.",
-    "character": "Ironclad",
+    "title": "Eternal Armor",
+    "description": "Gain 9 Plating.",
+    "character": "Colorless",
     "type": "Power",
     "energyCost": "3",
     "rarity": "Rare"
   },
   {
-    "title": "Demonic Shield",
-    "description": "Lose 1 HP. Give another player Block equal to your Block.",
-    "character": "Ironclad",
+    "title": "Fasten",
+    "description": "Gain an additional 4 Block from Defend cards.",
+    "character": "Colorless",
+    "type": "Power",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Finesse",
+    "description": "Gain 4 Block. Draw 1 card.",
+    "character": "Colorless",
     "type": "Skill",
     "energyCost": "0",
     "rarity": "Uncommon"
   },
   {
-    "title": "Dismantle",
-    "description": "Deal 8 damage. If the enemy is Vulnerable, hits twice.",
-    "character": "Ironclad",
+    "title": "Fisticuffs",
+    "description": "Deal 7 damage. Gain Block equal to damage dealt.",
+    "character": "Colorless",
     "type": "Attack",
     "energyCost": "1",
     "rarity": "Uncommon"
   },
   {
-    "title": "Dominate",
-    "description": "Gain 1 Strength for each Vulnerable on the enemy.",
-    "character": "Ironclad",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Drum of Battle",
-    "description": "Draw 2 cards. At the start of your turn, Exhaust the top card of your Draw Pile.",
-    "character": "Ironclad",
-    "type": "Power",
+    "title": "Flash of Steel",
+    "description": "Deal 5 damage. Draw 1 card.",
+    "character": "Colorless",
+    "type": "Attack",
     "energyCost": "0",
     "rarity": "Uncommon"
   },
   {
-    "title": "Evil Eye",
-    "description": "Gain 8 Block. Gain another 8 Block if you have Exhausted a card this turn.",
-    "character": "Ironclad",
-    "type": "Skill",
+    "title": "Gang Up",
+    "description": "Deal 5 damage. Deals 5 additional damage for each time another player has attacked the enemy this turn.",
+    "character": "Colorless",
+    "type": "Attack",
     "energyCost": "1",
     "rarity": "Uncommon"
   },
   {
-    "title": "Expect a Fight",
-    "description": "Gain  for each Attack in your Hand.",
-    "character": "Ironclad",
-    "type": "Skill",
-    "energyCost": "2",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Feed",
-    "description": "Deal 10 damage. If Fatal, raise your Max HP by 3. Exhaust.",
-    "character": "Ironclad",
+    "title": "Gold Axe",
+    "description": "Deal damage equal to the number of cards played this combat.",
+    "character": "Colorless",
     "type": "Attack",
     "energyCost": "1",
     "rarity": "Rare"
   },
   {
-    "title": "Feel No Pain",
-    "description": "Whenever a card is Exhausted, gain 3 Block.",
-    "character": "Ironclad",
-    "type": "Power",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Fiend Fire",
-    "description": "Exhaust your Hand. Deal 7 damage for each card Exhausted. Exhaust.",
-    "character": "Ironclad",
+    "title": "Hand of Greed",
+    "description": "Deal 20 damage. If Fatal, gain 20 Gold.",
+    "character": "Colorless",
     "type": "Attack",
     "energyCost": "2",
     "rarity": "Rare"
   },
   {
-    "title": "Fight Me!",
-    "description": "Deal 5 damage twice. Gain 2 Strength. The enemy gains 1 Strength.",
-    "character": "Ironclad",
-    "type": "Attack",
-    "energyCost": "2",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Flame Barrier",
-    "description": "Gain 12 Block. Whenever you are attacked this turn, deal 4 damage back.",
-    "character": "Ironclad",
-    "type": "Skill",
-    "energyCost": "2",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Forgotten Ritual",
-    "description": "If you Exhausted a card this turn, gain  .",
-    "character": "Ironclad",
+    "title": "Hidden Gem",
+    "description": "A random card without Replay in your Draw Pile gains Replay 2.",
+    "character": "Colorless",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Grapple",
-    "description": "Deal 7 damage. Whenever you gain Block this turn, deal 5 damage to the enemy.",
-    "character": "Ironclad",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Havoc",
-    "description": "Play the top card of your Draw Pile and Exhaust it.",
-    "character": "Ironclad",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Common"
-  },
-  {
-    "title": "Headbutt",
-    "description": "Deal 9 damage. Put a card from your Discard Pile on top of your Draw Pile.",
-    "character": "Ironclad",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Common"
-  },
-  {
-    "title": "Hellraiser",
-    "description": "Whenever you draw a card containing “Strike”, it is played against a random enemy.",
-    "character": "Ironclad",
-    "type": "Power",
-    "energyCost": "2",
     "rarity": "Rare"
   },
   {
-    "title": "Hemokinesis",
-    "description": "Lose 2 HP. Deal 14 damage.",
-    "character": "Ironclad",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Howl from Beyond",
-    "description": "Deal 16 damage to ALL enemies. At the start of your turn, plays from the Exhaust Pile.",
-    "character": "Ironclad",
-    "type": "Attack",
-    "energyCost": "3",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Impervious",
-    "description": "Gain 30 Block. Exhaust.",
-    "character": "Ironclad",
-    "type": "Skill",
-    "energyCost": "2",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Infernal Blade",
-    "description": "Add a random Attack into your Hand. It's free to play this turn. Exhaust.",
-    "character": "Ironclad",
+    "title": "Huddle Up",
+    "description": "ALL players draw 2 cards. Exhaust.",
+    "character": "Colorless",
     "type": "Skill",
     "energyCost": "1",
     "rarity": "Uncommon"
   },
   {
-    "title": "Inferno",
-    "description": "At the start of your turn, lose 1 HP. Whenever you lose HP on your turn, deal 6 damage to ALL enemies.",
-    "character": "Ironclad",
-    "type": "Power",
+    "title": "Impatience",
+    "description": "If you have no Attacks in your Hand, draw 2 cards.",
+    "character": "Colorless",
+    "type": "Skill",
+    "energyCost": "0",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Intercept",
+    "description": "Gain 9 Block. Redirect all incoming attacks that would be dealt to another player this turn to you.",
+    "character": "Colorless",
+    "type": "Skill",
     "energyCost": "1",
     "rarity": "Uncommon"
   },
   {
-    "title": "Inflame",
-    "description": "Gain 2 Strength.",
-    "character": "Ironclad",
-    "type": "Power",
-    "energyCost": "1",
+    "title": "Jack of All Trades",
+    "description": "Add 1 random Colorless card into your Hand. Exhaust.",
+    "character": "Colorless",
+    "type": "Skill",
+    "energyCost": "0",
     "rarity": "Uncommon"
   },
   {
-    "title": "Iron Wave",
-    "description": "Gain 5 Block. Deal 5 damage.",
-    "character": "Ironclad",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Common"
-  },
-  {
-    "title": "Juggernaut",
-    "description": "Whenever you gain Block, deal 5 damage to a random enemy.",
-    "character": "Ironclad",
-    "type": "Power",
-    "energyCost": "2",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Juggling",
-    "description": "Add a copy of the third Attack you play each turn into your Hand.",
-    "character": "Ironclad",
-    "type": "Power",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Mangle",
-    "description": "Deal 15 damage. Enemy loses 10 Strength this turn.",
-    "character": "Ironclad",
+    "title": "Jackpot",
+    "description": "Deal 25 damage. Add 3 random 0 Energy cards into your Hand.",
+    "character": "Colorless",
     "type": "Attack",
     "energyCost": "3",
     "rarity": "Rare"
   },
   {
-    "title": "Molten Fist",
-    "description": "Deal 10 damage. Double the enemy's Vulnerable. Exhaust.",
-    "character": "Ironclad",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Common"
-  },
-  {
-    "title": "Offering",
-    "description": "Lose 6 HP. Gain . Draw 3 cards. Exhaust.",
-    "character": "Ironclad",
-    "type": "Skill",
-    "energyCost": "0",
-    "rarity": "Rare"
-  },
-  {
-    "title": "One-Two Punch",
-    "description": "This turn, your next Attack is  played an extra time.",
-    "character": "Ironclad",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Pact's End",
-    "description": "Can only be played if you have 3 or more cards in your Exhaust Pile. Deal 17 damage to ALL enemies.",
-    "character": "Ironclad",
-    "type": "Attack",
-    "energyCost": "0",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Perfected Strike",
-    "description": "Deal 6 damage. Deals 2 additional damage for ALL your cards containing “Strike”.",
-    "character": "Ironclad",
-    "type": "Attack",
-    "energyCost": "2",
-    "rarity": "Common"
-  },
-  {
-    "title": "Pillage",
-    "description": "Deal 6 damage. Draw cards until you draw a non-Attack card.",
-    "character": "Ironclad",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Pommel Strike",
-    "description": "Deal 9 damage. Draw 1 card.",
-    "character": "Ironclad",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Common"
-  },
-  {
-    "title": "Primal Force",
-    "description": "Transform all Attacks in your Hand into Giant Rock.",
-    "character": "Ironclad",
-    "type": "Skill",
-    "energyCost": "0",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Pyre",
-    "description": "Gain  at the start of each turn.",
-    "character": "Ironclad",
-    "type": "Power",
-    "energyCost": "2",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Rage",
-    "description": "Whenever you play an Attack this turn, gain 3 Block.",
-    "character": "Ironclad",
-    "type": "Skill",
-    "energyCost": "0",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Rampage",
-    "description": "Deal 9 damage. Increase this card's damage by 5 this combat.",
-    "character": "Ironclad",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Rupture",
-    "description": "Whenever you lose HP on your turn, gain 1 Strength.",
-    "character": "Ironclad",
-    "type": "Power",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Second Wind",
-    "description": "Exhaust all non-Attack cards in your Hand. Gain 5 Block for each card Exhausted.",
-    "character": "Ironclad",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Setup Strike",
-    "description": "Deal 7 damage. Gain 2 Strength this turn.",
-    "character": "Ironclad",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Common"
-  },
-  {
-    "title": "Shrug It Off",
-    "description": "Gain 8 Block. Draw 1 card.",
-    "character": "Ironclad",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Common"
-  },
-  {
-    "title": "Spite",
-    "description": "Deal 6 damage. If you lost HP this turn, draw 1 card.",
-    "character": "Ironclad",
-    "type": "Attack",
-    "energyCost": "0",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Stampede",
-    "description": "At the end of your turn, 1 random Attack in your Hand is played against a random enemy.",
-    "character": "Ironclad",
-    "type": "Power",
-    "energyCost": "2",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Stoke",
-    "description": "Exhaust your Hand. Draw a card for each card Exhausted. Exhaust.",
-    "character": "Ironclad",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Stomp",
-    "description": "Deal 12 damage to ALL enemies. Costs 1 less  for each Attack played this turn.",
-    "character": "Ironclad",
+    "title": "Knockdown",
+    "description": "Deal 10 damage. The enemy takes double damage from other players this turn.",
+    "character": "Colorless",
     "type": "Attack",
     "energyCost": "3",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Stone Armor",
-    "description": "Gain 4 Plating.",
-    "character": "Ironclad",
-    "type": "Power",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Strike",
-    "description": "Deal 6 damage.",
-    "character": "Ironclad",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Starter"
-  },
-  {
-    "title": "Sword Boomerang",
-    "description": "Deal 3 damage to a random enemy 3 times.",
-    "character": "Ironclad",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Common"
-  },
-  {
-    "title": "Tank",
-    "description": "Take double damage from enemies. Allies take half damage from enemies.",
-    "character": "Ironclad",
-    "type": "Power",
-    "energyCost": "1",
     "rarity": "Rare"
   },
   {
-    "title": "Taunt",
-    "description": "Gain 7 Block. Apply 1 Vulnerable.",
-    "character": "Ironclad",
+    "title": "Lift",
+    "description": "Give another player 11 Block.",
+    "character": "Colorless",
     "type": "Skill",
     "energyCost": "1",
     "rarity": "Uncommon"
   },
   {
-    "title": "Tear Asunder",
-    "description": "Deal 5 damage. Hits an additional time for each time you lost HP this combat.",
-    "character": "Ironclad",
-    "type": "Attack",
-    "energyCost": "2",
+    "title": "Master of Strategy",
+    "description": "Draw 3 cards. Exhaust.",
+    "character": "Colorless",
+    "type": "Skill",
+    "energyCost": "0",
     "rarity": "Rare"
   },
   {
-    "title": "Thrash",
-    "description": "Deal 4 damage twice. Exhaust a random Attack in your Hand and add its damage to this card.",
-    "character": "Ironclad",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Thunderclap",
-    "description": "Deal 4 damage and apply 1 Vulnerable to ALL enemies.",
-    "character": "Ironclad",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Common"
-  },
-  {
-    "title": "Tremble",
-    "description": "Apply 2 Vulnerable.",
-    "character": "Ironclad",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Common"
-  },
-  {
-    "title": "True Grit",
-    "description": "Gain 7 Block. Exhaust 1 card .",
-    "character": "Ironclad",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Common"
-  },
-  {
-    "title": "Twin Strike",
-    "description": "Deal 5 damage twice.",
-    "character": "Ironclad",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Common"
-  },
-  {
-    "title": "Unmovable",
-    "description": "The first time you gain Block from a card each turn, double the amount gained.",
-    "character": "Ironclad",
+    "title": "Mayhem",
+    "description": "At the start of your turn, play the top card of your Draw Pile.",
+    "character": "Colorless",
     "type": "Power",
     "energyCost": "2",
     "rarity": "Rare"
   },
   {
-    "title": "Unrelenting",
-    "description": "Deal 12 damage. The next Attack you play costs 0 .",
-    "character": "Ironclad",
+    "title": "Mimic",
+    "description": "Gain Block equal to the Block on another player. Exhaust.",
+    "character": "Colorless",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Mind Blast",
+    "description": "Innate. Deal damage equal to the number of cards in your Draw Pile.",
+    "character": "Colorless",
     "type": "Attack",
-    "energyCost": "2",
+    "energyCost": "1",
     "rarity": "Uncommon"
   },
   {
-    "title": "Uppercut",
-    "description": "Deal 13 damage. Apply 1 Weak. Apply 1 Vulnerable.",
-    "character": "Ironclad",
+    "title": "Nostalgia",
+    "description": "The first Attack or Skill you play each turn is placed on top of your Draw Pile.",
+    "character": "Colorless",
+    "type": "Power",
+    "energyCost": "1",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Omnislice",
+    "description": "Deal 8 damage. Damage ALL other enemies equal to the damage dealt.",
+    "character": "Colorless",
     "type": "Attack",
-    "energyCost": "2",
+    "energyCost": "0",
     "rarity": "Uncommon"
   },
   {
-    "title": "Vicious",
-    "description": "Whenever you apply Vulnerable, draw 1 card.",
-    "character": "Ironclad",
+    "title": "Panache",
+    "description": "Every time you play 5 cards in a single turn, deal 10 damage to ALL enemies.",
+    "character": "Colorless",
+    "type": "Power",
+    "energyCost": "0",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Panic Button",
+    "description": "Gain 30 Block. You cannot gain Block from cards for 2 turns. Exhaust.",
+    "character": "Colorless",
+    "type": "Skill",
+    "energyCost": "0",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Prep Time",
+    "description": "At the start of your turn, gain 4 Vigor.",
+    "character": "Colorless",
     "type": "Power",
     "energyCost": "1",
     "rarity": "Uncommon"
   },
   {
-    "title": "Whirlwind",
-    "description": "Deal 5 damage to ALL enemies X times.",
-    "character": "Ironclad",
+    "title": "Production",
+    "description": "Gain 2 Energy. Exhaust.",
+    "character": "Colorless",
+    "type": "Skill",
+    "energyCost": "0",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Prolong",
+    "description": "Next turn, gain Block equal to your current Block. Exhaust.",
+    "character": "Colorless",
+    "type": "Skill",
+    "energyCost": "0",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Prowess",
+    "description": "Gain 1 Strength. Gain 1 Dexterity.",
+    "character": "Colorless",
+    "type": "Power",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Purity",
+    "description": "Retain. Exhaust up to 3 cards in your Hand. Exhaust.",
+    "character": "Colorless",
+    "type": "Skill",
+    "energyCost": "0",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Rally",
+    "description": "ALL players gain 12 Block.",
+    "character": "Colorless",
+    "type": "Skill",
+    "energyCost": "2",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Rend",
+    "description": "Deal 10 damage. Deals 5 additional damage for each unique debuff on the enemy.",
+    "character": "Colorless",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Restlessness",
+    "description": "Retain. If your Hand is empty, draw 2 cards and gain 2 Energy.",
+    "character": "Colorless",
+    "type": "Skill",
+    "energyCost": "0",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Rolling Boulder",
+    "description": "At the start of your turn, deal 5 damage to ALL enemies and increase this damage by 5.",
+    "character": "Colorless",
+    "type": "Power",
+    "energyCost": "3",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Salvo",
+    "description": "Deal 12 damage. Retain your Hand this turn.",
+    "character": "Colorless",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Scrawl",
+    "description": "Draw cards until your Hand is full. Exhaust.",
+    "character": "Colorless",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Secret Technique",
+    "description": "Put a Skill from your Draw Pile into your Hand. Exhaust.",
+    "character": "Colorless",
+    "type": "Skill",
+    "energyCost": "0",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Secret Weapon",
+    "description": "Put an Attack from your Draw Pile into your Hand. Exhaust.",
+    "character": "Colorless",
+    "type": "Skill",
+    "energyCost": "0",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Seeker Strike",
+    "description": "Deal 9 damage. Choose 1 of 3 cards in your Draw Pile to add into your Hand.",
+    "character": "Colorless",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Shockwave",
+    "description": "Apply 3 Weak and Vulnerable to ALL enemies. Exhaust.",
+    "character": "Colorless",
+    "type": "Skill",
+    "energyCost": "2",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Splash",
+    "description": "Choose 1 of 3 random Attacks from another character to add into your Hand. It's free to play this turn.",
+    "character": "Colorless",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Stratagem",
+    "description": "Whenever you shuffle your Draw Pile, choose a card from it to put into your Hand.",
+    "character": "Colorless",
+    "type": "Power",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Tag Team",
+    "description": "Deal 11 damage. The next Attack another player plays on the enemy is played an extra time.",
+    "character": "Colorless",
+    "type": "Attack",
+    "energyCost": "2",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "The Ball",
+    "description": "Deal 10 damage. Increase this card's damage by 10 this combat and give it to a random ally.",
+    "character": "Colorless",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "The Bomb",
+    "description": "At the end of 3 turns, deal 40 damage to ALL enemies.",
+    "character": "Colorless",
+    "type": "Skill",
+    "energyCost": "2",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "The Gambit",
+    "description": "Gain 50 Block. If you take unblocked attack damage this combat, die.",
+    "character": "Colorless",
+    "type": "Skill",
+    "energyCost": "0",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Thinking Ahead",
+    "description": "Draw 2 cards. Put 1 card from your Hand on top of your Draw Pile. Exhaust.",
+    "character": "Colorless",
+    "type": "Skill",
+    "energyCost": "0",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Thrumming Hatchet",
+    "description": "Deal 11 damage. At the start of your next turn, return this to your Hand.",
+    "character": "Colorless",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Ultimate Defend",
+    "description": "Gain 11 Block.",
+    "character": "Colorless",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Ultimate Strike",
+    "description": "Deal 14 damage.",
+    "character": "Colorless",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Volley",
+    "description": "Deal 10 damage to a random enemy X times.",
+    "character": "Colorless",
     "type": "Attack",
     "energyCost": "X",
     "rarity": "Uncommon"
-  },
-  {
-    "title": "Abrasive",
-    "description": "Sly. Gain 1 Dexterity. Gain 4 Thorns.",
-    "character": "Silent",
-    "type": "Power",
-    "energyCost": "3",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Accelerant",
-    "description": "Poison is triggered 1 additional time.",
-    "character": "Silent",
-    "type": "Power",
-    "energyCost": "1",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Accuracy",
-    "description": "Shivs deal 4 additional damage.",
-    "character": "Silent",
-    "type": "Power",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Acrobatics",
-    "description": "Draw 3 cards. Discard 1 card.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Common"
-  },
-  {
-    "title": "Adrenaline",
-    "description": "Gain . Draw 2 cards. Exhaust.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "0",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Afterimage",
-    "description": "Whenever you play a card, gain 1 Block.",
-    "character": "Silent",
-    "type": "Power",
-    "energyCost": "1",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Anticipate",
-    "description": "Gain 3 Dexterity this turn.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "0",
-    "rarity": "Common"
-  },
-  {
-    "title": "Assassinate",
-    "description": "Innate. Deal 10 damage. Apply 1 Vulnerable. Exhaust.",
-    "character": "Silent",
-    "type": "Attack",
-    "energyCost": "0",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Backflip",
-    "description": "Gain 5 Block. Draw 2 cards.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Common"
-  },
-  {
-    "title": "Backstab",
-    "description": "Innate. Deal 11 damage. Exhaust.",
-    "character": "Silent",
-    "type": "Attack",
-    "energyCost": "0",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Blade Dance",
-    "description": "Add 3 Shivs into your Hand. Exhaust.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Common"
-  },
-  {
-    "title": "Blade of Ink",
-    "description": "This turn, whenever you play an Attack, gain 2 Strength this turn.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Blur",
-    "description": "Gain 5 Block. Block is not removed at the start of your next turn.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Bouncing Flask",
-    "description": "Apply 3 Poison to a random enemy 3 times.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "2",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Bubble Bubble",
-    "description": "If the enemy has Poison, apply 9 Poison.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Bullet Time",
-    "description": "You cannot draw additional cards this turn. ALL cards in your Hand are free to play this turn.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "3",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Burst",
-    "description": "This turn, your next Skill is  played an extra time.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Calculated Gamble",
-    "description": "Discard your Hand, then draw that many cards. Exhaust.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "0",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Cloak and Dagger",
-    "description": "Gain 6 Block. Add 1 Shiv into your Hand.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Common"
-  },
-  {
-    "title": "Corrosive Wave",
-    "description": "Whenever you draw a card this turn, apply 3 Poison to ALL enemies.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Dagger Spray",
-    "description": "Deal 4 damage to ALL enemies twice.",
-    "character": "Silent",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Common"
-  },
-  {
-    "title": "Dagger Throw",
-    "description": "Deal 9 damage. Draw 1 card. Discard 1 card.",
-    "character": "Silent",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Common"
-  },
-  {
-    "title": "Dash",
-    "description": "Gain 10 Block. Deal 10 damage.",
-    "character": "Silent",
-    "type": "Attack",
-    "energyCost": "2",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Deadly Poison",
-    "description": "Apply 5 Poison.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Common"
-  },
-  {
-    "title": "Defend",
-    "description": "Gain 5 Block.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Starter"
-  },
-  {
-    "title": "Deflect",
-    "description": "Gain 4 Block.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "0",
-    "rarity": "Common"
-  },
-  {
-    "title": "Dodge and Roll",
-    "description": "Gain 4 Block. Next turn, gain 4 Block.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Common"
-  },
-  {
-    "title": "Echoing Slash",
-    "description": "Deal 10 damage to ALL enemies. Repeat this effect for each enemy killed.",
-    "character": "Silent",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Envenom",
-    "description": "Whenever an Attack deals unblocked damage, apply 1 Poison.",
-    "character": "Silent",
-    "type": "Power",
-    "energyCost": "2",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Escape Plan",
-    "description": "Draw 1 card. If you draw a Skill, gain 3 Block.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "0",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Expertise",
-    "description": "Draw cards until you have 6 in your Hand.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Expose",
-    "description": "Remove all Artifact and Block from the enemy. Apply 2 Vulnerable. Exhaust.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "0",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Fan of Knives",
-    "description": "Shivs now hit ALL enemies. Add 4 Shivs into your Hand.",
-    "character": "Silent",
-    "type": "Power",
-    "energyCost": "2",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Finisher",
-    "description": "Deal 6 damage for each Attack already played this turn.",
-    "character": "Silent",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Flanking",
-    "description": "The enemy takes double damage from other players this turn.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "2",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Flechettes",
-    "description": "Deal 5 damage for each Skill in your Hand.",
-    "character": "Silent",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Flick-Flack",
-    "description": "Sly. Deal 7 damage to ALL enemies.",
-    "character": "Silent",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Common"
-  },
-  {
-    "title": "Follow Through",
-    "description": "Deal 6 damage to ALL enemies. If the last card you played this turn was a Skill, apply 1 Weak to ALL enemies.",
-    "character": "Silent",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Footwork",
-    "description": "Gain 2 Dexterity.",
-    "character": "Silent",
-    "type": "Power",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Grand Finale",
-    "description": "Can only be played if there are no cards in your Draw Pile. Deal 50 damage to ALL enemies.",
-    "character": "Silent",
-    "type": "Attack",
-    "energyCost": "0",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Hand Trick",
-    "description": "Gain 7 Block. Add Sly to a Skill in your Hand this turn.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Haze",
-    "description": "Sly. Apply 4 Poison to ALL enemies.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "3",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Hidden Daggers",
-    "description": "Discard 2 cards. Add 2 Shivs into your Hand.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "0",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Infinite Blades",
-    "description": "At the start of your turn, add 1 Shiv into your Hand.",
-    "character": "Silent",
-    "type": "Power",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Knife Trap",
-    "description": "Play  every Shiv in your Exhaust Pile on the enemy.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "2",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Leading Strike",
-    "description": "Deal 7 damage. Add 1 Shiv into your Hand.",
-    "character": "Silent",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Common"
-  },
-  {
-    "title": "Leg Sweep",
-    "description": "Apply 2 Weak. Gain 11 Block.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "2",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Malaise",
-    "description": "Enemy loses X Strength. Apply X Weak. Exhaust.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "X",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Master Planner",
-    "description": "When you play a Skill, it gains Sly.",
-    "character": "Silent",
-    "type": "Power",
-    "energyCost": "2",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Memento Mori",
-    "description": "Deal 8 damage. Deals 4 additional damage for each card discarded this turn.",
-    "character": "Silent",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Mirage",
-    "description": "Gain Block equal to Poison on ALL enemies. Exhaust.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Murder",
-    "description": "Deal 1 damage. Deals 1 additional damage for each card drawn this combat.",
-    "character": "Silent",
-    "type": "Attack",
-    "energyCost": "3",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Neutralize",
-    "description": "Deal 3 damage. Apply 1 Weak.",
-    "character": "Silent",
-    "type": "Attack",
-    "energyCost": "0",
-    "rarity": "Starter"
-  },
-  {
-    "title": "Nightmare",
-    "description": "Choose a card. Next turn, add 3 copies of that card into your Hand. Exhaust.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "3",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Noxious Fumes",
-    "description": "At the start of your turn, apply 2 Poison to ALL enemies.",
-    "character": "Silent",
-    "type": "Power",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Outbreak",
-    "description": "Every 3 times you apply Poison, deal 11 damage to ALL enemies.",
-    "character": "Silent",
-    "type": "Power",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Phantom Blades",
-    "description": "Shivs gain Retain. The first Shiv you play each turn deals 9 additional damage.",
-    "character": "Silent",
-    "type": "Power",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Piercing Wail",
-    "description": "ALL enemies lose 6 Strength this turn. Exhaust.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Common"
-  },
-  {
-    "title": "Pinpoint",
-    "description": "Deal 17 damage. Costs 1 less  for each Skill played this turn.",
-    "character": "Silent",
-    "type": "Attack",
-    "energyCost": "3",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Poisoned Stab",
-    "description": "Deal 6 damage. Apply 3 Poison.",
-    "character": "Silent",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Common"
-  },
-  {
-    "title": "Pounce",
-    "description": "Deal 12 damage. The next Skill you play costs 0 .",
-    "character": "Silent",
-    "type": "Attack",
-    "energyCost": "2",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Precise Cut",
-    "description": "Deal 13 damage. Deals 2 less damage for each other card in your Hand.",
-    "character": "Silent",
-    "type": "Attack",
-    "energyCost": "0",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Predator",
-    "description": "Deal 15 damage. Next turn, draw 2 cards.",
-    "character": "Silent",
-    "type": "Attack",
-    "energyCost": "2",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Prepared",
-    "description": "Draw 1 card. Discard 1 card.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "0",
-    "rarity": "Common"
-  },
-  {
-    "title": "Reflex",
-    "description": "Sly. Draw 2 cards.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "3",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Ricochet",
-    "description": "Sly. Deal 3 damage to a random enemy 4 times.",
-    "character": "Silent",
-    "type": "Attack",
-    "energyCost": "2",
-    "rarity": "Common"
-  },
-  {
-    "title": "Serpent Form",
-    "description": "Whenever you play a card, deal 4 damage to a random enemy.",
-    "character": "Silent",
-    "type": "Power",
-    "energyCost": "3",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Shadow Step",
-    "description": "Discard your Hand. Next turn, Attacks deal double damage.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Shadowmeld",
-    "description": "Double your Block gain this turn.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Skewer",
-    "description": "Deal 7 damage X times.",
-    "character": "Silent",
-    "type": "Attack",
-    "energyCost": "X",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Slice",
-    "description": "Deal 6 damage.",
-    "character": "Silent",
-    "type": "Attack",
-    "energyCost": "0",
-    "rarity": "Common"
-  },
-  {
-    "title": "Snakebite",
-    "description": "Retain. Apply 7 Poison.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "2",
-    "rarity": "Common"
-  },
-  {
-    "title": "Sneaky",
-    "description": "Sly. Whenever another player attacks an enemy, gain 1 Block.",
-    "character": "Silent",
-    "type": "Power",
-    "energyCost": "2",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Speedster",
-    "description": "Whenever you draw a card during your turn, deal 2 damage to ALL enemies.",
-    "character": "Silent",
-    "type": "Power",
-    "energyCost": "2",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Storm of Steel",
-    "description": "Discard your Hand. Add 1 Shiv into your Hand for each card discarded.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Strangle",
-    "description": "Deal 8 damage. Whenever you play a card this turn, the enemy loses 2 HP.",
-    "character": "Silent",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Strike",
-    "description": "Deal 6 damage.",
-    "character": "Silent",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Starter"
-  },
-  {
-    "title": "Sucker Punch",
-    "description": "Deal 8 damage. Apply 1 Weak.",
-    "character": "Silent",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Common"
-  },
-  {
-    "title": "Suppress",
-    "description": "Innate. Deal 11 damage. Apply 3 Weak.",
-    "character": "Silent",
-    "type": "Attack",
-    "energyCost": "0",
-    "rarity": "Starter"
-  },
-  {
-    "title": "Survivor",
-    "description": "Gain 8 Block. Discard 1 card.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Starter"
-  },
-  {
-    "title": "Tactician",
-    "description": "Sly. Gain .",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "3",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "The Hunt",
-    "description": "Deal 10 damage. If Fatal, gain an additional card reward. Exhaust.",
-    "character": "Silent",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Tools of the Trade",
-    "description": "At the start of your turn, draw 1 card and discard 1 card.",
-    "character": "Silent",
-    "type": "Power",
-    "energyCost": "1",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Tracking",
-    "description": "Weak enemies take double damage from Attacks.",
-    "character": "Silent",
-    "type": "Power",
-    "energyCost": "2",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Untouchable",
-    "description": "Sly. Gain 9 Block.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "2",
-    "rarity": "Common"
-  },
-  {
-    "title": "Up My Sleeve",
-    "description": "Add 3 Shivs into your Hand. Reduce this card's cost by 1.",
-    "character": "Silent",
-    "type": "Skill",
-    "energyCost": "2",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Well-Laid Plans",
-    "description": "At the end of your turn, Retain up to 1 card.",
-    "character": "Silent",
-    "type": "Power",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Wraith Form",
-    "description": "Gain 2 Intangible. At the start of your turn, lose 1 Dexterity.",
-    "character": "Silent",
-    "type": "Power",
-    "energyCost": "3",
-    "rarity": "Starter"
   },
   {
     "title": "Adaptive Strike",
-    "description": "Deal 18 damage. Add a 0 copy of this card into your Discard Pile.",
+    "description": "Deal 18 damage. Add a 0 Energy copy of this card into your Discard Pile.",
     "character": "Defect",
     "type": "Attack",
     "energyCost": "2",
@@ -1409,7 +529,7 @@
   },
   {
     "title": "All for One",
-    "description": "Deal 10 damage. Put ALL 0 cards from your Discard Pile into your Hand.",
+    "description": "Deal 10 damage. Put ALL 0 Energy cards from your Discard Pile into your Hand.",
     "character": "Defect",
     "type": "Attack",
     "energyCost": "2",
@@ -1441,11 +561,11 @@
   },
   {
     "title": "Biased Cognition",
-    "description": "Gain 4 Focus. At the start of your turn, lose 1 Focus.",
+    "description": "Gain 5 Focus. At the start of your turn, lose 1 Focus.",
     "character": "Defect",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Starter"
+    "rarity": "Ancient"
   },
   {
     "title": "Boost Away",
@@ -1465,7 +585,7 @@
   },
   {
     "title": "Buffer",
-    "description": "Prevent the next time  you would lose HP.",
+    "description": "Prevent the next time you would lose HP.",
     "character": "Defect",
     "type": "Power",
     "energyCost": "2",
@@ -1497,7 +617,7 @@
   },
   {
     "title": "Charge Battery",
-    "description": "Gain 7 Block. Next turn, gain .",
+    "description": "Gain 7 Block. Next turn, gain 1 Energy.",
     "character": "Defect",
     "type": "Skill",
     "energyCost": "1",
@@ -1505,7 +625,7 @@
   },
   {
     "title": "Chill",
-    "description": "Channel 1 Frost for each enemy.",
+    "description": "Channel 1 Frost for each enemy. Exhaust.",
     "character": "Defect",
     "type": "Skill",
     "energyCost": "0",
@@ -1617,7 +737,7 @@
   },
   {
     "title": "Echo Form",
-    "description": "The first card you play each turn is played an extra time.",
+    "description": "Ethereal. The first card you play each turn is played an extra time.",
     "character": "Defect",
     "type": "Power",
     "energyCost": "3",
@@ -1625,7 +745,7 @@
   },
   {
     "title": "Energy Surge",
-    "description": "ALL players gain . Exhaust.",
+    "description": "ALL players gain 2 Energy. Exhaust.",
     "character": "Defect",
     "type": "Skill",
     "energyCost": "1",
@@ -1633,7 +753,7 @@
   },
   {
     "title": "Feral",
-    "description": "The first time you play a 0 Attack each turn, return it to your Hand.",
+    "description": "The first time you play a 0 Energy Attack each turn, return it to your Hand.",
     "character": "Defect",
     "type": "Power",
     "energyCost": "2",
@@ -1673,10 +793,10 @@
   },
   {
     "title": "Fusion",
-    "description": "Channel 1 Plasma.",
+    "description": "Channel 1 Plasma. Exhaust.",
     "character": "Defect",
     "type": "Skill",
-    "energyCost": "2",
+    "energyCost": "1",
     "rarity": "Uncommon"
   },
   {
@@ -1729,15 +849,23 @@
   },
   {
     "title": "Helix Drill",
-    "description": "Deal 3 damage for each  previously spent this turn.",
+    "description": "Deal 3 damage for each Energy spent on other cards this turn.",
     "character": "Defect",
     "type": "Attack",
     "energyCost": "0",
     "rarity": "Rare"
   },
   {
+    "title": "Hibernate",
+    "description": "This turn, your Frost grants ALL allies Block. Channel 2 Frost.",
+    "character": "Defect",
+    "type": "Skill",
+    "energyCost": "2",
+    "rarity": "Uncommon"
+  },
+  {
     "title": "Hologram",
-    "description": "Gain 3 Block. Put a card from your Discard Pile into your Hand.",
+    "description": "Gain 3 Block. Put a card from your Discard Pile into your Hand. Exhaust.",
     "character": "Defect",
     "type": "Skill",
     "energyCost": "1",
@@ -1745,7 +873,7 @@
   },
   {
     "title": "Hotfix",
-    "description": "Gain 2 Focus this turn.",
+    "description": "Gain 2 Focus this turn. Exhaust.",
     "character": "Defect",
     "type": "Skill",
     "energyCost": "0",
@@ -1753,7 +881,7 @@
   },
   {
     "title": "Hyperbeam",
-    "description": "Deal 26 damage to ALL enemies. Lose 3 Focus.",
+    "description": "Deal 24 damage to ALL enemies. Lose 3 Focus this turn.",
     "character": "Defect",
     "type": "Attack",
     "energyCost": "2",
@@ -1769,7 +897,15 @@
   },
   {
     "title": "Ignition",
-    "description": "Another player Channels Plasma.",
+    "description": "Another player Channels Plasma. Exhaust.",
+    "character": "Defect",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Imitation Learning",
+    "description": "Choose another player. The next 2 times they play a Power, you play a copy of it. Exhaust.",
     "character": "Defect",
     "type": "Skill",
     "energyCost": "1",
@@ -1777,7 +913,7 @@
   },
   {
     "title": "Iteration",
-    "description": "The first time you draw a Status card each turn, draw 2 cards.",
+    "description": "The first time you draw a Status each turn, draw 2 cards.",
     "character": "Defect",
     "type": "Power",
     "energyCost": "1",
@@ -1833,7 +969,7 @@
   },
   {
     "title": "Momentum Strike",
-    "description": "Deal 10 damage. Reduce this card's cost to 0 .",
+    "description": "Deal 11 damage. Reduce this card's cost to 0 Energy.",
     "character": "Defect",
     "type": "Attack",
     "energyCost": "1",
@@ -1849,11 +985,19 @@
   },
   {
     "title": "Null",
-    "description": "Deal 10 damage. Apply 2 Weak. Channel 1 Dark.",
+    "description": "Deal 10 damage. Apply 1 Weak. Channel 1 Dark.",
     "character": "Defect",
     "type": "Attack",
     "energyCost": "2",
     "rarity": "Uncommon"
+  },
+  {
+    "title": "One for All",
+    "description": "EVERYONE'S 0 Energy Attacks deal 3 additional damage.",
+    "character": "Defect",
+    "type": "Power",
+    "energyCost": "1",
+    "rarity": "Rare"
   },
   {
     "title": "Overclock",
@@ -1869,11 +1013,11 @@
     "character": "Defect",
     "type": "Skill",
     "energyCost": "1",
-    "rarity": "Starter"
+    "rarity": "Ancient"
   },
   {
     "title": "Rainbow",
-    "description": "Channel 1 Lightning. Channel 1 Frost. Channel 1 Dark.",
+    "description": "Channel 1 Lightning. Channel 1 Frost. Channel 1 Dark. Exhaust.",
     "character": "Defect",
     "type": "Skill",
     "energyCost": "2",
@@ -1889,23 +1033,15 @@
   },
   {
     "title": "Refract",
-    "description": "Deal 9 damage twice. Channel 2 Glass.",
+    "description": "Deal 10 damage twice. Channel 2 Glass.",
     "character": "Defect",
     "type": "Attack",
     "energyCost": "3",
     "rarity": "Uncommon"
   },
   {
-    "title": "Rip and Tear",
-    "description": "Deal 7 damage to a random enemy twice.",
-    "character": "Defect",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
     "title": "Rocket Punch",
-    "description": "Deal 13 damage. Draw 1 card. When a Status card is created, reduce this card's cost to 0  this turn.",
+    "description": "Deal 13 damage. Draw 1 card. Whenever you create a Status, reduce this card's cost by 1 Energy until played.",
     "character": "Defect",
     "type": "Attack",
     "energyCost": "2",
@@ -1913,7 +1049,7 @@
   },
   {
     "title": "Scavenge",
-    "description": "Exhaust a card. Next turn, gain .",
+    "description": "Exhaust a card. Next turn, gain 2 Energy.",
     "character": "Defect",
     "type": "Skill",
     "energyCost": "1",
@@ -1921,7 +1057,7 @@
   },
   {
     "title": "Scrape",
-    "description": "Deal 7 damage. Draw 4 cards. Discard all cards drawn this way that do not cost 0 .",
+    "description": "Deal 7 damage. Draw 4 cards. Discard all cards drawn this way that do not cost 0 Energy.",
     "character": "Defect",
     "type": "Attack",
     "energyCost": "1",
@@ -1937,7 +1073,7 @@
   },
   {
     "title": "Shatter",
-    "description": "Deal 11 damage to ALL enemies. Evoke all of your Orbs.",
+    "description": "Deal 7 damage to ALL enemies. Evoke all of your Orbs twice. Exhaust.",
     "character": "Defect",
     "type": "Attack",
     "energyCost": "1",
@@ -1993,7 +1129,7 @@
   },
   {
     "title": "Subroutine",
-    "description": "Whenever you play a Power, gain .",
+    "description": "Whenever you play a Power, gain 1 Energy.",
     "character": "Defect",
     "type": "Power",
     "energyCost": "1",
@@ -2001,7 +1137,7 @@
   },
   {
     "title": "Sunder",
-    "description": "Deal 24 damage. If this kills an enemy, gain .",
+    "description": "Deal 26 damage. If this kills an enemy, gain 3 Energy.",
     "character": "Defect",
     "type": "Attack",
     "energyCost": "3",
@@ -2009,7 +1145,7 @@
   },
   {
     "title": "Supercritical",
-    "description": "Gain 4. Exhaust.",
+    "description": "Gain 4 Energy. Exhaust.",
     "character": "Defect",
     "type": "Skill",
     "energyCost": "0",
@@ -2025,7 +1161,7 @@
   },
   {
     "title": "Synchronize",
-    "description": "Gain 2 Focus this turn for each unique Orb you have.",
+    "description": "Gain 1 Focus this turn for each unique Orb you have.",
     "character": "Defect",
     "type": "Skill",
     "energyCost": "1",
@@ -2033,7 +1169,7 @@
   },
   {
     "title": "Synthesis",
-    "description": "Deal 12 damage. The next Power you play costs 0 .",
+    "description": "Deal 14 damage. The next Power you play costs 0 Energy.",
     "character": "Defect",
     "type": "Attack",
     "energyCost": "2",
@@ -2057,7 +1193,7 @@
   },
   {
     "title": "Thunder",
-    "description": "Whenever you Evoke Lightning, deal 6 damage to each enemy hit.",
+    "description": "Whenever you Evoke Lightning, deal 8 damage to each enemy hit.",
     "character": "Defect",
     "type": "Power",
     "energyCost": "1",
@@ -2065,7 +1201,7 @@
   },
   {
     "title": "Trash to Treasure",
-    "description": "Whenever you create a Status card, Channel 1 random Orb.",
+    "description": "Whenever you create a Status, Channel 1 random Orb.",
     "character": "Defect",
     "type": "Power",
     "energyCost": "1",
@@ -2073,7 +1209,7 @@
   },
   {
     "title": "TURBO",
-    "description": "Gain . Add a Void into your Discard Pile.",
+    "description": "Gain 2 Energy. Add a Void into your Discard Pile.",
     "character": "Defect",
     "type": "Skill",
     "energyCost": "0",
@@ -2081,7 +1217,7 @@
   },
   {
     "title": "Uproar",
-    "description": "Deal 5 damage twice. Play a random Attack from your Draw Pile.",
+    "description": "Deal 6 damage twice. Play a random Attack from your Draw Pile.",
     "character": "Defect",
     "type": "Attack",
     "energyCost": "2",
@@ -2089,10 +1225,10 @@
   },
   {
     "title": "Voltaic",
-    "description": "Channel Lightning equal to the Lightning already Channeled this combat.",
+    "description": "Channel Lightning equal to the Lightning already Channeled this combat. Exhaust.",
     "character": "Defect",
     "type": "Skill",
-    "energyCost": "2",
+    "energyCost": "3",
     "rarity": "Rare"
   },
   {
@@ -2112,6 +1248,726 @@
     "rarity": "Starter"
   },
   {
+    "title": "Aggression",
+    "description": "At the start of your turn, put a random Attack from your Discard Pile into your Hand and Upgrade it.",
+    "character": "Ironclad",
+    "type": "Power",
+    "energyCost": "1",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Anger",
+    "description": "Deal 6 damage. Add a copy of this card into your Discard Pile.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "0",
+    "rarity": "Common"
+  },
+  {
+    "title": "Armaments",
+    "description": "Gain 5 Block. Upgrade a card in your Hand.",
+    "character": "Ironclad",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Common"
+  },
+  {
+    "title": "Ashen Strike",
+    "description": "Deal 6 damage. Deals 3 additional damage for each card in your Exhaust Pile.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Barricade",
+    "description": "Block is not removed at the start of your turn.",
+    "character": "Ironclad",
+    "type": "Power",
+    "energyCost": "3",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Bash",
+    "description": "Deal 8 damage. Apply 2 Vulnerable.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "2",
+    "rarity": "Starter"
+  },
+  {
+    "title": "Battle Trance",
+    "description": "Draw 3 cards. You cannot draw additional cards this turn.",
+    "character": "Ironclad",
+    "type": "Skill",
+    "energyCost": "0",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Blaze",
+    "description": "Give another player 5 Strength.",
+    "character": "Ironclad",
+    "type": "Skill",
+    "energyCost": "2",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Blood Wall",
+    "description": "Lose 2 HP. Gain 16 Block.",
+    "character": "Ironclad",
+    "type": "Skill",
+    "energyCost": "2",
+    "rarity": "Common"
+  },
+  {
+    "title": "Bloodletting",
+    "description": "Lose 3 HP. Gain 2 Energy.",
+    "character": "Ironclad",
+    "type": "Skill",
+    "energyCost": "0",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Bludgeon",
+    "description": "Deal 32 damage.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "3",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Body Slam",
+    "description": "Deal damage equal to your Block.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Common"
+  },
+  {
+    "title": "Brand",
+    "description": "Lose 1 HP. Exhaust 1 card. Gain 1 Strength.",
+    "character": "Ironclad",
+    "type": "Skill",
+    "energyCost": "0",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Break",
+    "description": "Deal 20 damage. Apply 5 Vulnerable.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Ancient"
+  },
+  {
+    "title": "Breakthrough",
+    "description": "Lose 1 HP. Deal 9 damage to ALL enemies.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Common"
+  },
+  {
+    "title": "Bully",
+    "description": "Deal 4 damage. Deals 2 additional damage for each Vulnerable on the enemy.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "0",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Burning Pact",
+    "description": "Exhaust 1 card. Draw 2 cards.",
+    "character": "Ironclad",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Cascade",
+    "description": "Play the top X cards of your Draw Pile.",
+    "character": "Ironclad",
+    "type": "Skill",
+    "energyCost": "X",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Cinder",
+    "description": "Deal 18 damage. Exhaust 1 card at random.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "2",
+    "rarity": "Common"
+  },
+  {
+    "title": "Colossus",
+    "description": "Gain 4 Block. You receive 50% less damage from Vulnerable enemies this turn.",
+    "character": "Ironclad",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Conflagration",
+    "description": "Deal 2 damage to ALL enemies 4 times.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Corruption",
+    "description": "Skills cost 0 Energy. Whenever you play a Skill, Exhaust it.",
+    "character": "Ironclad",
+    "type": "Power",
+    "energyCost": "3",
+    "rarity": "Ancient"
+  },
+  {
+    "title": "Crimson Mantle",
+    "description": "At the start of your turn, lose 1 HP and gain 7 Block.",
+    "character": "Ironclad",
+    "type": "Power",
+    "energyCost": "1",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Cruelty",
+    "description": "Vulnerable enemies take an additional 25% damage.",
+    "character": "Ironclad",
+    "type": "Power",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Dark Embrace",
+    "description": "Whenever a card is Exhausted, draw 1 card.",
+    "character": "Ironclad",
+    "type": "Power",
+    "energyCost": "2",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Defend",
+    "description": "Gain 5 Block.",
+    "character": "Ironclad",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Starter"
+  },
+  {
+    "title": "Demon Form",
+    "description": "At the start of your turn, gain 3 Strength.",
+    "character": "Ironclad",
+    "type": "Power",
+    "energyCost": "3",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Demonic Shield",
+    "description": "Lose 1 HP. Give another player Block equal to your Block. Exhaust.",
+    "character": "Ironclad",
+    "type": "Skill",
+    "energyCost": "0",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Dismantle",
+    "description": "Deal 8 damage. If the enemy is Vulnerable, hits twice.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Dominate",
+    "description": "Apply 1 Vulnerable. Gain 1 Strength for each Vulnerable on the enemy. Exhaust.",
+    "character": "Ironclad",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Drum of Battle",
+    "description": "Draw 2 cards. When this card is Exhausted, gain 2 Energy.",
+    "character": "Ironclad",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Evil Eye",
+    "description": "Gain 8 Block. Gain another 8 Block if you have Exhausted a card this turn.",
+    "character": "Ironclad",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Expect a Fight",
+    "description": "Gain 15 Block. Gains 5 additional Block for each Strength you have.",
+    "character": "Ironclad",
+    "type": "Skill",
+    "energyCost": "3",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Feed",
+    "description": "Deal 10 damage. If Fatal, raise your Max HP by 3. Exhaust.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Feel No Pain",
+    "description": "Whenever a card is Exhausted, gain 3 Block.",
+    "character": "Ironclad",
+    "type": "Power",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Fiend Fire",
+    "description": "Exhaust your Hand. Deal 7 damage for each card Exhausted. Exhaust.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "2",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Fight Me!",
+    "description": "Deal 5 damage twice. Gain 3 Strength. The enemy gains 1 Strength.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "2",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Flame Barrier",
+    "description": "Gain 12 Block. Whenever you are attacked this turn, deal 4 damage back.",
+    "character": "Ironclad",
+    "type": "Skill",
+    "energyCost": "2",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Forgotten Ritual",
+    "description": "Gain 3 Energy. Exhaust.",
+    "character": "Ironclad",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Havoc",
+    "description": "Play the top card of your Draw Pile and Exhaust it.",
+    "character": "Ironclad",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Common"
+  },
+  {
+    "title": "Headbutt",
+    "description": "Deal 9 damage. Put a card from your Discard Pile on top of your Draw Pile.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Common"
+  },
+  {
+    "title": "Hellraiser",
+    "description": "Whenever you draw a card containing “Strike”, it is played against a random enemy.",
+    "character": "Ironclad",
+    "type": "Power",
+    "energyCost": "2",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Hemokinesis",
+    "description": "Lose 2 HP. Deal 15 damage.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Howl from Beyond",
+    "description": "Deal 18 damage to ALL enemies. At the end of your turn, if this is in your Exhaust Pile, play it.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "3",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Impervious",
+    "description": "Gain 30 Block. Exhaust.",
+    "character": "Ironclad",
+    "type": "Skill",
+    "energyCost": "2",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Infernal Blade",
+    "description": "Add a random Attack into your Hand. It's free to play this turn. Exhaust.",
+    "character": "Ironclad",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Inferno",
+    "description": "At the start of your turn, lose 1 HP. Whenever you lose HP on your turn, deal 6 damage to ALL enemies.",
+    "character": "Ironclad",
+    "type": "Power",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Inflame",
+    "description": "Gain 2 Strength.",
+    "character": "Ironclad",
+    "type": "Power",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Iron Wave",
+    "description": "Gain 5 Block. Deal 5 damage.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Common"
+  },
+  {
+    "title": "Juggernaut",
+    "description": "Whenever you gain Block, deal 6 damage to a random enemy.",
+    "character": "Ironclad",
+    "type": "Power",
+    "energyCost": "2",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Juggling",
+    "description": "Add a copy of the third Attack you play each turn into your Hand.",
+    "character": "Ironclad",
+    "type": "Power",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Mangle",
+    "description": "Deal 20 damage. Enemy loses 10 Strength this turn.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "3",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Midnight",
+    "description": "Deal 60 damage. Costs 1 less Energy for each card Exhausted this combat by ANYONE.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "12",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Molten Fist",
+    "description": "Deal 10 damage. Double the enemy's Vulnerable. Exhaust.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Common"
+  },
+  {
+    "title": "Not Yet",
+    "description": "Heal 10 HP. Exhaust.",
+    "character": "Ironclad",
+    "type": "Skill",
+    "energyCost": "2",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Offering",
+    "description": "Lose 6 HP. Gain 2 Energy. Draw 3 cards. Exhaust.",
+    "character": "Ironclad",
+    "type": "Skill",
+    "energyCost": "0",
+    "rarity": "Rare"
+  },
+  {
+    "title": "One-Two Punch",
+    "description": "This turn, your next Attack is played an extra time.",
+    "character": "Ironclad",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Outrage",
+    "description": "Deal 9 damage. Add a copy of this card into EVERYONE'S Discard Pile.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "0",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Pact's End",
+    "description": "If you have 3 or more cards in your Exhaust Pile, deal 18 damage to ALL enemies.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "0",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Perfected Strike",
+    "description": "Deal 6 damage. Deals 2 additional damage for ALL your cards containing “Strike”.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "2",
+    "rarity": "Common"
+  },
+  {
+    "title": "Pillage",
+    "description": "Deal 6 damage. Draw cards until you draw a non-Attack card.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Pommel Strike",
+    "description": "Deal 9 damage. Draw 1 card.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Common"
+  },
+  {
+    "title": "Primal Force",
+    "description": "Transform all Attacks in your Hand into Giant Rock.",
+    "character": "Ironclad",
+    "type": "Skill",
+    "energyCost": "0",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Pyre",
+    "description": "Gain 1 Energy at the start of each turn.",
+    "character": "Ironclad",
+    "type": "Power",
+    "energyCost": "2",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Rage",
+    "description": "Whenever you play an Attack this turn, gain 3 Block.",
+    "character": "Ironclad",
+    "type": "Skill",
+    "energyCost": "0",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Rampage",
+    "description": "Deal 10 damage. Increase this card's damage by 5 this combat.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Rupture",
+    "description": "Whenever you lose HP on your turn, gain 1 Strength.",
+    "character": "Ironclad",
+    "type": "Power",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Second Wind",
+    "description": "Exhaust all non-Attack cards in your Hand. Gain 5 Block for each card Exhausted.",
+    "character": "Ironclad",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Setup Strike",
+    "description": "Deal 7 damage. Gain 3 Strength this turn.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Common"
+  },
+  {
+    "title": "Shrug It Off",
+    "description": "Gain 8 Block. Draw 1 card.",
+    "character": "Ironclad",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Common"
+  },
+  {
+    "title": "Spite",
+    "description": "Deal 5 damage. If you lost HP this turn, hits 2 times.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "0",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Stampede",
+    "description": "At the end of your turn, 1 random Attack in your Hand is played against a random enemy.",
+    "character": "Ironclad",
+    "type": "Power",
+    "energyCost": "2",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Stoke",
+    "description": "Exhaust your Hand. Add 1 random card into your Hand for each card Exhausted.",
+    "character": "Ironclad",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Stomp",
+    "description": "Deal 12 damage to ALL enemies. Costs 1 less Energy for each Attack played this turn.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "3",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Stone Armor",
+    "description": "Gain 4 Plating.",
+    "character": "Ironclad",
+    "type": "Power",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Strike",
+    "description": "Deal 6 damage.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Starter"
+  },
+  {
+    "title": "Sword Boomerang",
+    "description": "Deal 3 damage to a random enemy 3 times.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Common"
+  },
+  {
+    "title": "Tank",
+    "description": "Take 50% more damage from enemies. Allies take 50% less damage from enemies.",
+    "character": "Ironclad",
+    "type": "Power",
+    "energyCost": "1",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Taunt",
+    "description": "Gain 6 Block. Apply 1 Vulnerable.",
+    "character": "Ironclad",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Common"
+  },
+  {
+    "title": "Tear Asunder",
+    "description": "Deal 5 damage. Hits an additional time for each time you lost HP this combat.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "2",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Thrash",
+    "description": "Deal 4 damage twice. Exhaust a random Attack in your Hand and add its damage to this card.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Thunderclap",
+    "description": "Deal 4 damage and apply 1 Vulnerable to ALL enemies.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Common"
+  },
+  {
+    "title": "Tremble",
+    "description": "Apply 3 Vulnerable. Exhaust.",
+    "character": "Ironclad",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Common"
+  },
+  {
+    "title": "True Grit",
+    "description": "Gain 7 Block. Exhaust 1 card at random.",
+    "character": "Ironclad",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Common"
+  },
+  {
+    "title": "Twin Strike",
+    "description": "Deal 5 damage twice.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Common"
+  },
+  {
+    "title": "Unmovable",
+    "description": "The first time you gain Block from a card each turn, double the amount gained.",
+    "character": "Ironclad",
+    "type": "Power",
+    "energyCost": "2",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Unrelenting",
+    "description": "Deal 14 damage. The next Attack you play costs 0 Energy.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "2",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Uppercut",
+    "description": "Deal 13 damage. Apply 1 Weak. Apply 1 Vulnerable.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "2",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Vicious",
+    "description": "Whenever you apply Vulnerable, draw 1 card.",
+    "character": "Ironclad",
+    "type": "Power",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Whirlwind",
+    "description": "Deal 5 damage to ALL enemies X times.",
+    "character": "Ironclad",
+    "type": "Attack",
+    "energyCost": "X",
+    "rarity": "Uncommon"
+  },
+  {
     "title": "Afterlife",
     "description": "Summon 6. Exhaust.",
     "character": "Necrobinder",
@@ -2121,10 +1977,10 @@
   },
   {
     "title": "Banshee's Cry",
-    "description": "Deal 33 damage to ALL enemies. Costs  less for each Ethereal card played this combat.",
+    "description": "Deal 33 damage to ALL enemies. Costs 2 Energy less for each Ethereal card played this combat.",
     "character": "Necrobinder",
     "type": "Attack",
-    "energyCost": "6",
+    "energyCost": "9",
     "rarity": "Rare"
   },
   {
@@ -2153,10 +2009,10 @@
   },
   {
     "title": "Borrowed Time",
-    "description": "Apply 3 Doom to yourself. Gain .",
+    "description": "Gain 4 Energy. Cards cost an additional 1 Energy this turn.",
     "character": "Necrobinder",
     "type": "Skill",
-    "energyCost": "0",
+    "energyCost": "1",
     "rarity": "Uncommon"
   },
   {
@@ -2166,6 +2022,14 @@
     "type": "Attack",
     "energyCost": "4",
     "rarity": "Uncommon"
+  },
+  {
+    "title": "Cacophony",
+    "description": "Every 33 cards drawn by ALL players, deal 66 damage to a random enemy.",
+    "character": "Necrobinder",
+    "type": "Power",
+    "energyCost": "2",
+    "rarity": "Rare"
   },
   {
     "title": "Calcify",
@@ -2209,7 +2073,7 @@
   },
   {
     "title": "Danse Macabre",
-    "description": "Whenever you play a card that costs  or more, gain 3 Block.",
+    "description": "Whenever you play a card that costs 2 Energy or more, gain 4 Block.",
     "character": "Necrobinder",
     "type": "Power",
     "energyCost": "1",
@@ -2217,7 +2081,7 @@
   },
   {
     "title": "Death March",
-    "description": "Deal 8 damage. Deals 3 additional damage for each card drawn during your turn.",
+    "description": "Deal 8 damage. Deals 4 additional damage for each card drawn during your turn.",
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "1",
@@ -2241,7 +2105,7 @@
   },
   {
     "title": "Debilitate",
-    "description": "Deal 7 damage. Vulnerable and Weak are twice as effective against the enemy for the next 3 turns.",
+    "description": "Deal 10 damage. Vulnerable and Weak are twice as effective against the enemy for the next 2 turns.",
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "1",
@@ -2273,7 +2137,7 @@
   },
   {
     "title": "Delay",
-    "description": "Gain 11 Block. Next turn, gain .",
+    "description": "Gain 11 Block. Next turn, gain 1 Energy.",
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "2",
@@ -2281,7 +2145,7 @@
   },
   {
     "title": "Demesne",
-    "description": "Ethereal. At the start of your turn, gain  and draw 1 additional card.",
+    "description": "Ethereal. At the start of your turn, gain 1 Energy and draw 1 additional card.",
     "character": "Necrobinder",
     "type": "Power",
     "energyCost": "3",
@@ -2297,7 +2161,7 @@
   },
   {
     "title": "Dirge",
-    "description": "Summon 3 X times. Add X Souls into your Draw Pile.",
+    "description": "Summon 3 X times. Add X Souls into your Draw Pile. Exhaust.",
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "X",
@@ -2321,7 +2185,7 @@
   },
   {
     "title": "Eidolon",
-    "description": "Exhaust your Hand. If 9 cards were Exhausted this way, gain 1 Intangible.",
+    "description": "Play ALL Ethereal cards in your Exhaust Pile. Exhaust.",
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "2",
@@ -2369,7 +2233,7 @@
   },
   {
     "title": "Flatten",
-    "description": "Osty deals 12 damage. This card costs 0  if Osty has attacked this turn.",
+    "description": "Osty deals 12 damage. This card costs 0 Energy if Osty has attacked this turn.",
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "2",
@@ -2377,15 +2241,15 @@
   },
   {
     "title": "Forbidden Grimoire",
-    "description": "At the end of combat, you may remove a card from your Deck. Eternal.",
+    "description": "Eternal. At the end of combat, you may remove a card from your Deck.",
     "character": "Necrobinder",
     "type": "Power",
     "energyCost": "2",
-    "rarity": "Starter"
+    "rarity": "Ancient"
   },
   {
     "title": "Friendship",
-    "description": "Lose 2 Strength. Gain  at the start of each turn.",
+    "description": "Lose 2 Strength. Gain 1 Energy at the start of each turn.",
     "character": "Necrobinder",
     "type": "Power",
     "energyCost": "1",
@@ -2409,7 +2273,7 @@
   },
   {
     "title": "Graveblast",
-    "description": "Deal 4 damage. Put a card from your Discard Pile into your Hand.",
+    "description": "Deal 4 damage. Put a card from your Discard Pile into your Hand. Exhaust.",
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "1",
@@ -2425,7 +2289,7 @@
   },
   {
     "title": "Haunt",
-    "description": "Whenever you play a Soul, a random enemy loses 6 HP.",
+    "description": "Whenever you play a Soul, a random enemy loses 7 HP.",
     "character": "Necrobinder",
     "type": "Power",
     "energyCost": "1",
@@ -2441,7 +2305,7 @@
   },
   {
     "title": "Invoke",
-    "description": "Next turn, Summon 2 and gain .",
+    "description": "Next turn, Summon 2 and gain 2 Energy.",
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "1",
@@ -2449,7 +2313,7 @@
   },
   {
     "title": "Legion of Bone",
-    "description": "ALL players Summon 6. Exhaust.",
+    "description": "ALL players Summon 6.",
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "2",
@@ -2465,7 +2329,7 @@
   },
   {
     "title": "Melancholy",
-    "description": "Gain 13 Block. Reduce this card's cost by  whenever ANYONE dies.",
+    "description": "Gain 13 Block. Reduce this card's cost by 1 Energy whenever ANYONE dies.",
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "3",
@@ -2497,7 +2361,7 @@
   },
   {
     "title": "Neurosurge",
-    "description": "Gain  . Draw 2 cards. At the start of your turn, apply 3 Doom to yourself.",
+    "description": "Gain 3 Energy. Draw 2 cards. At the start of your turn, apply 3 Doom to yourself.",
     "character": "Necrobinder",
     "type": "Power",
     "energyCost": "0",
@@ -2549,7 +2413,7 @@
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "1",
-    "rarity": "Starter"
+    "rarity": "Ancient"
   },
   {
     "title": "Pull Aggro",
@@ -2601,7 +2465,7 @@
   },
   {
     "title": "Reaper Form",
-    "description": "Whenever Attacks deal damage, they also apply that much Doom.",
+    "description": "Whenever Attacks deal damage, apply that much Doom.",
     "character": "Necrobinder",
     "type": "Power",
     "energyCost": "3",
@@ -2609,7 +2473,7 @@
   },
   {
     "title": "Reave",
-    "description": "Deal 9 damage. Add a Soul into your Draw Pile.",
+    "description": "Deal 10 damage. Add a Soul into your Draw Pile.",
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "1",
@@ -2617,7 +2481,7 @@
   },
   {
     "title": "Right Hand Hand",
-    "description": "Osty deals 4 damage. Whenever you play a card that costs  or more, return this to your Hand from the Discard Pile.",
+    "description": "Osty deals 4 damage. Whenever you play a card that costs 2 Energy or more, return this to your Hand from the Discard Pile.",
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "0",
@@ -2625,7 +2489,7 @@
   },
   {
     "title": "Sacrifice",
-    "description": "Retain. If Osty is alive, he dies and you gain Block equal to double his Max HP.",
+    "description": "Retain. If Osty is alive, he dies and you gain Block equal to triple his Max HP.",
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "1",
@@ -2641,7 +2505,7 @@
   },
   {
     "title": "Sculpting Strike",
-    "description": "Deal 8 damage. Add Ethereal to a card in your Hand.",
+    "description": "Deal 9 damage. Add Ethereal to a card in your Hand.",
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "1",
@@ -2652,7 +2516,7 @@
     "description": "Ethereal. Transform a card in your Draw Pile into Soul.",
     "character": "Necrobinder",
     "type": "Skill",
-    "energyCost": "0",
+    "energyCost": "1",
     "rarity": "Rare"
   },
   {
@@ -2681,7 +2545,7 @@
   },
   {
     "title": "Shroud",
-    "description": "Whenever you apply Doom, gain 2 Block.",
+    "description": "Whenever you apply Doom, gain 3 Block.",
     "character": "Necrobinder",
     "type": "Power",
     "energyCost": "1",
@@ -2689,7 +2553,7 @@
   },
   {
     "title": "Sic 'Em",
-    "description": "Osty deals 5 damage. Whenever Osty hits this enemy this turn, Summon 2.",
+    "description": "Osty deals 5 damage. Whenever Osty hits this enemy this turn, Summon 3.",
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "1",
@@ -2713,11 +2577,19 @@
   },
   {
     "title": "Soul Storm",
-    "description": "Deal 9 damage. Deals 2 additional damage for each Soul in your Exhaust Pile.",
+    "description": "Deal 9 damage. Deals 4 additional damage for each Soul in your Exhaust Pile.",
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "1",
     "rarity": "Rare"
+  },
+  {
+    "title": "Soulbound",
+    "description": "Choose an ally. Whenever you create a Soul, add a Soul to their Draw Pile.",
+    "character": "Necrobinder",
+    "type": "Power",
+    "energyCost": "1",
+    "rarity": "Uncommon"
   },
   {
     "title": "Sow",
@@ -2761,7 +2633,7 @@
   },
   {
     "title": "The Scythe",
-    "description": "Deal 13 damage. Permanently increase this card's damage by 3. Exhaust.",
+    "description": "Deal 13 damage. Permanently increase this card's damage by 5. Exhaust.",
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "2",
@@ -2769,7 +2641,7 @@
   },
   {
     "title": "Time's Up",
-    "description": "Deal damage equal to the enemy's Doom. Exhaust.",
+    "description": "Deal damage equal to the enemy's Doom.",
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "2",
@@ -2777,7 +2649,7 @@
   },
   {
     "title": "Transfigure",
-    "description": "Add Replay to a card in your Hand. It costs an extra .",
+    "description": "Add Replay to a card in your Hand. It costs an extra 1 Energy. Exhaust.",
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "1",
@@ -2792,6 +2664,14 @@
     "rarity": "Rare"
   },
   {
+    "title": "Underworld",
+    "description": "Whenever other players deal attack damage this turn, apply that much Doom. Exhaust.",
+    "character": "Necrobinder",
+    "type": "Skill",
+    "energyCost": "2",
+    "rarity": "Uncommon"
+  },
+  {
     "title": "Unleash",
     "description": "Osty deals 6 damage. Deals additional damage equal to Osty's current HP.",
     "character": "Necrobinder",
@@ -2801,7 +2681,7 @@
   },
   {
     "title": "Veilpiercer",
-    "description": "Deal 10 damage. The next Ethereal card you play costs 0 .",
+    "description": "Deal 10 damage. The next Ethereal card you play costs 0 Energy.",
     "character": "Necrobinder",
     "type": "Attack",
     "energyCost": "1",
@@ -2809,7 +2689,7 @@
   },
   {
     "title": "Wisp",
-    "description": "Gain . Exhaust.",
+    "description": "Gain 1 Energy. Exhaust.",
     "character": "Necrobinder",
     "type": "Skill",
     "energyCost": "0",
@@ -2817,15 +2697,16 @@
   },
   {
     "title": "Alignment",
-    "description": "Gain .",
+    "description": "Gain 2 Energy.",
     "character": "Regent",
     "type": "Skill",
     "energyCost": "0",
+    "starCost": "2",
     "rarity": "Uncommon"
   },
   {
     "title": "Arsenal",
-    "description": "Whenever you play a Colorless card, gain 1 Strength.",
+    "description": "Whenever you create a card, gain 1 Strength.",
     "character": "Regent",
     "type": "Power",
     "energyCost": "1",
@@ -2833,10 +2714,11 @@
   },
   {
     "title": "Astral Pulse",
-    "description": "Deal 14 damage to ALL enemies.",
+    "description": "Deal 6 damage to ALL enemies twice.",
     "character": "Regent",
     "type": "Attack",
     "energyCost": "0",
+    "starCost": "3",
     "rarity": "Common"
   },
   {
@@ -2849,15 +2731,15 @@
   },
   {
     "title": "BEGONE!",
-    "description": "Deal 4 damage. Choose a card in your Hand to Transform into Minion Dive Bomb.",
+    "description": "Choose a card in your Hand to Transform into Minion Strike.",
     "character": "Regent",
-    "type": "Attack",
+    "type": "Skill",
     "energyCost": "1",
     "rarity": "Common"
   },
   {
     "title": "Big Bang",
-    "description": "Draw 1 card. Gain . Gain . Forge 5. Exhaust.",
+    "description": "Draw 1 card. Gain 1 Energy. Gain 1 Star. Forge 5. Exhaust.",
     "character": "Regent",
     "type": "Skill",
     "energyCost": "0",
@@ -2865,7 +2747,7 @@
   },
   {
     "title": "Black Hole",
-    "description": "Whenever you spend or gain , deal 3 damage to ALL enemies.",
+    "description": "Whenever you spend or gain Stars, deal 3 damage to ALL enemies.",
     "character": "Regent",
     "type": "Power",
     "energyCost": "1",
@@ -2873,7 +2755,7 @@
   },
   {
     "title": "Bombardment",
-    "description": "Deal 18 damage. At the start of your turn, plays from the Exhaust Pile. Exhaust.",
+    "description": "Deal 18 damage. At the start of your turn, if this is in your Exhaust Pile, play it. Exhaust.",
     "character": "Regent",
     "type": "Attack",
     "energyCost": "3",
@@ -2881,7 +2763,7 @@
   },
   {
     "title": "Bulwark",
-    "description": "Gain 13 Block. Forge 10.",
+    "description": "Gain 12 Block. Forge 10.",
     "character": "Regent",
     "type": "Skill",
     "energyCost": "2",
@@ -2892,7 +2774,7 @@
     "description": "Add 3 random Colorless cards into your Hand. Exhaust.",
     "character": "Regent",
     "type": "Skill",
-    "energyCost": "2",
+    "energyCost": "1",
     "rarity": "Rare"
   },
   {
@@ -2905,7 +2787,7 @@
   },
   {
     "title": "CHARGE!!",
-    "description": "Choose 2 cards in your Draw Pile to Transform into Minion Strikes.",
+    "description": "Choose 2 cards in your Draw Pile to Transform into Minion Dive Bombs.",
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
@@ -2913,7 +2795,7 @@
   },
   {
     "title": "Child of the Stars",
-    "description": "Whenever you spend , gain 2 Block for each  spent.",
+    "description": "Whenever you spend Stars, gain 2 Block for each Star spent.",
     "character": "Regent",
     "type": "Power",
     "energyCost": "1",
@@ -2925,11 +2807,12 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "0",
+    "starCost": "1",
     "rarity": "Common"
   },
   {
     "title": "Collision Course",
-    "description": "Deal 9 damage. Add a Debris into your Hand.",
+    "description": "Deal 10 damage. Add a Debris into your Hand.",
     "character": "Regent",
     "type": "Attack",
     "energyCost": "0",
@@ -2941,6 +2824,7 @@
     "character": "Regent",
     "type": "Attack",
     "energyCost": "0",
+    "starCost": "5",
     "rarity": "Rare"
   },
   {
@@ -2952,8 +2836,17 @@
     "rarity": "Uncommon"
   },
   {
+    "title": "Constellation",
+    "description": "Another player draws 1 card, gains 1 Energy, and gains 9 Block.",
+    "character": "Regent",
+    "type": "Skill",
+    "energyCost": "0",
+    "starCost": "2",
+    "rarity": "Uncommon"
+  },
+  {
     "title": "Convergence",
-    "description": "Next turn, gain  and . Retain your Hand this turn.",
+    "description": "Next turn, gain 1 Energy and 1 Star. Retain your Hand this turn.",
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
@@ -2977,15 +2870,16 @@
   },
   {
     "title": "Crescent Spear",
-    "description": "Deal 6 damage. Deals 2 additional damage for ALL your cards that have a  cost.",
+    "description": "Deal 8 damage. Deals 2 additional damage for ALL your cards that have a Star cost.",
     "character": "Regent",
     "type": "Attack",
     "energyCost": "1",
+    "starCost": "1",
     "rarity": "Common"
   },
   {
     "title": "Crush Under",
-    "description": "Deal 7 damage to ALL enemies. All enemies lose 1 Strength this turn.",
+    "description": "Deal 8 damage to ALL enemies. All enemies lose 1 Strength this turn.",
     "character": "Regent",
     "type": "Attack",
     "energyCost": "1",
@@ -2997,6 +2891,7 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "0",
+    "starCost": "6",
     "rarity": "Rare"
   },
   {
@@ -3009,10 +2904,11 @@
   },
   {
     "title": "Devastate",
-    "description": "Deal 30 damage.",
+    "description": "Deal 35 damage.",
     "character": "Regent",
     "type": "Attack",
     "energyCost": "1",
+    "starCost": "4",
     "rarity": "Uncommon"
   },
   {
@@ -3021,14 +2917,16 @@
     "character": "Regent",
     "type": "Attack",
     "energyCost": "1",
+    "starCost": "3",
     "rarity": "Rare"
   },
   {
     "title": "Falling Star",
-    "description": "Deal 7 damage. Apply 1 Weak. Apply 1 Vulnerable.",
+    "description": "Deal 8 damage. Apply 1 Weak. Apply 1 Vulnerable.",
     "character": "Regent",
     "type": "Attack",
     "energyCost": "0",
+    "starCost": "2",
     "rarity": "Starter"
   },
   {
@@ -3041,7 +2939,7 @@
   },
   {
     "title": "Furnace",
-    "description": "At the start of your turn, Forge 4.",
+    "description": "At the start of your turn, Forge 5.",
     "character": "Regent",
     "type": "Power",
     "energyCost": "1",
@@ -3053,11 +2951,12 @@
     "character": "Regent",
     "type": "Attack",
     "energyCost": "0",
+    "starCost": "3",
     "rarity": "Uncommon"
   },
   {
     "title": "Gather Light",
-    "description": "Gain 7 Block. Gain .",
+    "description": "Gain 8 Block. Gain 1 Star.",
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
@@ -3065,7 +2964,7 @@
   },
   {
     "title": "Genesis",
-    "description": "At the start of your turn, gain .",
+    "description": "At the start of your turn, gain 2 Stars.",
     "character": "Regent",
     "type": "Power",
     "energyCost": "2",
@@ -3081,7 +2980,7 @@
   },
   {
     "title": "Glitterstream",
-    "description": "Gain 11 Block. Next turn, gain 4 Block.",
+    "description": "Gain 11 Block. Next turn, gain 5 Block.",
     "character": "Regent",
     "type": "Skill",
     "energyCost": "2",
@@ -3089,7 +2988,7 @@
   },
   {
     "title": "Glow",
-    "description": "Gain . Draw 2 cards.",
+    "description": "Gain 1 Star. Draw 1 card. Next turn, draw 1 card.",
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
@@ -3097,7 +2996,7 @@
   },
   {
     "title": "GUARDS!!!",
-    "description": "Transform any number of cards in your Hand into Minion Sacrifice.  Exhaust.",
+    "description": "Transform any number of cards in your Hand into Minion Sacrifice. Exhaust.",
     "character": "Regent",
     "type": "Skill",
     "energyCost": "2",
@@ -3109,6 +3008,7 @@
     "character": "Regent",
     "type": "Attack",
     "energyCost": "1",
+    "starCost": "1",
     "rarity": "Common"
   },
   {
@@ -3129,7 +3029,7 @@
   },
   {
     "title": "Hegemony",
-    "description": "Deal 15 damage. Next turn, gain .",
+    "description": "Deal 15 damage. Next turn, gain 2 Energy.",
     "character": "Regent",
     "type": "Attack",
     "energyCost": "2",
@@ -3137,7 +3037,7 @@
   },
   {
     "title": "Heirloom Hammer",
-    "description": "Deal 17 damage. Choose a Colorless card in your Hand. Add a copy of that card into your Hand.",
+    "description": "Deal 20 damage. Choose a Colorless card in your Hand. Add a copy of that card into your Hand.",
     "character": "Regent",
     "type": "Attack",
     "energyCost": "2",
@@ -3145,7 +3045,7 @@
   },
   {
     "title": "Hidden Cache",
-    "description": "Gain . Next turn, gain .",
+    "description": "Gain 1 Star. Next turn, gain 3 Stars.",
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
@@ -3153,7 +3053,7 @@
   },
   {
     "title": "I Am Invincible",
-    "description": "Gain 9 Block. At the end of your turn, if this is on top of your Draw Pile, play it.",
+    "description": "Gain 10 Block. At the end of your turn, if this is on top of your Draw Pile, play it.",
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
@@ -3161,7 +3061,7 @@
   },
   {
     "title": "Kingly Kick",
-    "description": "Deal 24 damage. Whenever you draw this card, reduce its cost by 1.",
+    "description": "Deal 27 damage. Whenever you draw this card, reduce its cost by 1.",
     "character": "Regent",
     "type": "Attack",
     "energyCost": "4",
@@ -3169,7 +3069,7 @@
   },
   {
     "title": "Kingly Punch",
-    "description": "Deal 8 damage. Whenever you draw this card, increase its damage by 3 this combat.",
+    "description": "Deal 8 damage. Whenever you draw this card, increase its damage by 4 this combat.",
     "character": "Regent",
     "type": "Attack",
     "energyCost": "1",
@@ -3177,7 +3077,7 @@
   },
   {
     "title": "Knockout Blow",
-    "description": "Deal 30 damage. If this kills an enemy, gain .",
+    "description": "Deal 30 damage. If this kills an enemy, gain 5 Stars.",
     "character": "Regent",
     "type": "Attack",
     "energyCost": "3",
@@ -3185,7 +3085,7 @@
   },
   {
     "title": "Know Thy Place",
-    "description": "Apply 1 Weak. Apply 1 Vulnerable.",
+    "description": "Apply 1 Weak. Apply 1 Vulnerable. Exhaust.",
     "character": "Regent",
     "type": "Skill",
     "energyCost": "0",
@@ -3193,7 +3093,7 @@
   },
   {
     "title": "Largesse",
-    "description": "Another player adds 1 random  Colorless card to their Hand.",
+    "description": "Another player adds 1 random Colorless card to their Hand.",
     "character": "Regent",
     "type": "Skill",
     "energyCost": "0",
@@ -3217,7 +3117,7 @@
   },
   {
     "title": "Manifest Authority",
-    "description": "Gain 7 Block. Add 1 random  Colorless card into your Hand.",
+    "description": "Gain 7 Block. Add 1 random Colorless card into your Hand.",
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
@@ -3229,14 +3129,15 @@
     "character": "Regent",
     "type": "Attack",
     "energyCost": "0",
-    "rarity": "Starter"
+    "starCost": "2",
+    "rarity": "Ancient"
   },
   {
     "title": "Monarch's Gaze",
     "description": "Whenever you attack an enemy, it loses 1 Strength this turn.",
     "character": "Regent",
     "type": "Power",
-    "energyCost": "3",
+    "energyCost": "2",
     "rarity": "Rare"
   },
   {
@@ -3253,11 +3154,12 @@
     "character": "Regent",
     "type": "Power",
     "energyCost": "1",
+    "starCost": "5",
     "rarity": "Rare"
   },
   {
     "title": "Orbit",
-    "description": "Every 4 you spend, gain .",
+    "description": "Every 4 Energy you spend, gain 1 Energy.",
     "character": "Regent",
     "type": "Power",
     "energyCost": "2",
@@ -3273,7 +3175,7 @@
   },
   {
     "title": "Parry",
-    "description": "Whenever you play Sovereign Blade, gain 6 Block.",
+    "description": "Sovereign Blade now gains 10 Block.",
     "character": "Regent",
     "type": "Power",
     "energyCost": "1",
@@ -3285,6 +3187,7 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "0",
+    "starCost": "2",
     "rarity": "Uncommon"
   },
   {
@@ -3305,9 +3208,17 @@
   },
   {
     "title": "Pillar of Creation",
-    "description": "Whenever you create a card, gain 3 Block.",
+    "description": "Whenever you create a card, gain 2 Block.",
     "character": "Regent",
     "type": "Power",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Plot",
+    "description": "Next turn, ALL players draw 2 cards.",
+    "character": "Regent",
+    "type": "Skill",
     "energyCost": "1",
     "rarity": "Uncommon"
   },
@@ -3321,15 +3232,16 @@
   },
   {
     "title": "Quasar",
-    "description": "Choose 1 of 3 random  Colorless cards to add into your Hand.",
+    "description": "Choose 1 of 3 random Colorless cards to add into your Hand.",
     "character": "Regent",
     "type": "Skill",
     "energyCost": "0",
+    "starCost": "2",
     "rarity": "Uncommon"
   },
   {
     "title": "Radiate",
-    "description": "Deal 3 damage to ALL enemies for each  gained this turn.",
+    "description": "Deal 3 damage to ALL enemies for each Star gained this turn.",
     "character": "Regent",
     "type": "Attack",
     "energyCost": "0",
@@ -3337,7 +3249,7 @@
   },
   {
     "title": "Refine Blade",
-    "description": "Forge 6. Next turn, gain .",
+    "description": "Forge 8. Next turn, gain 1 Energy.",
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
@@ -3345,10 +3257,11 @@
   },
   {
     "title": "Reflect",
-    "description": "Gain 17 Block. Blocked attack damage is reflected to your attacker this turn.",
+    "description": "Gain 15 Block. Blocked attack damage is reflected to your attacker this turn.",
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
+    "starCost": "3",
     "rarity": "Uncommon"
   },
   {
@@ -3357,14 +3270,16 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
+    "starCost": "2",
     "rarity": "Uncommon"
   },
   {
     "title": "Royal Gamble",
-    "description": "Gain 9 . Exhaust.",
+    "description": "Gain 9 Stars. Exhaust.",
     "character": "Regent",
     "type": "Skill",
     "energyCost": "0",
+    "starCost": "5",
     "rarity": "Uncommon"
   },
   {
@@ -3389,11 +3304,12 @@
     "character": "Regent",
     "type": "Attack",
     "energyCost": "2",
+    "starCost": "7",
     "rarity": "Rare"
   },
   {
     "title": "Shining Strike",
-    "description": "Deal 8 damage. Gain . Put this card on top of your Draw Pile.",
+    "description": "Deal 8 damage. Gain 2 Stars. Put this card on top of your Draw Pile.",
     "character": "Regent",
     "type": "Attack",
     "energyCost": "1",
@@ -3401,7 +3317,7 @@
   },
   {
     "title": "Solar Strike",
-    "description": "Deal 8 damage. Gain .",
+    "description": "Deal 9 damage. Gain 1 Star.",
     "character": "Regent",
     "type": "Attack",
     "energyCost": "1",
@@ -3417,7 +3333,7 @@
   },
   {
     "title": "Spoils of Battle",
-    "description": "Forge 10.",
+    "description": "Forge 6. Draw 2 cards.",
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
@@ -3429,6 +3345,7 @@
     "character": "Regent",
     "type": "Attack",
     "energyCost": "0",
+    "starCost": "X",
     "rarity": "Uncommon"
   },
   {
@@ -3441,7 +3358,7 @@
   },
   {
     "title": "Summon Forth",
-    "description": "Forge 8. Put Sovereign Blade into your Hand from anywhere.",
+    "description": "Put Sovereign Blade into your Hand from anywhere. Forge 8.",
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
@@ -3457,7 +3374,7 @@
   },
   {
     "title": "Sword Sage",
-    "description": "Increase the cost of Sovereign Blade by 1. Sovereign Blade now hits an additional time.",
+    "description": "Sovereign Blade gains Replay 1.",
     "character": "Regent",
     "type": "Power",
     "energyCost": "2",
@@ -3465,7 +3382,7 @@
   },
   {
     "title": "Terraforming",
-    "description": "Gain 6 Vigor.",
+    "description": "Gain 7 Vigor.",
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
@@ -3473,11 +3390,12 @@
   },
   {
     "title": "The Sealed Throne",
-    "description": "Whenever you play a card, gain .",
+    "description": "Whenever you play a card, gain 1 Star.",
     "character": "Regent",
     "type": "Power",
     "energyCost": "1",
-    "rarity": "Starter"
+    "starCost": "3",
+    "rarity": "Ancient"
   },
   {
     "title": "The Smith",
@@ -3485,11 +3403,20 @@
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
+    "starCost": "4",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Tutor",
+    "description": "Another player chooses a card in their Draw Pile to add into their Hand.",
+    "character": "Regent",
+    "type": "Skill",
+    "energyCost": "1",
     "rarity": "Rare"
   },
   {
     "title": "Tyranny",
-    "description": "At the start of your turn, draw 1 card and Exhaust 1 card from your Hand.",
+    "description": "At the start of your turn, draw 1 card and Exhaust 1 card from your Hand. Exhaust.",
     "character": "Regent",
     "type": "Power",
     "energyCost": "1",
@@ -3497,7 +3424,7 @@
   },
   {
     "title": "Venerate",
-    "description": "Gain .",
+    "description": "Gain 2 Stars.",
     "character": "Regent",
     "type": "Skill",
     "energyCost": "1",
@@ -3505,7 +3432,7 @@
   },
   {
     "title": "Void Form",
-    "description": "End your turn. The first 2 cards you play each turn are free to play.",
+    "description": "Ethereal. End your turn. The first 2 cards you play each turn are free to play.",
     "character": "Regent",
     "type": "Power",
     "energyCost": "3",
@@ -3513,522 +3440,738 @@
   },
   {
     "title": "Wrought in War",
-    "description": "Deal 7 damage. Forge 5.",
+    "description": "Deal 7 damage. Forge 7.",
     "character": "Regent",
     "type": "Attack",
     "energyCost": "1",
     "rarity": "Common"
   },
   {
-    "title": "Alchemize",
-    "description": "Procure a random potion. Exhaust.",
-    "character": "Colorless",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Anointed",
-    "description": "Put every Rare card from your Draw Pile into your Hand. Exhaust.",
-    "character": "Colorless",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Automation",
-    "description": "Every 10 cards you draw, gain .",
-    "character": "Colorless",
-    "type": "Power",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Beacon of Hope",
-    "description": "Whenever you gain Block on your turn, other players gain half that much Block.",
-    "character": "Colorless",
-    "type": "Power",
-    "energyCost": "1",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Beat Down",
-    "description": "Play 3 random Attacks from your Discard Pile.",
-    "character": "Colorless",
-    "type": "Skill",
-    "energyCost": "3",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Believe in You",
-    "description": "Another player gains  .",
-    "character": "Colorless",
-    "type": "Skill",
-    "energyCost": "0",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Bolas",
-    "description": "Deal 3 damage. At the start of your next turn, return this to your Hand.",
-    "character": "Colorless",
-    "type": "Attack",
-    "energyCost": "0",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Calamity",
-    "description": "Whenever you play an Attack, add a random Attack into your Hand.",
-    "character": "Colorless",
+    "title": "Abrasive",
+    "description": "Sly. Gain 1 Dexterity. Gain 4 Thorns.",
+    "character": "Silent",
     "type": "Power",
     "energyCost": "3",
     "rarity": "Rare"
   },
   {
-    "title": "Catastrophe",
-    "description": "Play 2 random cards from your Draw Pile.",
-    "character": "Colorless",
-    "type": "Skill",
-    "energyCost": "2",
+    "title": "Accelerant",
+    "description": "Poison is triggered 1 additional time.",
+    "character": "Silent",
+    "type": "Power",
+    "energyCost": "1",
     "rarity": "Uncommon"
   },
   {
-    "title": "Coordinate",
-    "description": "Give another player 5 Strength this turn.",
-    "character": "Colorless",
+    "title": "Accuracy",
+    "description": "Shivs deal 4 additional damage.",
+    "character": "Silent",
+    "type": "Power",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Acrobatics",
+    "description": "Draw 3 cards. Discard 1 card.",
+    "character": "Silent",
     "type": "Skill",
     "energyCost": "1",
     "rarity": "Uncommon"
   },
   {
-    "title": "Dark Shackles",
-    "description": "Enemy loses 9 Strength this turn. Exhaust.",
-    "character": "Colorless",
+    "title": "Adrenaline",
+    "description": "Gain 1 Energy. Draw 2 cards. Exhaust.",
+    "character": "Silent",
     "type": "Skill",
     "energyCost": "0",
-    "rarity": "Uncommon"
+    "rarity": "Rare"
   },
   {
-    "title": "Discovery",
-    "description": "Choose 1 of 3 random cards to add into your Hand. It costs 0  this turn.",
-    "character": "Colorless",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Dramatic Entrance",
-    "description": "Innate. Deal 11 damage to ALL enemies. Exhaust.",
-    "character": "Colorless",
-    "type": "Attack",
-    "energyCost": "0",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Entropy",
-    "description": "At the start of your turn, Transform 1 card in your Hand.",
-    "character": "Colorless",
+    "title": "Afterimage",
+    "description": "Whenever you play a card, gain 1 Block.",
+    "character": "Silent",
     "type": "Power",
     "energyCost": "1",
     "rarity": "Rare"
   },
   {
-    "title": "Equilibrium",
-    "description": "Gain 13 Block. Retain your Hand this turn.",
-    "character": "Colorless",
+    "title": "Anticipate",
+    "description": "Gain 2 Dexterity this turn.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "0",
+    "rarity": "Common"
+  },
+  {
+    "title": "Assassinate",
+    "description": "Innate. Deal 10 damage. Apply 1 Vulnerable. Exhaust.",
+    "character": "Silent",
+    "type": "Attack",
+    "energyCost": "0",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Backflip",
+    "description": "Gain 5 Block. Draw 2 cards.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Common"
+  },
+  {
+    "title": "Backstab",
+    "description": "Innate. Deal 11 damage. Exhaust.",
+    "character": "Silent",
+    "type": "Attack",
+    "energyCost": "0",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Blade Dance",
+    "description": "Add 3 Shivs into your Hand. Exhaust.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Common"
+  },
+  {
+    "title": "Blade of Ink",
+    "description": "Add 2 Inky Shivs into your Hand.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Blade Symphony",
+    "description": "Add 2 Shivs to ALL players' Hands.",
+    "character": "Silent",
     "type": "Skill",
     "energyCost": "2",
     "rarity": "Uncommon"
   },
   {
-    "title": "Eternal Armor",
-    "description": "Gain 7 Plating.",
-    "character": "Colorless",
+    "title": "Blur",
+    "description": "Gain 5 Block. Block is not removed at the start of your next turn.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Bouncing Flask",
+    "description": "Apply 3 Poison to a random enemy 3 times.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "2",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Bubble Bubble",
+    "description": "If the enemy has Poison, apply 9 Poison.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Bullet Time",
+    "description": "You cannot draw additional cards this turn. ALL cards in your Hand are free to play this turn.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "3",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Burst",
+    "description": "This turn, your next Skill is played an extra time.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Calculated Gamble",
+    "description": "Discard your Hand, then draw that many cards. Exhaust.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "0",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Cloak and Dagger",
+    "description": "Gain 6 Block. Add 1 Shiv into your Hand.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Common"
+  },
+  {
+    "title": "Concoct",
+    "description": "Choose another player. Whenever their Attacks deal unblocked damage this turn, they apply 3 Poison.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "0",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Corrosive Wave",
+    "description": "Whenever you draw a card this turn, apply 2 Poison to ALL enemies.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Dagger Spray",
+    "description": "Deal 4 damage to ALL enemies twice.",
+    "character": "Silent",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Common"
+  },
+  {
+    "title": "Dagger Throw",
+    "description": "Deal 9 damage. Draw 1 card. Discard 1 card.",
+    "character": "Silent",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Common"
+  },
+  {
+    "title": "Dash",
+    "description": "Gain 10 Block. Deal 10 damage.",
+    "character": "Silent",
+    "type": "Attack",
+    "energyCost": "2",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Deadly Poison",
+    "description": "Apply 5 Poison.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Common"
+  },
+  {
+    "title": "Defend",
+    "description": "Gain 5 Block.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Starter"
+  },
+  {
+    "title": "Deflect",
+    "description": "Gain 4 Block.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "0",
+    "rarity": "Common"
+  },
+  {
+    "title": "Dodge and Roll",
+    "description": "Gain 4 Block. Next turn, gain 4 Block.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Common"
+  },
+  {
+    "title": "Echoing Slash",
+    "description": "Deal 10 damage to ALL enemies. Repeat this effect for each enemy killed.",
+    "character": "Silent",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Envenom",
+    "description": "Whenever an Attack deals unblocked damage, apply 1 Poison.",
+    "character": "Silent",
+    "type": "Power",
+    "energyCost": "2",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Escape Plan",
+    "description": "Draw 1 card. If you draw a Skill, gain 3 Block.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "0",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Expertise",
+    "description": "Draw 2 cards. They gain Retain this turn.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Expose",
+    "description": "Remove all Artifact and Block from the enemy. Apply 2 Vulnerable. Exhaust.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "0",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Fade",
+    "description": "Retain. Another player gains 6 Dexterity this turn.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "0",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Fan of Knives",
+    "description": "Shivs now hit ALL enemies. Add 4 Shivs into your Hand.",
+    "character": "Silent",
+    "type": "Power",
+    "energyCost": "2",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Finisher",
+    "description": "Deal 6 damage for each Attack already played this turn.",
+    "character": "Silent",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Flanking",
+    "description": "The enemy takes double attack damage from other players this turn.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "2",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Flechettes",
+    "description": "Deal 5 damage for each Skill in your Hand.",
+    "character": "Silent",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Flick-Flack",
+    "description": "Sly. Deal 7 damage to ALL enemies.",
+    "character": "Silent",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Common"
+  },
+  {
+    "title": "Footwork",
+    "description": "Gain 2 Dexterity.",
+    "character": "Silent",
+    "type": "Power",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Grand Finale",
+    "description": "Can only be played if there are no cards in your Draw Pile. Deal 60 damage to ALL enemies.",
+    "character": "Silent",
+    "type": "Attack",
+    "energyCost": "0",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Hand Trick",
+    "description": "Gain 7 Block. Add Sly to a Skill in your Hand this turn.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Haze",
+    "description": "Apply 4 Poison and 1 Weak to ALL enemies.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "2",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Hidden Daggers",
+    "description": "Discard 2 cards. Add 2 Shivs into your Hand.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "0",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Infinite Blades",
+    "description": "At the start of your turn, add 1 Shiv into your Hand.",
+    "character": "Silent",
+    "type": "Power",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Knife Trap",
+    "description": "Play every Shiv in your Exhaust Pile on the enemy.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "2",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Leading Strike",
+    "description": "Deal 3 damage. Add 2 Shivs into your Hand.",
+    "character": "Silent",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Common"
+  },
+  {
+    "title": "Leg Sweep",
+    "description": "Apply 2 Weak. Gain 11 Block.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "2",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Malaise",
+    "description": "Enemy loses X Strength. Apply X Weak. Exhaust.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "X",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Master Planner",
+    "description": "When you play a Skill, it gains Sly.",
+    "character": "Silent",
+    "type": "Power",
+    "energyCost": "2",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Memento Mori",
+    "description": "Deal 9 damage. Deals 4 additional damage for each card discarded this turn.",
+    "character": "Silent",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Mirage",
+    "description": "Gain Block equal to Poison on ALL enemies. Exhaust.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Murder",
+    "description": "Deal 1 damage. Deals 1 additional damage for each card drawn this combat.",
+    "character": "Silent",
+    "type": "Attack",
+    "energyCost": "3",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Neutralize",
+    "description": "Deal 3 damage. Apply 1 Weak.",
+    "character": "Silent",
+    "type": "Attack",
+    "energyCost": "0",
+    "rarity": "Starter"
+  },
+  {
+    "title": "Nightmare",
+    "description": "Choose a card. Next turn, add 3 copies of that card into your Hand. Exhaust.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "3",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Noxious Fumes",
+    "description": "At the start of your turn, apply 2 Poison to ALL enemies.",
+    "character": "Silent",
+    "type": "Power",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Outbreak",
+    "description": "Apply 9 Poison to ALL enemies. Poison triggers immediately.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "3",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Phantom Blades",
+    "description": "Shivs gain Retain. The first Shiv you play each turn deals 9 additional damage.",
+    "character": "Silent",
+    "type": "Power",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Piercing Wail",
+    "description": "ALL enemies lose 6 Strength this turn. Exhaust.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Common"
+  },
+  {
+    "title": "Pinpoint",
+    "description": "Deal 15 damage. Costs 1 less Energy for each Skill played this turn.",
+    "character": "Silent",
+    "type": "Attack",
+    "energyCost": "3",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Poisoned Stab",
+    "description": "Deal 6 damage. Apply 3 Poison.",
+    "character": "Silent",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Common"
+  },
+  {
+    "title": "Pounce",
+    "description": "Deal 14 damage. The next Skill you play costs 0 Energy.",
+    "character": "Silent",
+    "type": "Attack",
+    "energyCost": "2",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Precise Cut",
+    "description": "Deal 13 damage. Deals 2 less damage for each other card in your Hand.",
+    "character": "Silent",
+    "type": "Attack",
+    "energyCost": "0",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Predator",
+    "description": "Deal 15 damage. Next turn, draw 2 cards.",
+    "character": "Silent",
+    "type": "Attack",
+    "energyCost": "2",
+    "rarity": "Common"
+  },
+  {
+    "title": "Prepared",
+    "description": "Draw 1 card. Discard 1 card.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "0",
+    "rarity": "Common"
+  },
+  {
+    "title": "Reflex",
+    "description": "Sly. Draw 2 cards.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "3",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Ricochet",
+    "description": "Sly. Deal 3 damage to a random enemy 4 times.",
+    "character": "Silent",
+    "type": "Attack",
+    "energyCost": "2",
+    "rarity": "Common"
+  },
+  {
+    "title": "Serpent Form",
+    "description": "Whenever you play a card, deal 4 damage to a random enemy.",
+    "character": "Silent",
     "type": "Power",
     "energyCost": "3",
     "rarity": "Rare"
   },
   {
-    "title": "Fasten",
-    "description": "Gain an additional 5 Block from Defend cards.",
-    "character": "Colorless",
-    "type": "Power",
+    "title": "Shadow Step",
+    "description": "Discard your Hand. Next turn, Attacks deal double damage.",
+    "character": "Silent",
+    "type": "Skill",
     "energyCost": "1",
-    "rarity": "Uncommon"
+    "rarity": "Rare"
   },
   {
-    "title": "Finesse",
-    "description": "Gain 4 Block. Draw 1 card.",
-    "character": "Colorless",
+    "title": "Shadowmeld",
+    "description": "Double your Block gain this turn.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Sidestep",
+    "description": "Next turn, gain 1 Energy.",
+    "character": "Silent",
     "type": "Skill",
     "energyCost": "0",
     "rarity": "Uncommon"
   },
   {
-    "title": "Fisticuffs",
-    "description": "Deal 7 damage. Gain Block equal to damage dealt.",
-    "character": "Colorless",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Flash of Steel",
-    "description": "Deal 5 damage. Draw 1 card.",
-    "character": "Colorless",
-    "type": "Attack",
-    "energyCost": "0",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Gang Up",
-    "description": "Deal 5 damage. Deals 5 additional damage for each time another player has attacked the enemy this turn.",
-    "character": "Colorless",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Gold Axe",
-    "description": "Deal damage equal to the number of cards played this combat.",
-    "character": "Colorless",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Hand of Greed",
-    "description": "Deal 20 damage. If Fatal, gain 20 Gold.",
-    "character": "Colorless",
-    "type": "Attack",
-    "energyCost": "2",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Hidden Gem",
-    "description": "A random card in your Draw Pile gains Replay 2.",
-    "character": "Colorless",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Huddle Up",
-    "description": "ALL allies draw 2 cards.",
-    "character": "Colorless",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Impatience",
-    "description": "If you have no Attacks in your Hand, draw 2 cards.",
-    "character": "Colorless",
-    "type": "Skill",
-    "energyCost": "0",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Intercept",
-    "description": "Gain 9 Block. Redirect all incoming attacks that would be dealt to another player this turn to you.",
-    "character": "Colorless",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Jack of All Trades",
-    "description": "Add 1 random Colorless card into your Hand. Exhaust.",
-    "character": "Colorless",
-    "type": "Skill",
-    "energyCost": "0",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Jackpot",
-    "description": "Deal 25 damage. Add 3 random  0 cards into your Hand.",
-    "character": "Colorless",
-    "type": "Attack",
-    "energyCost": "3",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Knockdown",
-    "description": "Deal 10 damage. The enemy takes double damage from other players this turn.",
-    "character": "Colorless",
-    "type": "Attack",
-    "energyCost": "3",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Lift",
-    "description": "Give another player 11 Block.",
-    "character": "Colorless",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Master of Strategy",
-    "description": "Draw 3 cards. Exhaust.",
-    "character": "Colorless",
-    "type": "Skill",
-    "energyCost": "0",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Mayhem",
-    "description": "At the start of your turn, play the top card of your Draw Pile.",
-    "character": "Colorless",
-    "type": "Power",
-    "energyCost": "2",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Mimic",
-    "description": "Gain Block equal to the Block on another player.",
-    "character": "Colorless",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Mind Blast",
-    "description": "Innate. Deal damage equal to the number of cards in your Draw Pile.",
-    "character": "Colorless",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Nostalgia",
-    "description": "The first Attack or Skill you play each turn is placed on top of your Draw Pile.",
-    "character": "Colorless",
-    "type": "Power",
-    "energyCost": "1",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Omnislice",
-    "description": "Deal 8 damage. Damage ALL other enemies equal to the damage dealt.",
-    "character": "Colorless",
-    "type": "Attack",
-    "energyCost": "0",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Panache",
-    "description": "Every time you play 5 cards in a single turn, deal 10 damage to ALL enemies.",
-    "character": "Colorless",
-    "type": "Power",
-    "energyCost": "0",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Panic Button",
-    "description": "Gain 30 Block. You cannot gain Block from cards for 2 turns. Exhaust.",
-    "character": "Colorless",
-    "type": "Skill",
-    "energyCost": "0",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Prep Time",
-    "description": "At the start of your turn, gain 4 Vigor.",
-    "character": "Colorless",
-    "type": "Power",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Production",
-    "description": "Gain .",
-    "character": "Colorless",
-    "type": "Skill",
-    "energyCost": "0",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Prolong",
-    "description": "Next turn, gain Block equal to your current Block.",
-    "character": "Colorless",
-    "type": "Skill",
-    "energyCost": "0",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Prowess",
-    "description": "Gain 1 Strength. Gain 1 Dexterity.",
-    "character": "Colorless",
-    "type": "Power",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Purity",
-    "description": "Retain. Exhaust up to 3 cards in your Hand. Exhaust.",
-    "character": "Colorless",
-    "type": "Skill",
-    "energyCost": "0",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Rally",
-    "description": "ALL players gain 12 Block.",
-    "character": "Colorless",
-    "type": "Skill",
-    "energyCost": "2",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Rend",
-    "description": "Deal 15 damage. Deals 5 additional damage for each unique debuff on the enemy.",
-    "character": "Colorless",
-    "type": "Attack",
-    "energyCost": "2",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Restlessness",
-    "description": "Retain. If your Hand is empty, draw 2 cards and gain .",
-    "character": "Colorless",
-    "type": "Skill",
-    "energyCost": "0",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Rolling Boulder",
-    "description": "At the start of your turn, deal 5 damage to ALL enemies and increase this damage by 5.",
-    "character": "Colorless",
-    "type": "Power",
-    "energyCost": "3",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Salvo",
-    "description": "Deal 12 damage. Retain your Hand this turn.",
-    "character": "Colorless",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Scrawl",
-    "description": "Draw cards until your Hand is full. Exhaust.",
-    "character": "Colorless",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Secret Technique",
-    "description": "Put a Skill from your Draw Pile into your Hand.",
-    "character": "Colorless",
-    "type": "Skill",
-    "energyCost": "0",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Secret Weapon",
-    "description": "Put an Attack from your Draw Pile into your Hand.",
-    "character": "Colorless",
-    "type": "Skill",
-    "energyCost": "0",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Seeker Strike",
-    "description": "Deal 6 damage. Choose 1 of 3 cards in your Draw Pile to add into your Hand.",
-    "character": "Colorless",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Shockwave",
-    "description": "Apply 3 Weak and Vulnerable to ALL enemies. Exhaust.",
-    "character": "Colorless",
-    "type": "Skill",
-    "energyCost": "2",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Splash",
-    "description": "Choose 1 of 3 random  Attacks from another character to add into your Hand. It's free to play this turn.",
-    "character": "Colorless",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Stratagem",
-    "description": "Whenever you shuffle your Draw Pile, choose a card from it to put into your Hand.",
-    "character": "Colorless",
-    "type": "Power",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Tag Team",
-    "description": "Deal 11 damage. The next Attack another player plays on the enemy is played an extra time.",
-    "character": "Colorless",
-    "type": "Attack",
-    "energyCost": "2",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "The Bomb",
-    "description": "At the end of 3 turns, deal 40 damage to ALL enemies.",
-    "character": "Colorless",
-    "type": "Skill",
-    "energyCost": "2",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "The Gambit",
-    "description": "Gain 50 Block. If you take unblocked attack damage this combat, die.",
-    "character": "Colorless",
-    "type": "Skill",
-    "energyCost": "0",
-    "rarity": "Rare"
-  },
-  {
-    "title": "Thinking Ahead",
-    "description": "Draw 2 cards. Put 1 card from your Hand on top of your Draw Pile.",
-    "character": "Colorless",
-    "type": "Skill",
-    "energyCost": "0",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Thrumming Hatchet",
-    "description": "Deal 11 damage. At the start of your next turn, return this to your Hand.",
-    "character": "Colorless",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Ultimate Defend",
-    "description": "Gain 11 Block.",
-    "character": "Colorless",
-    "type": "Skill",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Ultimate Strike",
-    "description": "Deal 14 damage.",
-    "character": "Colorless",
-    "type": "Attack",
-    "energyCost": "1",
-    "rarity": "Uncommon"
-  },
-  {
-    "title": "Volley",
-    "description": "Deal 10 damage to a random enemy X times.",
-    "character": "Colorless",
+    "title": "Skewer",
+    "description": "Deal 8 damage X times.",
+    "character": "Silent",
     "type": "Attack",
     "energyCost": "X",
     "rarity": "Uncommon"
+  },
+  {
+    "title": "Slice",
+    "description": "Deal 6 damage.",
+    "character": "Silent",
+    "type": "Attack",
+    "energyCost": "0",
+    "rarity": "Common"
+  },
+  {
+    "title": "Snakebite",
+    "description": "Retain. Apply 7 Poison.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "2",
+    "rarity": "Common"
+  },
+  {
+    "title": "Sneaky",
+    "description": "Sly. Whenever another player attacks an enemy, gain 1 Block.",
+    "character": "Silent",
+    "type": "Power",
+    "energyCost": "2",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Speedster",
+    "description": "Whenever you draw a card during your turn, deal 2 damage to ALL enemies.",
+    "character": "Silent",
+    "type": "Power",
+    "energyCost": "2",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Storm of Steel",
+    "description": "Discard your Hand. Add 1 Shiv into your Hand for each card discarded.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Strangle",
+    "description": "Deal 8 damage. Whenever you play a card this turn, the enemy loses 2 HP.",
+    "character": "Silent",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Strike",
+    "description": "Deal 6 damage.",
+    "character": "Silent",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Starter"
+  },
+  {
+    "title": "Sucker Punch",
+    "description": "Deal 8 damage. Apply 1 Weak.",
+    "character": "Silent",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Common"
+  },
+  {
+    "title": "Suppress",
+    "description": "Innate. Deal 11 damage. Apply 3 Weak.",
+    "character": "Silent",
+    "type": "Attack",
+    "energyCost": "0",
+    "rarity": "Ancient"
+  },
+  {
+    "title": "Survivor",
+    "description": "Gain 8 Block. Discard 1 card.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "1",
+    "rarity": "Starter"
+  },
+  {
+    "title": "Tactician",
+    "description": "Sly. Gain 1 Energy.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "3",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "The Hunt",
+    "description": "Deal 10 damage. If Fatal, gain an additional card reward. Exhaust.",
+    "character": "Silent",
+    "type": "Attack",
+    "energyCost": "1",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Tools of the Trade",
+    "description": "At the start of your turn, draw 1 card and discard 1 card.",
+    "character": "Silent",
+    "type": "Power",
+    "energyCost": "1",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Tracking",
+    "description": "Weak enemies take 50% more damage from Attacks.",
+    "character": "Silent",
+    "type": "Power",
+    "energyCost": "2",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Untouchable",
+    "description": "Sly. Gain 6 Block.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "2",
+    "rarity": "Common"
+  },
+  {
+    "title": "Up My Sleeve",
+    "description": "Add 3 Shivs into your Hand. Reduce this card's cost by 1.",
+    "character": "Silent",
+    "type": "Skill",
+    "energyCost": "2",
+    "rarity": "Uncommon"
+  },
+  {
+    "title": "Well-Laid Plans",
+    "description": "At the end of your turn, you no longer discard your Hand.",
+    "character": "Silent",
+    "type": "Power",
+    "energyCost": "2",
+    "rarity": "Rare"
+  },
+  {
+    "title": "Wraith Form",
+    "description": "Gain 2 Intangible. At the start of your turn, lose 1 Dexterity.",
+    "character": "Silent",
+    "type": "Power",
+    "energyCost": "3",
+    "rarity": "Ancient"
   }
 ]

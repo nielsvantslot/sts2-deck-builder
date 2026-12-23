@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { CHARACTERS } from '@/lib/constants'
+import { onMounted, ref } from 'vue'
 import { useRouter } from 'vue-router'
-import { ref, onMounted } from 'vue'
 
 const router = useRouter()
 const ready = ref(false)
